@@ -3896,8 +3896,18 @@ Lote 3.
 
 <div style="page-break-before:always"></div>
 
+<div style="zoom:0.6;">
+
 # Capítulo IV: Product Design
+
+<div style="height:8px"></div>
+
+<div style="height:16px"></div>
+
 ## 4.1. Style Guidelines 
+
+<div style="height:8px"></div>
+
 
 En este apartado estableceremos los criterios visuales y de comunicación
 que se utilizarán en el diseño del Landing Page y de la Web
@@ -3908,7 +3918,12 @@ dirigido a propietarios y administradores de minimarkets y bodegas de
 barrio, se evitará un diseño demasiado complejo y se priorizará una
 interfaz sencilla y fácil de usar para los usuarios
 
+<div style="height:16px"></div>
+
 ### 4.1.1. General Style Guidelines
+
+<div style="height:8px"></div>
+
 
 **Branding**
 
@@ -3936,7 +3951,7 @@ acentos adicionales (cian y verde menta) incorporados para reforzar
 puntos de interés visual en etiquetas, testimonios y elementos
 decorativos:
 
-**Tabla 19**
+**Tabla 18**
 
 *Paleta de colores y tokens de diseño de SmartStock*
 
@@ -3990,7 +4005,7 @@ decorativos:
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 El blanco (#ffffff) es el fondo dominante, reforzando una identidad
 limpia y confiable, apropiada para un producto que maneja datos de
@@ -4009,7 +4024,8 @@ inventario que el producto presenta al usuario.
 *Paleta de colores de SmartStock*
 
 <img src="assets/chapter-4/figura_020.png" style="max-height:12.9cm">
-Nota. Elección y elaboración propia
+
+*Nota.* Elección y elaboración propia
 
 **Spacing**
 
@@ -4038,7 +4054,12 @@ técnico.
   - **Entusiasta – Sereno:** más cerca de Entusiasta, transmitiendo confianza y motivación para adoptar la solución.
 - **Objetivo:** facilitar la comprensión del producto y conectar con los usuarios sin recurrir a tecnicismos innecesarios.
 
+<div style="height:16px"></div>
+
 ### 4.1.2. Web Style Guidelines 
+
+<div style="height:8px"></div>
+
 
 - **Botones:** se definieron tres variantes: .btn como botón primario, con relleno en degradado de navy y estado hover con elevación (desplazamiento sutil hacia arriba) y sombra reforzada; .btn.ghost como botón secundario, con borde y sin relleno; y .btn.block como botón de ancho completo, utilizado en las tarjetas de planes. Las tres variantes cuentan con un estado hover definido.
 
@@ -4046,9 +4067,9 @@ técnico.
 
 *Botones del Landing Page: primario, secundario y de selección de plan*
 
-![Figura 21](assets/chapter-4/figura_021.png) style="width:5.05729in;height:0.56766in" /> style="width:5.01563in;height:0.39646in" />
+![Figura 21](assets/chapter-4/figura_021.png)
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 - **Formularios:** los campos de entrada utilizan un borde de 1px y un radio de 8px. El estado de error se identifica mediante aria-invalid="true", acompañado de un borde rojo \#c0392b y un mensaje de error asociado mediante aria-describedby. La validación se ejecuta en el evento blur, en lugar de realizarse mientras el usuario escribe, evitando marcar como inválido un campo que aún se encuentra en proceso de completarse.
 
@@ -4058,14 +4079,20 @@ Nota. Elaboración propia
 Landing Page*
 
 <img src="assets/chapter-4/figura_022.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 - **Foco visible:** se define :focus-visible con un outline azul de 2px en toda la interfaz, facilitando la navegación mediante teclado como parte de los criterios de accesibilidad.
 - **Avatares de testimonios:** cada testimonio incorpora un avatar circular con las iniciales de la persona sobre un fondo en degradado (rosa, azul o verde según el caso), reforzando la identificación visual de cada historia sin depender de fotografías reales.
 - **Responsive breakpoints:** se establecen dos puntos de quiebre principales: 900px, donde las grillas de 3 o 2 columnas se reducen a una sola columna; y 720px, donde la barra de navegación se transforma en un menú hamburguesa y el botón "Crear cuenta" se incorpora dentro del menú móvil. Adicionalmente, se definieron puntos de quiebre intermedios (850px, 980px y 1180px) para ajustar con mayor precisión el espaciado y la disposición de secciones específicas como testimonios y tarjetas.
 - **Reduced motion:** se respeta la configuración prefers-reduced-motion: reduce, desactivando las transiciones y animaciones para los usuarios que tienen activada esta preferencia en su sistema, como parte del compromiso de accesibilidad e inclusión declarado en el propio sitio (sección 6 de Términos y Condiciones).
 
+<div style="height:16px"></div>
+
 ## 4.2. Information Architecture 
+
+<div style="height:8px"></div>
+
 
 La arquitectura de información de SmartStock integra tanto el Landing
 Page como la Web Application dentro de una misma estructura, debido a
@@ -4085,7 +4112,8 @@ sistemas.
 *Mapa de arquitectura de información de SmartStock*
 
 <img src="assets/chapter-4/figura_023.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 El mapa de arquitectura de información representa la organización de
 ambos productos y muestra también las conexiones existentes entre ellos.
@@ -4093,7 +4121,12 @@ Asimismo, permite identificar visualmente la navegación que ya se
 encuentra implementada y aquella integración que todavía se encuentra
 pendiente.
 
+<div style="height:16px"></div>
+
 ### 4.2.1. Organization Systems 
+
+<div style="height:8px"></div>
+
 
 Para la organización visual del contenido, SmartStock utiliza diferentes
 esquemas dependiendo del tipo de información y del flujo que realiza el
@@ -4123,14 +4156,16 @@ sesión se encuentran ubicadas al final del menú.
 *Dashboard con barra lateral de la Web Application para minimarkets*
 
 <img src="assets/chapter-4/figura_024.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 **Figura 25**
 
 *Pantalla de inicio de la Web Application para bodegas de barrio*
 
 <img src="assets/chapter-4/figura_025.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 **Organización secuencial**
 
@@ -4186,7 +4221,8 @@ importantes dentro de SmartStock.
 *Pantalla de creación de cuenta con selección de segmento*
 
 <img src="assets/chapter-4/figura_026.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 Las funcionalidades disponibles se organizan dependiendo del segmento
 seleccionado por el usuario durante el registro.
@@ -4271,7 +4307,12 @@ Por este motivo, esta funcionalidad se considera una limitación conocida
 del alcance actual del proyecto y no una integración completamente
 implementada.
 
+<div style="height:16px"></div>
+
 ### 4.2.2. Labeling Systems 
+
+<div style="height:8px"></div>
+
 
 Las etiquetas utilizadas en SmartStock fueron diseñadas buscando
 mantener textos simples, cortos y fáciles de comprender.
@@ -4316,7 +4357,8 @@ opción, permitiendo mantener textos cortos sin perder claridad.
 *Pantalla de registro de producto de la Web Application*
 
 <img src="assets/chapter-4/figura_027.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 Además, tanto el Landing Page como la Web Application se encuentran
 disponibles en inglés y español.
@@ -4350,7 +4392,12 @@ sección se denomina:
 Esta diferencia fue implementada de manera intencional para utilizar una
 terminología más sencilla en el segmento de negocio más pequeño.
 
+<div style="height:16px"></div>
+
 ### 4.2.3. SEO Tags and Meta Tags 
+
+<div style="height:8px"></div>
+
 
 **Landing Page**
 
@@ -4407,7 +4454,12 @@ Esta etiqueta puede emplearse para indicar que la Web Application, al
 tratarse de un sistema protegido o autenticado, no está destinada a ser
 indexada por los motores de búsqueda.
 
+<div style="height:16px"></div>
+
 ### 4.2.4. Searching Systems 
+
+<div style="height:8px"></div>
+
 
 El sistema de búsqueda de SmartStock se encuentra implementado
 principalmente dentro de la Web Application, mientras que el Landing
@@ -4450,7 +4502,8 @@ contiene las siguientes opciones:
 *Sección Productos con búsqueda y filtro por estado*
 
 <img src="assets/chapter-4/figura_028.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 Después de realizar una búsqueda, las filas que no coinciden con los
 criterios ingresados se ocultan.
@@ -4493,7 +4546,8 @@ los resultados actualmente visibles.
 *Sección Comparación con búsqueda y filtro de discrepancias*
 
 <img src="assets/chapter-4/figura_029.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 **Alertas**
 
@@ -4519,9 +4573,15 @@ disponibles. Cada alerta conserva información relevante como:
 *Sección Alertas con pestañas por categoría*
 
 <img src="assets/chapter-4/figura_030.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
+
+<div style="height:16px"></div>
 
 ### 4.2.5. Navigation Systems 
+
+<div style="height:8px"></div>
+
 
 SmartStock utiliza diferentes sistemas de navegación para facilitar el
 desplazamiento del usuario tanto dentro del Landing Page como dentro de
@@ -4582,7 +4642,8 @@ mediante una navegación similar a un breadcrumb:
 *Sección Sensores IoT de la Web Application*
 
 <img src="assets/chapter-4/figura_031.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 Esto permite identificar la ubicación actual dentro de la aplicación y
 regresar hacia niveles anteriores.
@@ -4600,7 +4661,8 @@ mediante:
 *Pantalla de inicio de sesión de la Web Application*
 
 <img src="assets/chapter-4/figura_032.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 Sin embargo, desde el Landing Page todavía no existe una conexión
 funcional hacia la Web Application, debido a que los principales botones
@@ -4609,7 +4671,12 @@ Call to Action continúan utilizando enlaces temporales.
 Esta situación se considera una limitación conocida correspondiente al
 estado actual del proyecto.
 
+<div style="height:16px"></div>
+
 ## 4.3. Landing Page UI Design 
+
+<div style="height:8px"></div>
+
 
 El diseño de la interfaz de usuario (UI) de la página de inicio de
 SmartStock es clave para captar la atención de los administradores y
@@ -4620,7 +4687,12 @@ elemento de la página sea accesible, interactivo y fácil de usar,
 transmitiendo confianza, mientras refleja el compromiso de SmartStock
 con la innovación tecnológica y la claridad en la comunicación.
 
+<div style="height:16px"></div>
+
 ### 4.3.1. Landing Page Wireframe 
+
+<div style="height:8px"></div>
+
 
 El wireframe de SmartStock organiza de forma clara la página de inicio,
 mostrando la secuencia lógica de secciones: desde el problema de la
@@ -4634,7 +4706,8 @@ hasta los beneficios que ofrece la plataforma.
 *Interfaz principal de bienvenida del landing page de SmartStock*
 
 <img src="assets/chapter-4/figura_033.png" style="max-height:12.9cm">
-Nota. Wireframe de la estructura principal de inicio del landing page de
+
+*Nota.* Wireframe de la estructura principal de inicio del landing page de
 SmartStock en versión de escritorio.
 
 **Figura 34**
@@ -4643,7 +4716,8 @@ SmartStock en versión de escritorio.
 escritorio*
 
 <img src="assets/chapter-4/figura_034.png" style="max-height:12.9cm">
-Nota. Wireframe de la estructura de la sección de problemas y beneficios
+
+*Nota.* Wireframe de la estructura de la sección de problemas y beneficios
 de SmartStock en versión de escritorio.
 
 **Figura 35**
@@ -4652,7 +4726,8 @@ de SmartStock en versión de escritorio.
 escritorio*
 
 <img src="assets/chapter-4/figura_035.png" style="max-height:12.9cm">
-Nota. Wireframe de la estructura de la sección de casos de uso de
+
+*Nota.* Wireframe de la estructura de la sección de casos de uso de
 SmartStock en versión de escritorio.
 
 **Figura 36**
@@ -4661,7 +4736,8 @@ SmartStock en versión de escritorio.
 escritorio*
 
 <img src="assets/chapter-4/figura_036.png" style="max-height:12.9cm">
-Nota. Estructura de la sección comparativa de SmartStock en versión de
+
+*Nota.* Estructura de la sección comparativa de SmartStock en versión de
 escritorio.
 
 **Figura 37**
@@ -4670,7 +4746,8 @@ escritorio.
 escritorio*
 
 <img src="assets/chapter-4/figura_037.png" style="max-height:12.9cm">
-Nota. Estructura de la sección de planes de SmartStock en versión de
+
+*Nota.* Estructura de la sección de planes de SmartStock en versión de
 escritorio.
 
 **Figura 38**
@@ -4679,7 +4756,8 @@ escritorio.
 escritorio*
 
 <img src="assets/chapter-4/figura_038.png" style="max-height:12.9cm">
-Nota. Wireframe de la estructura de la sección de testimonios de
+
+*Nota.* Wireframe de la estructura de la sección de testimonios de
 SmartStock en versión de escritorio.
 
 **Figura 39**
@@ -4688,7 +4766,8 @@ SmartStock en versión de escritorio.
 de escritorio*
 
 <img src="assets/chapter-4/figura_039.png" style="max-height:12.9cm">
-Nota. Wireframe de la estructura de la sección de preguntas frecuentes
+
+*Nota.* Wireframe de la estructura de la sección de preguntas frecuentes
 de SmartStock en versión de escritorio.
 
 **Figura 40**
@@ -4697,7 +4776,8 @@ de SmartStock en versión de escritorio.
 escritorio*
 
 <img src="assets/chapter-4/figura_040.png" style="max-height:12.9cm">
-Nota. Wireframe de la estructura del formulario de demostración de
+
+*Nota.* Wireframe de la estructura del formulario de demostración de
 SmartStock en versión de escritorio.
 
 **Figura 41**
@@ -4706,7 +4786,7 @@ SmartStock en versión de escritorio.
 
 ![Figura 41](assets/chapter-4/figura_041.png)
 
-Nota. Wireframe del pie de página del landing page de SmartStock
+*Nota.* Wireframe del pie de página del landing page de SmartStock
 
 - **Mobile:**
 
@@ -4717,7 +4797,7 @@ móvil*
 
 ![Figura 42](assets/chapter-4/figura_042.png)
 
-Nota. Wireframe de la estructura principal de inicio del landing page de
+*Nota.* Wireframe de la estructura principal de inicio del landing page de
 SmartStock adaptada para dispositivos móviles.
 
 **Figura 43**
@@ -4727,7 +4807,7 @@ versión móvil*
 
 ![Figura 43](assets/chapter-4/figura_043.png)
 
-Nota. Wireframe de la estructura de la sección de problemas y beneficios
+*Nota.* Wireframe de la estructura de la sección de problemas y beneficios
 de SmartStock adaptada para dispositivos móviles.
 
 **Figura 44**
@@ -4736,7 +4816,7 @@ de SmartStock adaptada para dispositivos móviles.
 
 ![Figura 44](assets/chapter-4/figura_044.png)
 
-Nota. Wireframe de la estructura de la sección de casos de uso de
+*Nota.* Wireframe de la estructura de la sección de casos de uso de
 SmartStock adaptada para dispositivos móviles.
 
 **Figura 45**
@@ -4745,7 +4825,7 @@ SmartStock adaptada para dispositivos móviles.
 
 ![Figura 45](assets/chapter-4/figura_045.png)
 
-Nota. Estructura de la sección comparativa de SmartStock adaptada para
+*Nota.* Estructura de la sección comparativa de SmartStock adaptada para
 dispositivos móviles.
 
 **Figura 46**
@@ -4754,7 +4834,7 @@ dispositivos móviles.
 
 ![Figura 46](assets/chapter-4/figura_046.png)
 
-Nota. Estructura de la sección de planes de SmartStock adaptada para
+*Nota.* Estructura de la sección de planes de SmartStock adaptada para
 dispositivos móviles.
 
 **Figura 47**
@@ -4763,7 +4843,7 @@ dispositivos móviles.
 
 ![Figura 47](assets/chapter-4/figura_047.png)
 
-Nota. Wireframe de la estructura de la sección de testimonios de
+*Nota.* Wireframe de la estructura de la sección de testimonios de
 SmartStock adaptada para dispositivos móviles.
 
 **Figura 48**
@@ -4773,7 +4853,7 @@ móvil*
 
 ![Figura 48](assets/chapter-4/figura_048.png)
 
-Nota. Estructura de la sección de preguntas frecuentes adaptada para
+*Nota.* Estructura de la sección de preguntas frecuentes adaptada para
 dispositivos móviles.
 
 **Figura 49**
@@ -4782,7 +4862,7 @@ dispositivos móviles.
 
 ![Figura 49](assets/chapter-4/figura_049.png)
 
-Nota. Estructura del formulario de demostración de SmartStock adaptada
+*Nota.* Estructura del formulario de demostración de SmartStock adaptada
 para celulares
 
 **Figura 50**
@@ -4791,10 +4871,15 @@ para celulares
 
 ![Figura 50](assets/chapter-4/figura_050.png)
 
-Nota.Wireframe de la estructura del menú de navegación de SmartStock
+*Nota.* Wireframe de la estructura del menú de navegación de SmartStock
 adaptado para dispositivos móviles.
 
+<div style="height:16px"></div>
+
 ### 4.3.2. Landing Page Mock-up 
+
+<div style="height:8px"></div>
+
 
 El mock-up de la página de inicio de SmartStock actúa como un mapa
 visual que organiza la estructura y el flujo de la información, mientras
@@ -4810,7 +4895,8 @@ plataforma.
 de escritorio*
 
 <img src="assets/chapter-4/figura_051.png" style="max-height:12.9cm">
-Nota. Interfaz principal de inicio del landing page de SmartStock en
+
+*Nota.* Interfaz principal de inicio del landing page de SmartStock en
 versión de escritorio.
 
 **Figura 52**
@@ -4819,7 +4905,8 @@ versión de escritorio.
 escritorio*
 
 <img src="assets/chapter-4/figura_052.png" style="max-height:12.9cm">
-Nota. Interfaz de problemas y beneficios de SmartStock en versión de
+
+*Nota.* Interfaz de problemas y beneficios de SmartStock en versión de
 escritorio.
 
 **Figura 53**
@@ -4827,7 +4914,8 @@ escritorio.
 *Interfaz de casos de uso de SmartStock en versión de escritorio*
 
 <img src="assets/chapter-4/figura_053.png" style="max-height:12.9cm">
-Nota. Mockup de la interfaz de casos de uso de SmartStock en versión de
+
+*Nota.* Mockup de la interfaz de casos de uso de SmartStock en versión de
 escritorio.
 
 **Figura 54**
@@ -4835,7 +4923,8 @@ escritorio.
 *Interfaz de planes de SmartStock en versión de escritorio*
 
 <img src="assets/chapter-4/figura_054.png" style="max-height:12.9cm">
-Nota. Mockup de la interfaz de planes de SmartStock en versión de
+
+*Nota.* Mockup de la interfaz de planes de SmartStock en versión de
 escritorio.
 
 **Figura 55**
@@ -4843,7 +4932,8 @@ escritorio.
 *Interfaz principal de bienvenida del landing page de SmartStock*
 
 <img src="assets/chapter-4/figura_055.png" style="max-height:12.9cm">
-Nota. Imagen de la interfaz principal de bienvenida del landing page de
+
+*Nota.* Imagen de la interfaz principal de bienvenida del landing page de
 SmartStock
 
 **Figura 56**
@@ -4851,7 +4941,8 @@ SmartStock
 *Interfaz de testimonios de SmartStock en versión de escritorio*
 
 <img src="assets/chapter-4/figura_056.png" style="max-height:12.9cm">
-Nota. Mockup de la interfaz de testimonios de SmartStock en versión de
+
+*Nota.* Mockup de la interfaz de testimonios de SmartStock en versión de
 escritorio.
 
 **Figura 57**
@@ -4860,7 +4951,8 @@ escritorio.
 escritorio*
 
 <img src="assets/chapter-4/figura_057.png" style="max-height:12.9cm">
-Nota. Mockup de la interfaz de preguntas frecuentes de SmartStock en
+
+*Nota.* Mockup de la interfaz de preguntas frecuentes de SmartStock en
 versión de escritorio.
 
 **Figura 58**
@@ -4869,7 +4961,8 @@ versión de escritorio.
 escritorio*
 
 <img src="assets/chapter-4/figura_058.png" style="max-height:12.9cm">
-Nota. Interfaz del formulario de demostración de SmartStock en versión
+
+*Nota.* Interfaz del formulario de demostración de SmartStock en versión
 de escritorio.
 
 **Figura 59**
@@ -4878,7 +4971,7 @@ de escritorio.
 
 ![Figura 59](assets/chapter-4/figura_059.png)
 
-*Nota*. Mockup del pie de página de SmartStock
+*Nota.* Mockup del pie de página de SmartStock
 
 - **Mobile:**
 
@@ -4889,7 +4982,7 @@ móvil*
 
 ![Figura 60](assets/chapter-4/figura_060.png)
 
-*Nota*. Mockup de la interfaz principal de inicio del landing page de
+*Nota.* Mockup de la interfaz principal de inicio del landing page de
 SmartStock adaptada para dispositivos móviles.
 
 **Figura 61**
@@ -4898,7 +4991,7 @@ SmartStock adaptada para dispositivos móviles.
 
 ![Figura 61](assets/chapter-4/figura_061.png)
 
-*Nota*. Mockup de la interfaz de problemas y beneficios de SmartStock
+*Nota.* Mockup de la interfaz de problemas y beneficios de SmartStock
 adaptada para dispositivos móviles.
 
 **Figura 62**
@@ -4907,7 +5000,7 @@ adaptada para dispositivos móviles.
 
 ![Figura 62](assets/chapter-4/figura_062.png)
 
-*Nota*. Mockup de la interfaz de casos de uso de SmartStock para
+*Nota.* Mockup de la interfaz de casos de uso de SmartStock para
 dispositivos móviles.
 
 **Figura 63**
@@ -4916,7 +5009,7 @@ dispositivos móviles.
 
 ![Figura 63](assets/chapter-4/figura_063.png)
 
-*Nota*. Mockup de la interfaz comparativa de SmartStock adaptada para
+*Nota.* Mockup de la interfaz comparativa de SmartStock adaptada para
 dispositivos móviles.
 
 **Figura 64**
@@ -4925,7 +5018,7 @@ dispositivos móviles.
 
 ![Figura 64](assets/chapter-4/figura_064.png)
 
-*Nota*. Mockup de la interfaz de planes de SmartStock adaptada para
+*Nota.* Mockup de la interfaz de planes de SmartStock adaptada para
 dispositivos móviles.
 
 **Figura 65**
@@ -4934,7 +5027,7 @@ dispositivos móviles.
 
 ![Figura 65](assets/chapter-4/figura_065.png)
 
-*Nota*. Mockup de la interfaz de testimonios de SmartStock para
+*Nota.* Mockup de la interfaz de testimonios de SmartStock para
 dispositivos móviles.
 
 **Figura 66**
@@ -4944,7 +5037,7 @@ escritorio*
 
 ![Figura 66](assets/chapter-4/figura_066.png)
 
-*Nota*. Mockup de la interfaz de preguntas frecuentes de SmartStock
+*Nota.* Mockup de la interfaz de preguntas frecuentes de SmartStock
 adaptada para dispositivos móviles.
 
 **Figura 67**
@@ -4954,7 +5047,7 @@ escritorio*
 
 ![Figura 67](assets/chapter-4/figura_067.png)
 
-*Nota*. Mockup de la interfaz del formulario de demostración de
+*Nota.* Mockup de la interfaz del formulario de demostración de
 SmartStock adaptada para dispositivos móviles.
 
 **Figura 68**
@@ -4963,10 +5056,15 @@ SmartStock adaptada para dispositivos móviles.
 
 ![Figura 68](assets/chapter-4/figura_068.png)
 
-Nota. Mockup del menú de navegación del landing page de SmartStock
+*Nota.* Mockup del menú de navegación del landing page de SmartStock
 adaptado para dispositivos móviles.
 
+<div style="height:16px"></div>
+
 ## 4.4. Web Applications UX/UI Design 
+
+<div style="height:8px"></div>
+
 
 En esta sección se presentan los wireframes, wireflows, mock-ups y
 diagramas de flujo de usuario desarrollados para los dos segmentos
@@ -4978,7 +5076,12 @@ inventario. Asimismo, se evidencia cómo cada interfaz ha sido adaptada a
 las necesidades operativas y al nivel de digitalización particular de
 cada tipo de negocio, garantizando una navegación intuitiva y eficiente.
 
+<div style="height:16px"></div>
+
 ### 4.4.1. Web Applications Wireframes 
+
+<div style="height:8px"></div>
+
 
 - **Dueños y administradores de Minimarkets**
 
@@ -4988,7 +5091,8 @@ cada tipo de negocio, garantizando una navegación intuitiva y eficiente.
 minimarkets*
 
 <img src="assets/chapter-4/figura_069.png" style="max-height:12.9cm">
-*Nota*. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 70**
 
@@ -4996,7 +5100,8 @@ minimarkets*
 minimarkets*
 
 <img src="assets/chapter-4/figura_070.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 71**
 
@@ -5004,7 +5109,8 @@ Nota. Elaboración propia.
 minimarkets*
 
 <img src="assets/chapter-4/figura_071.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 72**
 
@@ -5012,7 +5118,8 @@ Nota. Elaboración propia.
 minimarkets*
 
 <img src="assets/chapter-4/figura_072.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 73**
 
@@ -5020,7 +5127,8 @@ Nota. Elaboración propia.
 minimarkets*
 
 <img src="assets/chapter-4/figura_073.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 74**
 
@@ -5028,7 +5136,8 @@ Nota. Elaboración propia.
 minimarkets*
 
 <img src="assets/chapter-4/figura_074.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 75**
 
@@ -5036,7 +5145,8 @@ Nota. Elaboración propia.
 minimarkets*
 
 <img src="assets/chapter-4/figura_075.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 76**
 
@@ -5044,7 +5154,8 @@ Nota. Elaboración propia.
 minimarkets*
 
 <img src="assets/chapter-4/figura_076.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 77**
 
@@ -5052,7 +5163,8 @@ Nota. Elaboración propia.
 minimarkets*
 
 <img src="assets/chapter-4/figura_077.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 78**
 
@@ -5060,7 +5172,8 @@ Nota. Elaboración propia.
 de minimarkets*
 
 <img src="assets/chapter-4/figura_078.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 79**
 
@@ -5068,7 +5181,8 @@ Nota. Elaboración propia.
 de minimarkets*
 
 <img src="assets/chapter-4/figura_079.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 80**
 
@@ -5076,7 +5190,8 @@ Nota. Elaboración propia.
 de minimarkets*
 
 <img src="assets/chapter-4/figura_080.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 81**
 
@@ -5084,7 +5199,8 @@ Nota. Elaboración propia.
 de minimarkets*
 
 <img src="assets/chapter-4/figura_081.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 82**
 
@@ -5092,7 +5208,8 @@ Nota. Elaboración propia.
 de minimarkets*
 
 <img src="assets/chapter-4/figura_082.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 83**
 
@@ -5100,7 +5217,8 @@ Nota. Elaboración propia.
 de minimarkets*
 
 <img src="assets/chapter-4/figura_083.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 84**
 
@@ -5108,7 +5226,8 @@ Nota. Elaboración propia.
 de minimarkets*
 
 <img src="assets/chapter-4/figura_084.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 85**
 
@@ -5116,7 +5235,8 @@ Nota. Elaboración propia.
 de minimarkets*
 
 <img src="assets/chapter-4/figura_085.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 86**
 
@@ -5124,7 +5244,8 @@ Nota. Elaboración propia.
 de minimarkets*
 
 <img src="assets/chapter-4/figura_086.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 87**
 
@@ -5132,7 +5253,8 @@ Nota. Elaboración propia.
 de minimarkets*
 
 <img src="assets/chapter-4/figura_087.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 - **Dueños y administradores de Bodegas**
 
@@ -5142,7 +5264,8 @@ Nota. Elaboración propia.
 bodegas de barrio*
 
 <img src="assets/chapter-4/figura_088.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 89**
 
@@ -5150,7 +5273,8 @@ Nota. Elaboración propia.
 bodegas de barrio*
 
 <img src="assets/chapter-4/figura_089.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 90**
 
@@ -5158,7 +5282,8 @@ Nota. Elaboración propia.
 bodegas de barrio*
 
 <img src="assets/chapter-4/figura_090.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 91**
 
@@ -5166,7 +5291,8 @@ Nota. Elaboración propia.
 bodegas de barrio*
 
 <img src="assets/chapter-4/figura_091.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 92**
 
@@ -5174,7 +5300,8 @@ Nota. Elaboración propia.
 bodegas de barrio*
 
 <img src="assets/chapter-4/figura_092.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 93**
 
@@ -5182,7 +5309,8 @@ Nota. Elaboración propia.
 bodegas de barrio*
 
 <img src="assets/chapter-4/figura_093.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 94**
 
@@ -5190,7 +5318,8 @@ Nota. Elaboración propia.
 bodegas de barrio*
 
 <img src="assets/chapter-4/figura_094.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 95**
 
@@ -5198,7 +5327,8 @@ Nota. Elaboración propia.
 bodegas de barrio*
 
 <img src="assets/chapter-4/figura_095.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 96**
 
@@ -5206,7 +5336,8 @@ Nota. Elaboración propia.
 bodegas de barrio*
 
 <img src="assets/chapter-4/figura_096.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 97**
 
@@ -5214,7 +5345,8 @@ Nota. Elaboración propia.
 de bodegas de barrio*
 
 <img src="assets/chapter-4/figura_097.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 98**
 
@@ -5222,7 +5354,8 @@ Nota. Elaboración propia.
 de bodegas de barrio*
 
 <img src="assets/chapter-4/figura_098.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 99**
 
@@ -5230,7 +5363,8 @@ Nota. Elaboración propia.
 de bodegas de barrio*
 
 <img src="assets/chapter-4/figura_099.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 100**
 
@@ -5238,7 +5372,8 @@ Nota. Elaboración propia.
 de bodegas de barrio*
 
 <img src="assets/chapter-4/figura_100.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 101**
 
@@ -5246,7 +5381,8 @@ Nota. Elaboración propia.
 de bodegas de barrio*
 
 <img src="assets/chapter-4/figura_101.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 102**
 
@@ -5254,7 +5390,8 @@ Nota. Elaboración propia.
 de bodegas de barrio*
 
 <img src="assets/chapter-4/figura_102.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 103**
 
@@ -5262,9 +5399,15 @@ Nota. Elaboración propia.
 de bodegas de barrio*
 
 <img src="assets/chapter-4/figura_103.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
+
+<div style="height:16px"></div>
 
 ### 4.4.2. Web Applications Wireflow Diagrams 
+
+<div style="height:8px"></div>
+
 
 Los wireflows ilustran las rutas de navegación entre pantallas según
 cada segmento. Cada diagrama parte de un objetivo del usuario (User
@@ -5296,7 +5439,8 @@ de bodegas.
 minimarkets: iniciar sesión (US02)*
 
 <img src="assets/chapter-4/figura_104.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 105**
 
@@ -5304,7 +5448,8 @@ Nota. Elaboración propia.
 minimarkets: registrar una cuenta (US01)*
 
 <img src="assets/chapter-4/figura_105.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 106**  
 *Wireflow 3 de la aplicación web para propietarios y administradores de
@@ -5312,7 +5457,8 @@ minimarkets: consultar el resumen del negocio y navegar a sus módulos
 (US15)*
 
 <img src="assets/chapter-4/figura_106.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 107**
 
@@ -5320,7 +5466,8 @@ Nota. Elaboración propia.
 minimarkets: registrar un producto en el catálogo (US13)*
 
 <img src="assets/chapter-4/figura_107.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 108**
 
@@ -5329,7 +5476,8 @@ minimarkets: consultar el stock de un producto y su peso en el sensor
 (US07, US08, US06)*
 
 <img src="assets/chapter-4/figura_108.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 109**
 
@@ -5337,7 +5485,8 @@ Nota. Elaboración propia.
 minimarkets: vincular un sensor IoT a un producto (US04)*
 
 <img src="assets/chapter-4/figura_109.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 110**
 
@@ -5345,7 +5494,8 @@ Nota. Elaboración propia.
 minimarkets: configurar el umbral mínimo de stock (US05)*
 
 <img src="assets/chapter-4/figura_110.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 111**
 
@@ -5353,7 +5503,8 @@ Nota. Elaboración propia.
 minimarkets: registrar una compra (US30)*
 
 <img src="assets/chapter-4/figura_111.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 112**
 
@@ -5361,7 +5512,8 @@ Nota. Elaboración propia.
 minimarkets: registrar una venta (US26)*
 
 <img src="assets/chapter-4/figura_112.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 113**
 
@@ -5369,7 +5521,8 @@ Nota. Elaboración propia.
 minimarkets: registrar un proveedor (US211)*
 
 <img src="assets/chapter-4/figura_113.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 114**
 
@@ -5377,7 +5530,8 @@ Nota. Elaboración propia.
 minimarkets: reponer un producto desde una alerta de stock bajo (US32)*
 
 <img src="assets/chapter-4/figura_114.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 115**
 
@@ -5386,7 +5540,8 @@ minimarkets: comparar el inventario físico con el registrado (US11,
 US12)*
 
 <img src="assets/chapter-4/figura_115.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 - **Dueños y administradores de Bodegas**
 
@@ -5402,7 +5557,8 @@ las funciones disponibles.
 bodegas de barrio: iniciar sesión (US02)*
 
 <img src="assets/chapter-4/figura_116.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 117**
 
@@ -5410,7 +5566,8 @@ Nota. Elaboración propia.
 bodegas de barrio: registrar una cuenta (US01)*
 
 <img src="assets/chapter-4/figura_117.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 118**
 
@@ -5419,7 +5576,8 @@ bodegas de barrio: consultar el resumen del negocio y navegar a sus
 módulos (US15)*
 
 <img src="assets/chapter-4/figura_118.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 119**
 
@@ -5427,7 +5585,8 @@ Nota. Elaboración propia.
 bodegas de barrio: registrar un producto en el catálogo (US13)*
 
 <img src="assets/chapter-4/figura_119.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 120**
 
@@ -5436,7 +5595,8 @@ bodegas de barrio: consultar el stock de un producto y su peso en el
 sensor (US07, US08, US06)*
 
 <img src="assets/chapter-4/figura_120.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 121**
 
@@ -5444,7 +5604,8 @@ Nota. Elaboración propia.
 bodegas de barrio: vincular un sensor IoT a un producto (US04)*
 
 <img src="assets/chapter-4/figura_121.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 122**
 
@@ -5452,7 +5613,8 @@ Nota. Elaboración propia.
 bodegas de barrio: configurar el umbral mínimo de stock (US05)*
 
 <img src="assets/chapter-4/figura_122.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 123**
 
@@ -5460,7 +5622,8 @@ Nota. Elaboración propia.
 bodegas de barrio: registrar una compra (US30)*
 
 <img src="assets/chapter-4/figura_123.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 124**
 
@@ -5468,7 +5631,8 @@ Nota. Elaboración propia.
 bodegas de barrio: registrar una venta (US26)*
 
 <img src="assets/chapter-4/figura_124.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 125**
 
@@ -5476,7 +5640,8 @@ Nota. Elaboración propia.
 bodegas de barrio: registrar un proveedor (US29)*
 
 <img src="assets/chapter-4/figura_125.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 126**
 
@@ -5485,9 +5650,15 @@ bodegas de barrio: reponer un producto desde una alerta de stock bajo
 (US32)*
 
 <img src="assets/chapter-4/figura_126.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
+
+<div style="height:16px"></div>
 
 ### 4.4.3. Web Applications Mock-ups 
+
+<div style="height:8px"></div>
+
 
 - **Dueños y administradores de minimarkets**
 
@@ -5496,6 +5667,7 @@ Nota. Elaboración propia.
 *Mock-up 1 de la aplicación web para propietarios y administradores
 de minimarkets: registro de cuenta (US01)*
 <img src="assets/chapter-4/figura_127.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 128**
@@ -5503,6 +5675,7 @@ de minimarkets: registro de cuenta (US01)*
 *Mock-up 2 de la aplicación web para propietarios y administradores
 de minimarkets: inicio de sesión (US02)*
 <img src="assets/chapter-4/figura_128.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 129**
@@ -5510,6 +5683,7 @@ de minimarkets: inicio de sesión (US02)*
 *Mock-up 3 de la aplicación web para propietarios y administradores
 de minimarkets: inicio de sesión con credenciales incorrectas (US02)*
 <img src="assets/chapter-4/figura_129.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 130**
@@ -5517,6 +5691,7 @@ de minimarkets: inicio de sesión con credenciales incorrectas (US02)*
 *Mock-up 4 de la aplicación web para propietarios y administradores
 de minimarkets: dashboard inicial del negocio (US15)*
 <img src="assets/chapter-4/figura_130.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 131**
@@ -5524,6 +5699,7 @@ de minimarkets: dashboard inicial del negocio (US15)*
 *Mock-up 5 de la aplicación web para propietarios y administradores
 de minimarkets: catálogo de productos sin registros (US07)*
 <img src="assets/chapter-4/figura_131.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 132**
@@ -5531,6 +5707,7 @@ de minimarkets: catálogo de productos sin registros (US07)*
 *Mock-up 6 de la aplicación web para propietarios y administradores
 de minimarkets: formulario para registrar un producto (US13)*
 <img src="assets/chapter-4/figura_132.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 133**
@@ -5538,6 +5715,7 @@ de minimarkets: formulario para registrar un producto (US13)*
 *Mock-up 7 de la aplicación web para propietarios y administradores
 de minimarkets: catálogo con el producto registrado (US07)*
 <img src="assets/chapter-4/figura_133.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 134**
@@ -5545,6 +5723,7 @@ de minimarkets: catálogo con el producto registrado (US07)*
 *Mock-up 8 de la aplicación web para propietarios y administradores
 de minimarkets: detalle de un producto y nivel de stock (US08)*
 <img src="assets/chapter-4/figura_134.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 135**
@@ -5552,6 +5731,7 @@ de minimarkets: detalle de un producto y nivel de stock (US08)*
 *Mock-up 9 de la aplicación web para propietarios y administradores
 de minimarkets: listado de sensores IoT (US06)*
 <img src="assets/chapter-4/figura_135.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 136**
@@ -5559,6 +5739,7 @@ de minimarkets: listado de sensores IoT (US06)*
 *Mock-up 10 de la aplicación web para propietarios y administradores
 de minimarkets: vincular un sensor a un producto (US04)*
 <img src="assets/chapter-4/figura_136.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 137**
@@ -5566,6 +5747,7 @@ de minimarkets: vincular un sensor a un producto (US04)*
 *Mock-up 11 de la aplicación web para propietarios y administradores
 de minimarkets: confirmación de sensor vinculado (US04)*
 <img src="assets/chapter-4/figura_137.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 138**
@@ -5573,6 +5755,7 @@ de minimarkets: confirmación de sensor vinculado (US04)*
 *Mock-up 12 de la aplicación web para propietarios y administradores
 de minimarkets: alertas, vista de todas*
 <img src="assets/chapter-4/figura_138.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 139**
@@ -5580,6 +5763,7 @@ de minimarkets: alertas, vista de todas*
 *Mock-up 13 de la aplicación web para propietarios y administradores
 de minimarkets: alertas de stock bajo*
 <img src="assets/chapter-4/figura_139.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 140**
@@ -5587,6 +5771,7 @@ de minimarkets: alertas de stock bajo*
 *Mock-up 14 de la aplicación web para propietarios y administradores
 de minimarkets: alertas de discrepancias de inventario*
 <img src="assets/chapter-4/figura_140.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 141**
@@ -5594,6 +5779,7 @@ de minimarkets: alertas de discrepancias de inventario*
 *Mock-up 15 de la aplicación web para propietarios y administradores
 de minimarkets: alertas de sensores*
 <img src="assets/chapter-4/figura_141.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 142**
@@ -5603,6 +5789,7 @@ de minimarkets: comparación del inventario físico con el registrado
 (US11, US12)  
 
 <img src="assets/chapter-4/figura_142.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 143**
@@ -5610,6 +5797,7 @@ de minimarkets: comparación del inventario físico con el registrado
 *Mock-up 17 de la aplicación web para propietarios y administradores
 de minimarkets: reportes de consumo (US25)*
 <img src="assets/chapter-4/figura_143.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 144**
@@ -5617,6 +5805,7 @@ de minimarkets: reportes de consumo (US25)*
 *Mock-up 18 de la aplicación web para propietarios y administradores
 de minimarkets: configuración del negocio*
 <img src="assets/chapter-4/figura_144.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 145**
@@ -5624,6 +5813,7 @@ de minimarkets: configuración del negocio*
 *Mock-up 19 de la aplicación web para propietarios y administradores
 de minimarkets: confirmación de cambios en la configuración*
 <img src="assets/chapter-4/figura_145.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 - **Dueños y administradores de Bodegas**
@@ -5634,6 +5824,7 @@ de minimarkets: confirmación de cambios en la configuración*
 de bodegas de barrio: registro de cuenta (US01)  
 
 <img src="assets/chapter-4/figura_146.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 147**
@@ -5642,6 +5833,7 @@ de bodegas de barrio: registro de cuenta (US01)
 de bodegas de barrio: inicio de sesión (US02)  
 
 <img src="assets/chapter-4/figura_147.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 148**
@@ -5650,6 +5842,7 @@ de bodegas de barrio: inicio de sesión (US02)
 de bodegas de barrio: pantalla de inicio “Mi inventario” (US15)  
 
 <img src="assets/chapter-4/figura_148.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 149**
@@ -5658,6 +5851,7 @@ de bodegas de barrio: pantalla de inicio “Mi inventario” (US15)
 de bodegas de barrio: catálogo de productos sin registros (US07)  
 
 <img src="assets/chapter-4/figura_149.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 150**
@@ -5666,6 +5860,7 @@ de bodegas de barrio: catálogo de productos sin registros (US07)
 de bodegas de barrio: formulario para registrar un producto (US13)  
 
 <img src="assets/chapter-4/figura_150.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 151**
@@ -5674,6 +5869,7 @@ de bodegas de barrio: formulario para registrar un producto (US13)
 de bodegas de barrio: catálogo con el producto registrado (US07)  
 
 <img src="assets/chapter-4/figura_151.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 152**
@@ -5682,6 +5878,7 @@ de bodegas de barrio: catálogo con el producto registrado (US07)
 de bodegas de barrio: detalle de un producto y nivel de stock (US08)  
 
 <img src="assets/chapter-4/figura_152.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 153**
@@ -5690,6 +5887,7 @@ de bodegas de barrio: detalle de un producto y nivel de stock (US08)
 de bodegas de barrio: alertas, vista de todas  
 
 <img src="assets/chapter-4/figura_153.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 154**
@@ -5698,6 +5896,7 @@ de bodegas de barrio: alertas, vista de todas
 de bodegas de barrio: alertas de stock bajo  
 
 <img src="assets/chapter-4/figura_154.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 155**
@@ -5706,6 +5905,7 @@ de bodegas de barrio: alertas de stock bajo
 de bodegas de barrio: alertas de sensores  
 
 <img src="assets/chapter-4/figura_155.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 156**
@@ -5714,6 +5914,7 @@ de bodegas de barrio: alertas de sensores
 de bodegas de barrio: listado de sensores IoT (US06)  
 
 <img src="assets/chapter-4/figura_156.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 157**
@@ -5722,6 +5923,7 @@ de bodegas de barrio: listado de sensores IoT (US06)
 de bodegas de barrio: vincular un sensor a un producto (US04)  
 
 <img src="assets/chapter-4/figura_157.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 158**
@@ -5730,6 +5932,7 @@ de bodegas de barrio: vincular un sensor a un producto (US04)
 de bodegas de barrio: confirmación de sensor vinculado (US04)  
 
 <img src="assets/chapter-4/figura_158.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 159**
@@ -5738,6 +5941,7 @@ de bodegas de barrio: confirmación de sensor vinculado (US04)
 de bodegas de barrio: configuración del negocio  
 
 <img src="assets/chapter-4/figura_159.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 160**
@@ -5746,9 +5950,15 @@ de bodegas de barrio: configuración del negocio
 de bodegas de barrio: confirmación de cambios en la configuración  
 
 <img src="assets/chapter-4/figura_160.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
+<div style="height:16px"></div>
+
 ### 4.4.4. Web Applications User Flow Diagrams 
+
+<div style="height:8px"></div>
+
 
 Los user flows muestran el recorrido que sigue el usuario para lograr un
 objetivo concreto dentro de la aplicación según su segmento. Cada
@@ -5781,7 +5991,8 @@ alerta y la comparación entre el inventario físico y el registrado.
 (US02)*
 
 <img src="assets/chapter-4/figura_161.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 162**
 
@@ -5789,7 +6000,8 @@ Nota. Elaboración propia.
 minimarkets: registrar una cuenta (US01)*
 
 <img src="assets/chapter-4/figura_162.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 163**
 
@@ -5798,7 +6010,8 @@ minimarkets: consultar el resumen del negocio y navegar a sus módulos
 (US15)*
 
 <img src="assets/chapter-4/figura_163.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 164**
 
@@ -5806,7 +6019,8 @@ Nota. Elaboración propia.
 minimarkets: registrar un producto en el catálogo (US13)*
 
 <img src="assets/chapter-4/figura_164.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 165**
 
@@ -5815,7 +6029,8 @@ minimarkets: consultar el stock de un producto y su peso en el sensor
 (US07, US08, US06)*
 
 <img src="assets/chapter-4/figura_165.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 166**
 
@@ -5823,7 +6038,8 @@ Nota. Elaboración propia.
 minimarkets: vincular un sensor IoT a un producto (US04)*
 
 <img src="assets/chapter-4/figura_166.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 167**
 
@@ -5831,7 +6047,8 @@ Nota. Elaboración propia.
 minimarkets: configurar el umbral mínimo de stock (US05)*
 
 <img src="assets/chapter-4/figura_167.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 168**
 
@@ -5839,7 +6056,8 @@ Nota. Elaboración propia.
 minimarkets: registrar una compra (US30)*
 
 <img src="assets/chapter-4/figura_168.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 169**
 
@@ -5847,7 +6065,8 @@ Nota. Elaboración propia.
 minimarkets: registrar una venta (US26)*
 
 <img src="assets/chapter-4/figura_169.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 170**
 
@@ -5855,7 +6074,8 @@ Nota. Elaboración propia.
 de minimarkets: registrar un proveedor (US29)*
 
 <img src="assets/chapter-4/figura_170.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 171**
 
@@ -5864,7 +6084,8 @@ de minimarkets: reponer un producto desde una alerta de stock bajo
 (US32)*
 
 <img src="assets/chapter-4/figura_171.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 172**
 
@@ -5873,7 +6094,8 @@ de minimarkets: comparar el inventario físico con el registrado (US11,
 US12)*
 
 <img src="assets/chapter-4/figura_172.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 - **Dueños y administradores de Bodegas**
 
@@ -5890,7 +6112,8 @@ de bodegas.
 bodegas de barrio: iniciar sesión (US02)*
 
 <img src="assets/chapter-4/figura_173.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 174**
 
@@ -5898,7 +6121,8 @@ Nota. Elaboración propia.
 bodegas de barrio: registrar una cuenta (US01)*
 
 <img src="assets/chapter-4/figura_174.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 175**
 
@@ -5907,7 +6131,8 @@ bodegas de barrio: consultar el resumen del negocio y navegar a sus
 módulos (US15)*
 
 <img src="assets/chapter-4/figura_175.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 176**
 
@@ -5915,7 +6140,8 @@ Nota. Elaboración propia.
 bodegas de barrio: registrar un producto en el catálogo (US13)*
 
 <img src="assets/chapter-4/figura_176.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 177**
 
@@ -5924,7 +6150,8 @@ bodegas de barrio: consultar el stock de un producto y su peso en el
 sensor (US07, US08, US06)*
 
 <img src="assets/chapter-4/figura_177.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 178**
 
@@ -5932,7 +6159,8 @@ Nota. Elaboración propia.
 bodegas de barrio: vincular un sensor IoT a un producto (US04)*
 
 <img src="assets/chapter-4/figura_178.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 179**
 
@@ -5940,7 +6168,8 @@ Nota. Elaboración propia.
 bodegas de barrio: configurar el umbral mínimo de stock (US05)*
 
 <img src="assets/chapter-4/figura_179.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 180**
 
@@ -5948,7 +6177,8 @@ Nota. Elaboración propia.
 bodegas de barrio: registrar una compra (US30)*
 
 <img src="assets/chapter-4/figura_180.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 181**
 
@@ -5956,7 +6186,8 @@ Nota. Elaboración propia.
 bodegas de barrio: registrar una venta (US26)*
 
 <img src="assets/chapter-4/figura_181.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 182**
 
@@ -5964,7 +6195,8 @@ Nota. Elaboración propia.
 de bodegas de barrio: registrar un proveedor (US29)*
 
 <img src="assets/chapter-4/figura_182.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 183**
 
@@ -5973,9 +6205,15 @@ de bodegas de barrio: reponer un producto desde una alerta de stock bajo
 (US32)*
 
 <img src="assets/chapter-4/figura_183.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
+
+<div style="height:16px"></div>
 
 ## 4.5. Web Applications Prototyping 
+
+<div style="height:8px"></div>
+
 
 **Prototipo Desktop**
 
@@ -5991,9 +6229,19 @@ Link:<a href="https://www.figma.com/proto/2LwKTN6fwKJFIL49MOMgnh/Untitled?node-i
 
 Link:<a href="https://www.figma.com/design/ZXJ7Yk6gBQYIItE5B7hcvj/Wireframes-y-mockup-Mobile?node-id=0-1&t=gTdd0STYXGH6kUgr-1" style="color:#2563eb">https://www.figma.com/design/ZXJ7Yk6gBQYIItE5B7hcvj/Wireframes-y-mockup-Mobile?node-id=0-1&t=gTdd0STYXGH6kUgr-1</a>
 
+<div style="height:16px"></div>
+
 ## 4.6. Domain-Driven Software Architecture 
 
+<div style="height:8px"></div>
+
+
+<div style="height:16px"></div>
+
 ### 4.6.1. Design-Level Event Storming 
+
+<div style="height:8px"></div>
+
 
 Se utilizó la guía de Philippe Bourgau, proporcionada en la rúbrica del
 Final Problem Statement, para llevar a cabo el proceso de Design-Level
@@ -6021,16 +6269,23 @@ siguiendo sus etapas:
 Contexts*
 
 <img src="assets/chapter-4/figura_184.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
+
+<div style="height:16px"></div>
 
 ### 4.6.2. Software Architecture Context Diagram 
+
+<div style="height:8px"></div>
+
 
 **Figura 185**
 
 *Diagrama de contexto C4 de SmartStock*
 
 <img src="assets/chapter-4/figura_185.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Descripción:** El diagrama de contexto muestra a SmartStock como un
 único sistema de software que utiliza el propietario de un minimarket o
@@ -6042,14 +6297,20 @@ externos: un servicio de notificaciones que envía alertas por correo o
 WhatsApp, y un servicio de correo para la confirmación de cuenta y la
 recuperación de contraseña.
 
+<div style="height:16px"></div>
+
 ### 4.6.3. Software Architecture Container Diagrams 
+
+<div style="height:8px"></div>
+
 
 **Figura 186**
 
 *Diagrama de contenedores C4 de SmartStock*
 
 <img src="assets/chapter-4/figura_186.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Descripción:** SmartStock se compone de tres contenedores. La interfaz
 web, implementada en Vue 3 con PrimeVue, es utilizada por el propietario
@@ -6064,22 +6325,38 @@ IoT envían sus lecturas de peso al Backend API y no modifican el stock
 registrado. El Backend API envía las alertas por correo (SMTP) y por
 WhatsApp (Twilio).
 
+<div style="height:16px"></div>
+
 ### 4.6.4. Software Architecture Components Diagrams 
+
+<div style="height:8px"></div>
+
 
 **Figura 187**
 
 *Diagrama de componentes C4 de SmartStock, parte 1*
 
 <img src="assets/chapter-4/figura_187.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
 
-**Descripción:** IAM es un módulo del Backend API implementado en
-ASP.NET Core en el Sprint 3, con la persistencia de negocios, usuarios y
-recuperación de contraseña. El registro y la autenticación se completan
-en el Sprint 4. Gestiona el registro, la autenticación y la recuperación
-de contraseña desde Vue, con persistencia en MySQL y un servicio externo
-de correo. BusinessType determina el menú según el negocio. En el Sprint
-2 se utiliza una Fake API.
+*Nota.* Elaboración propia.
+
+**Descripción:** IAM es un módulo del Backend API implementado en ASP.NET Core. Su
+persistencia de negocios, usuarios y recuperación de contraseña se
+implementó en el Sprint 3, y en el Sprint 4 se completaron el registro,
+el inicio de sesión con JWT y la recuperación de contraseña. En el
+código, Auth Controller corresponde a AuthController; Account Service, a
+RegistrationService; Authentication Service, a LoginService; y Password
+Reset Service, a PasswordRecoveryService. La generación del token está a
+cargo de JwtTokenService, utilizado en el registro y en el inicio de
+sesión. User Repository representa de forma agrupada a UserRepository,
+BusinessRepository y PasswordResetRepository, con persistencia en MySQL.
+Los correos se envían mediante un servicio externo, que en las pruebas
+es el buzón de pruebas de Mailtrap. Aunque el diagrama indica que el
+token protege las operaciones de SmartStock, en la versión 1.1.0 los
+demás endpoints todavía no lo exigen: con una sesión válida usan el
+negocio del usuario, sin sesión usan el negocio de demostración, y un
+token inválido o vencido se rechaza con 401. BusinessType determina el
+menú según el negocio. En el Sprint 2 se utilizó una Fake API.
 
 **Leyenda:** Azul oscuro: frontend; azul claro: componentes IAM; verde:
 base de datos; amarillo: servicio externo. Los recuadros delimitan el
@@ -6090,7 +6367,8 @@ sistema, contenedor y módulo; las flechas indican sus relaciones.
 *Diagrama de componentes C4 de SmartStock, parte 2*
 
 <img src="assets/chapter-4/figura_188.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Descripción:** Product Catalog es un módulo del Backend API
 implementado en ASP.NET Core en el Sprint 3. Gestiona los productos, sus
@@ -6110,7 +6388,8 @@ indican solicitudes y dependencias.
 *Diagrama de componentes C4 de SmartStock, parte 3*
 
 <img src="assets/chapter-4/figura_189.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Descripción:** IoT Device es un módulo del Backend API implementado en
 ASP.NET Core en el Sprint 3. Gestiona la vinculación de sensores con
@@ -6130,7 +6409,8 @@ módulos; las flechas indican solicitudes, lecturas y eventos internos.
 *Diagrama de componentes C4 de SmartStock, parte 4*
 
 <img src="assets/chapter-4/figura_190.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Descripción:** Inventory Monitoring es un módulo del Backend API
 implementado en ASP.NET Core en el Sprint 3. Gestiona Compras, Ventas,
@@ -6150,7 +6430,8 @@ flechas indican solicitudes y eventos internos.
 *Diagrama de componentes C4 de SmartStock, parte 5*
 
 <img src="assets/chapter-4/figura_191.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Descripción:** Alerts & Restocking es un módulo del Backend API
 implementado en ASP.NET Core en el Sprint 3. Evalúa los umbrales del
@@ -6180,9 +6461,9 @@ solicitudes y eventos internos.
 <img src="assets/chapter-4/figura_192_06.png" style="width:11cm;max-height:none;display:block;margin:0 auto;break-before:auto">
 <img src="assets/chapter-4/figura_192_07.png" style="width:11cm;max-height:none;display:block;margin:0 auto;break-before:auto">
 
-Nota. Elaboración propia.
+*Nota.* Elaboración propia.
 
-**Analytics** & Reporting es un módulo de consulta del Backend API
+**Descripción:** Analytics & Reporting es un módulo de consulta del Backend API
 implementado en ASP.NET Core en el Sprint 3. Construye el dashboard y
 los reportes por periodo con información de stock, Compras, Ventas y
 movimientos de Inventory Monitoring, y alertas activas de Alerts &
@@ -6194,70 +6475,106 @@ análisis y reportes; morado: módulos consultados; verde: base de datos
 MySQL. Los recuadros delimitan el sistema, el contenedor y los módulos;
 las flechas indican solicitudes y consultas.
 
+<div style="height:16px"></div>
+
 ## 4.7. Software Object-Oriented Design 
 
+<div style="height:8px"></div>
+
+
+<div style="height:16px"></div>
+
 ### 4.7.1. Class Diagrams 
+
+<div style="height:8px"></div>
+
 
 **Figura 193**
 
 *Diagrama de clases del Bounded Context 1*
 
 <img src="assets/chapter-4/figura_193.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 **Figura 194**
 
 *Diagrama de clases del Bounded Context 2*
 
 <img src="assets/chapter-4/figura_194.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 **Figura 195**
 
 *Diagrama de clases del Bounded Context 3*
 
 <img src="assets/chapter-4/figura_195.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 **Figura 196**
 
 *Diagrama de clases del Bounded Context 4*
 
 <img src="assets/chapter-4/figura_196.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 **Figura 197**
 
 *Diagrama de clases del Bounded Context 5*
 
 <img src="assets/chapter-4/figura_197.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 **Figura 198**
 
 *Diagrama de clases del Bounded Context 6*
 
 <img src="assets/chapter-4/figura_198.png" style="max-height:12.9cm">
-Nota. Elaboración propia
 
-En la implementación del Sprint 3 el diseño de dominio se simplificó sin
-cambiar las reglas de negocio: por indicación del docente, la
-autenticación (login y token JWT) pasa al Sprint 4 y por ahora los
-endpoints van abiertos con un negocio fijo (sin entidad AuthSession), la
-categoría del producto se guarda como texto, y el umbral mínimo y el
-stock registrado viven en el producto. Los diagramas muestran el modelo
-de dominio; las tablas reales están en la sección 4.8.
+*Nota.* Elaboración propia
+
+En la implementación, el diseño de dominio se simplificó. Por indicación
+del docente, la autenticación con inicio de sesión y token JWT se
+implementó en el Sprint 4. En el contexto IAM, las clases del dominio
+son Business, User y PasswordReset: User corresponde a UserAccount del
+diagrama, y PasswordReset, a PasswordRecoveryToken. Sus identificadores
+son numéricos (long) en lugar de UUID. No se implementaron AuthSession,
+AccountStatus ni el objeto de valor Email: el token JWT no se almacena
+como sesión, el correo se guarda como texto y su formato se valida en la
+capa de aplicación. Las operaciones de registro, inicio de sesión y
+recuperación se realizan en servicios de aplicación. La contraseña se
+guarda como un hash generado con BCrypt. El token de recuperación se
+almacena como un hash SHA-256, vence a las 24 horas y se usa una sola
+vez. En los otros contextos, la categoría del producto se guarda como
+texto, y el umbral mínimo y el stock registrado pertenecen al producto.
+Los diagramas muestran el modelo de dominio de diseño; las tablas
+implementadas se presentan en la sección 4.8.
+
+<div style="height:16px"></div>
 
 ## 4.8. Database Design 
 
+<div style="height:8px"></div>
+
+
+<div style="height:16px"></div>
+
 ### 4.8.1. Database Diagrams 
+
+<div style="height:8px"></div>
+
 
 **Figura 199**
 
 *Diagrama de base de datos de SmartStock*
 
 <img src="assets/chapter-4/figura_199.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 El diseño de la base de datos organiza las tablas por bounded context.
 Los negocios se relacionan con usuarios, productos, proveedores y
@@ -6270,6 +6587,8 @@ necesidades de reposición y compras asociadas, mientras que las
 preferencias y notificaciones permiten gestionar los canales de aviso.
 Analytics & Reporting consulta estos datos para construir el dashboard y
 los reportes.
+
+</div>
 
 <div style="page-break-before:always"></div>
 
