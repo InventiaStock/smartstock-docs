@@ -2176,13 +2176,23 @@ WhatsApp (Twilio).
 <img src="../assets/chapter-4/figura_187.png" style="max-height:12.9cm">
 Nota. Elaboración propia.
 
-**Descripción:** IAM es un módulo del Backend API implementado en
-ASP.NET Core en el Sprint 3, con la persistencia de negocios, usuarios y
-recuperación de contraseña. El registro y la autenticación se completan
-en el Sprint 4. Gestiona el registro, la autenticación y la recuperación
-de contraseña desde Vue, con persistencia en MySQL y un servicio externo
-de correo. BusinessType determina el menú según el negocio. En el Sprint
-2 se utiliza una Fake API.
+**Descripción:** IAM es un módulo del Backend API implementado en ASP.NET Core. Su
+persistencia de negocios, usuarios y recuperación de contraseña se
+implementó en el Sprint 3, y en el Sprint 4 se completaron el registro,
+el inicio de sesión con JWT y la recuperación de contraseña. En el
+código, Auth Controller corresponde a AuthController; Account Service, a
+RegistrationService; Authentication Service, a LoginService; y Password
+Reset Service, a PasswordRecoveryService. La generación del token está a
+cargo de JwtTokenService, utilizado en el registro y en el inicio de
+sesión. User Repository representa de forma agrupada a UserRepository,
+BusinessRepository y PasswordResetRepository, con persistencia en MySQL.
+Los correos se envían mediante un servicio externo, que en las pruebas
+es el buzón de pruebas de Mailtrap. Aunque el diagrama indica que el
+token protege las operaciones de SmartStock, en la versión 1.1.0 los
+demás endpoints todavía no lo exigen: con una sesión válida usan el
+negocio del usuario, sin sesión usan el negocio de demostración, y un
+token inválido o vencido se rechaza con 401. BusinessType determina el
+menú según el negocio. En el Sprint 2 se utilizó una Fake API.
 
 **Leyenda:** Azul oscuro: frontend; azul claro: componentes IAM; verde:
 base de datos; amarillo: servicio externo. Los recuadros delimitan el
@@ -2285,7 +2295,7 @@ solicitudes y eventos internos.
 
 Nota. Elaboración propia.
 
-**Analytics** & Reporting es un módulo de consulta del Backend API
+**Descripción:** Analytics & Reporting es un módulo de consulta del Backend API
 implementado en ASP.NET Core en el Sprint 3. Construye el dashboard y
 los reportes por periodo con información de stock, Compras, Ventas y
 movimientos de Inventory Monitoring, y alertas activas de Alerts &
@@ -2343,13 +2353,22 @@ Nota. Elaboración propia
 <img src="../assets/chapter-4/figura_198.png" style="max-height:12.9cm">
 Nota. Elaboración propia
 
-En la implementación del Sprint 3 el diseño de dominio se simplificó sin
-cambiar las reglas de negocio: por indicación del docente, la
-autenticación (login y token JWT) pasa al Sprint 4 y por ahora los
-endpoints van abiertos con un negocio fijo (sin entidad AuthSession), la
-categoría del producto se guarda como texto, y el umbral mínimo y el
-stock registrado viven en el producto. Los diagramas muestran el modelo
-de dominio; las tablas reales están en la sección 4.8.
+En la implementación, el diseño de dominio se simplificó. Por indicación
+del docente, la autenticación con inicio de sesión y token JWT se
+implementó en el Sprint 4. En el contexto IAM, las clases del dominio
+son Business, User y PasswordReset: User corresponde a UserAccount del
+diagrama, y PasswordReset, a PasswordRecoveryToken. Sus identificadores
+son numéricos (long) en lugar de UUID. No se implementaron AuthSession,
+AccountStatus ni el objeto de valor Email: el token JWT no se almacena
+como sesión, el correo se guarda como texto y su formato se valida en la
+capa de aplicación. Las operaciones de registro, inicio de sesión y
+recuperación se realizan en servicios de aplicación. La contraseña se
+guarda como un hash generado con BCrypt. El token de recuperación se
+almacena como un hash SHA-256, vence a las 24 horas y se usa una sola
+vez. En los otros contextos, la categoría del producto se guarda como
+texto, y el umbral mínimo y el stock registrado pertenecen al producto.
+Los diagramas muestran el modelo de dominio de diseño; las tablas
+implementadas se presentan en la sección 4.8.
 
 ## 4.8. Database Design 
 
