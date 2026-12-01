@@ -74,6 +74,7 @@ correo ya se encuentra en uso.</p>
 <p><strong>Scenario 3: Selección de tipo de negocio</strong></p>
 <p><strong>Given</strong> el usuario selecciona el tipo de negocio
 (bodega de barrio o minimarket) durante el registro,</p>
+<p><strong>When</strong> el usuario confirma el registro,</p>
 <p><strong>Then</strong> el sistema guarda el tipo de negocio junto
 con los datos de la cuenta.</p>
 <p><strong>Scenario 4: Datos incompletos</strong></p>
