@@ -64,7 +64,7 @@ válido, una contraseña y los datos de su negocio,</p>
 <p><strong>When</strong> el usuario confirma el registro,</p>
 <p><strong>Then</strong> el sistema crea la cuenta y la asocia al
 negocio registrado,</p>
-<p><strong>And</strong> envía un correo de confirmación de registro.</p>
+<p><strong>And</strong> inicia la sesión del usuario.</p>
 <p><strong>Scenario 2: Correo ya registrado</strong></p>
 <p><strong>Given</strong> el correo electrónico ingresado ya está
 registrado en el sistema,</p>
@@ -74,10 +74,14 @@ correo ya se encuentra en uso.</p>
 <p><strong>Scenario 3: Selección de tipo de negocio</strong></p>
 <p><strong>Given</strong> el usuario selecciona el tipo de negocio
 (bodega de barrio o minimarket) durante el registro,</p>
-<p><strong>When</strong> el usuario confirma el registro,</p>
-<p><strong>Then</strong> el sistema asocia el tipo de negocio a la
-cuenta y habilita el conjunto de funcionalidades correspondiente a dicho
-tipo de negocio.</p></td>
+<p><strong>Then</strong> el sistema guarda el tipo de negocio junto
+con los datos de la cuenta.</p>
+<p><strong>Scenario 4: Datos incompletos</strong></p>
+<p><strong>Given</strong> el usuario deja vacío un campo obligatorio
+del formulario,</p>
+<p><strong>When</strong> el usuario intenta completar el registro,</p>
+<p><strong>Then</strong> el sistema rechaza el registro e indica los
+datos que faltan.</p></td>
 <td><strong>EP01</strong></td>
 </tr>
 <tr class="header">
@@ -116,20 +120,19 @@ asociado a su cuenta,</p>
 contraseña,</p>
 <p><strong>Then</strong> el sistema envía un enlace de restablecimiento
 al correo registrado, el cual expira transcurridas 24 horas desde su
-generación.<br />
-<br />
-<strong>Escenario 2: Restablecimiento con enlace vigente<br />
-Given</strong> el usuario abre el enlace de restablecimiento antes de
-que transcurran 24 horas desde su generación,<br />
-<strong>When</strong> ingresa una nueva contraseña válida y la
-confirma,<br />
-<strong>Then</strong> el sistema actualiza la contraseña y permite
+generación.</p>
+<p><strong>Scenario 2: Restablecimiento con enlace vigente</strong></p>
+<p><strong>Given</strong> el usuario abre el enlace de restablecimiento antes de
+que transcurran 24 horas desde su generación,</p>
+<p><strong>When</strong> ingresa una nueva contraseña válida y la
+confirma,</p>
+<p><strong>Then</strong> el sistema actualiza la contraseña y permite
 iniciar sesión con ella.</p>
-<p><strong>Scenario 3: Enlace vencido<br />
-Given</strong> el enlace de restablecimiento fue generado hace más de 24
-horas,<br />
-<strong>When</strong> el usuario intenta usarlo,<br />
-<strong>Then</strong> el sistema rechaza el restablecimiento e indica
+<p><strong>Scenario 3: Enlace vencido</strong></p>
+<p><strong>Given</strong> el enlace de restablecimiento fue generado hace más de 24
+horas,</p>
+<p><strong>When</strong> el usuario intenta usarlo,</p>
+<p><strong>Then</strong> el sistema rechaza el restablecimiento e indica
 que el enlace expiró.</p></td>
 <td><strong>EP01</strong></td>
 </tr>
@@ -807,12 +810,12 @@ condición de alerta.</p></td>
 </tr>
 <tr class="header">
 <td><strong>TS04</strong></td>
-<td>Endpoint de autenticación de usuarios <strong>(Sprint
-4)</strong></td>
-<td><strong>Como</strong> developer, <strong>quiero</strong> exponer un
-endpoint POST /api/auth/login que valide las credenciales del usuario y
-retorne un token de autenticación, <strong>para</strong> proteger el
-acceso a los servicios de la API.</td>
+<td>Endpoint de autenticación de usuarios</td>
+<td><strong>Como</strong> developer, <strong>quiero</strong> exponer los
+endpoints de registro, inicio de sesión y recuperación de contraseña que
+validen los datos del usuario y retornen un token firmado,
+<strong>para</strong> identificar al usuario y su negocio en las
+solicitudes a la API.</td>
 <td><p><strong>Scenario 1: Credenciales válidas</strong></p>
 <p><strong>Given</strong> el cliente envía una solicitud POST a
 /api/auth/login con un correo electrónico y una contraseña que coinciden
@@ -826,7 +829,30 @@ y un token de autenticación.</p>
 registrada,</p>
 <p><strong>When</strong> el sistema valida las credenciales,</p>
 <p><strong>Then</strong> el sistema responde con el código de estado 401
-y no genera ningún token.</p></td>
+y no genera ningún token.</p>
+<p><strong>Scenario 3: Registro de cuenta</strong></p>
+<p><strong>Given</strong> el cliente tiene los datos completos de un
+negocio y un correo no registrado,</p>
+<p><strong>When</strong> envía una solicitud POST a /api/auth/register,</p>
+<p><strong>Then</strong> el sistema responde con el código de estado 201
+y un token de autenticación.</p>
+<p><strong>Scenario 4: Correo ya registrado</strong></p>
+<p><strong>Given</strong> existe una cuenta con el correo enviado,</p>
+<p><strong>When</strong> el cliente envía una solicitud POST a
+/api/auth/register,</p>
+<p><strong>Then</strong> el sistema responde con el código de estado 409.</p>
+<p><strong>Scenario 5: Solicitud de recuperación</strong></p>
+<p><strong>Given</strong> el cliente envía un correo con formato válido,</p>
+<p><strong>When</strong> envía una solicitud POST a
+/api/auth/forgot-password,</p>
+<p><strong>Then</strong> el sistema responde con el código de estado 200
+sin revelar si la cuenta existe.</p>
+<p><strong>Scenario 6: Enlace vencido</strong></p>
+<p><strong>Given</strong> el enlace de restablecimiento se generó hace 24
+horas o más,</p>
+<p><strong>When</strong> el cliente envía una solicitud POST a
+/api/auth/reset-password,</p>
+<p><strong>Then</strong> el sistema responde con el código de estado 400.</p></td>
 <td><strong>EP09</strong></td>
 </tr>
 <tr class="odd">
