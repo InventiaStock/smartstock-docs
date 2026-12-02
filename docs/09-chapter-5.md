@@ -501,7 +501,7 @@ Los pasos de configuración fueron los siguientes:
 
 *Configuración de GitHub Pages del repositorio smartstock-landing-page*
 
-<img src="../assets/chapter-5/figura_200.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_200.png" style="max-height:6.6cm">
 
 *Nota.* Configuración de GitHub Pages para el repositorio smartstock-landing-page, publicando desde la rama main.
 
@@ -509,7 +509,7 @@ Los pasos de configuración fueron los siguientes:
 
 *Landing Page de SmartStock desplegado en GitHub Pages*
 
-<img src="../assets/chapter-5/figura_201.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_201.png" style="max-height:6.6cm">
 
 *Nota.* Landing page de SmartStock desplegada y accesible públicamente
 
@@ -1158,7 +1158,7 @@ negocio de la US24.
 *Encabezado principal y propuesta de valor del Landing Page (US16,*
 
 US24)
-<img src="../assets/chapter-5/figura_203.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_203.png" style="max-height:6.6cm">
 
 *Nota.* Elaboración propia
 
@@ -1166,7 +1166,7 @@ US24)
 
 *Sección de problemática del Landing Page (US16)*
 
-<img src="../assets/chapter-5/figura_204.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_204.png" style="max-height:6.6cm">
 
 *Nota.* Elaboración propia
 
@@ -1185,7 +1185,7 @@ traducción sobre el contenido de esta sección.
 *Sección de casos de uso por segmento objetivo del Landing Page (US17,*
 
 US18)
-<img src="../assets/chapter-5/figura_205.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_205.png" style="max-height:6.6cm">
 
 *Nota.* Elaboración propia
 
@@ -1193,7 +1193,7 @@ US18)
 
 *Sección comparativa frente a otras soluciones del Landing Page (US23)*
 
-<img src="../assets/chapter-5/figura_206.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_206.png" style="max-height:6.6cm">
 
 *Nota.* Elaboración propia
 
@@ -1210,7 +1210,7 @@ filete de acento que se revela al pasar el cursor.
 
 *Sección de planes y precios del Landing Page (US19)*
 
-<img src="../assets/chapter-5/figura_207.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_207.png" style="max-height:6.6cm">
 
 *Nota.* Elaboración propia
 
@@ -1226,7 +1226,7 @@ lugar de leer una sucesión de símbolos.
 
 *Sección de testimonios y preguntas frecuentes del Landing Page (US22)*
 
-<img src="../assets/chapter-5/figura_208.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_208.png" style="max-height:6.6cm">
 
 *Nota.* Elaboración propia
 
@@ -1242,7 +1242,7 @@ emplea el degradado de marca.
 
 *Formulario de solicitud de demostración del Landing Page (US20)*
 
-<img src="../assets/chapter-5/figura_209.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_209.png" style="max-height:6.6cm">
 
 *Nota.* Elaboración propia
 
@@ -1266,7 +1266,7 @@ la pronunciación correcta.
 
 *Formulario de demostración y pie de página del Landing Page*
 
-<img src="../assets/chapter-5/figura_210.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_210.png" style="max-height:6.6cm">
 
 *Nota.* Elaboración propia
 
@@ -1289,7 +1289,7 @@ estático.
 
 *Mockup de la pantalla principal del Landing Page en versión móvil*
 
-![Figura 211](../assets/chapter-5/figura_211.png)
+![Figura 211](../assets/chapter-5/Figura_211.png)
 
 *Nota.* Mockup de la interfaz principal de inicio del landing page de SmartStock adaptada para dispositivos móviles.
 
@@ -1366,7 +1366,7 @@ sobre el repositorio.
 
 *Configuración de GitHub Pages del repositorio smartstock-landing-page*
 
-<img src="../assets/chapter-5/figura_212.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_212.png" style="max-height:6.6cm">
 
 *Nota.* Elaboración propia
 
@@ -1374,7 +1374,7 @@ sobre el repositorio.
 
 *Publicación del sitio confirmada en GitHub Pages*
 
-<img src="../assets/chapter-5/figura_213.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_213.png" style="max-height:6.6cm">
 
 *Nota.* Elaboración propia
 
@@ -1386,7 +1386,7 @@ hoja de estilos y el archivo de comportamiento se sirven sin errores.
 
 *Landing Page de SmartStock publicado en GitHub Pages*
 
-<img src="../assets/chapter-5/figura_214.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_214.png" style="max-height:6.6cm">
 
 *Nota.* Elaboración propia
 
@@ -1420,7 +1420,7 @@ y eliminadas por cada uno.
 
 *Contribuyentes del repositorio smartstock-landing-page*
 
-<img src="../assets/chapter-5/figura_215.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_215.png" style="max-height:6.6cm">
 
 *Nota.* Contribuyentes del repositorio smartstock-landing-page, los cinco integrantes del equipo registran commits propios.
 
@@ -1434,7 +1434,7 @@ recibe únicamente las versiones publicadas.
 
 *Historial de commits del repositorio smartstock-landing-page*
 
-<img src="../assets/chapter-5/figura_216.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_216.png" style="max-height:6.6cm">
 
 *Nota.* Comparación de commits entre la primera rama de trabajo y main, mostrando la autoría real de cada commit (autor original y quien lo integró).
 
@@ -3285,7 +3285,7 @@ muestra la visualización y la navegación logradas en el sprint está en
 
 *Registro de cuenta con selección de tipo de negocio (US01)*
 
-<img src="../assets/chapter-5/figura_217.png" style="max-height:6.6cm">  
+<img src="../assets/chapter-5/Figura_217.png" style="max-height:6.6cm">  
 
 *Nota.* Elaboración propia
 
@@ -3293,7 +3293,7 @@ muestra la visualización y la navegación logradas en el sprint está en
 
 *Inicio de sesión con mensaje de credenciales incorrectas (US02)*
 
-<img src="../assets/chapter-5/figura_218.png" style="max-height:6.6cm">  
+<img src="../assets/chapter-5/Figura_218.png" style="max-height:6.6cm">  
 
 *Nota.* Elaboración propia
 
@@ -3302,7 +3302,7 @@ muestra la visualización y la navegación logradas en el sprint está en
 *Recuperación de contraseña: solicitud del enlace y confirmación de*
 
 envío (US03)
-<img src="../assets/chapter-5/figura_219.png" style="max-height:6.6cm">  
+<img src="../assets/chapter-5/Figura_219.png" style="max-height:6.6cm">  
 
 *Nota.* Elaboración propia
 
@@ -3312,7 +3312,7 @@ envío (US03)
 
 (c) historial por fechas y (d) detalle con movimiento de salida (US26,
 US27, US28)
-<img src="../assets/chapter-5/figura_220.png" style="max-height:6.6cm">  
+<img src="../assets/chapter-5/Figura_220.png" style="max-height:6.6cm">  
   
 
 *Nota.* Elaboración propia
@@ -3322,7 +3322,7 @@ US27, US28)
 *Vinculación de sensor a un producto y error de sensor en uso*
 
 (US04)
-<img src="../assets/chapter-5/figura_221.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_221.png" style="max-height:6.6cm">
 
   
 *Nota.* Elaboración propia
@@ -3331,7 +3331,7 @@ US27, US28)
 
 *Estado de conexión de sensores en línea y desconectados (US06)*
 
-<img src="../assets/chapter-5/figura_222.png" style="max-height:6.6cm">  
+<img src="../assets/chapter-5/Figura_222.png" style="max-height:6.6cm">  
 
 *Nota.* Elaboración propia
 
@@ -3339,7 +3339,7 @@ US27, US28)
 
 *Configuración de notificaciones por correo y WhatsApp (US09, US10)*
 
-<img src="../assets/chapter-5/figura_223.png" style="max-height:6.6cm">  
+<img src="../assets/chapter-5/Figura_223.png" style="max-height:6.6cm">  
 
 *Nota.* Elaboración propia
 
@@ -3348,7 +3348,7 @@ US27, US28)
 *Alertas activas y botón de compra desde una alerta de stock bajo*
 
 (US12, US32)
-<img src="../assets/chapter-5/figura_224.png" style="max-height:6.6cm">  
+<img src="../assets/chapter-5/Figura_224.png" style="max-height:6.6cm">  
 
 *Nota.* Elaboración propia
 
@@ -3358,7 +3358,7 @@ US27, US28)
 
 lectura (US13, US14)
 
-<img src="../assets/chapter-5/figura_225.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_225.png" style="max-height:6.6cm">
 
 *Nota.* Elaboración propia
 
@@ -3367,7 +3367,7 @@ lectura (US13, US14)
 *Proveedores y compras: (a) proveedor creado, (b) compra pendiente,*
 
 (c) compra recibida y (d) historial por fechas (US29, US30, US31)
-<img src="../assets/chapter-5/figura_226.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_226.png" style="max-height:6.6cm">
 
   
 *Nota.* Elaboración propia
@@ -3378,14 +3378,14 @@ lectura (US13, US14)
 
 detalle con peso actual y (c) comparación físico vs. registrado (US07,
 US08, US11)
-<img src="../assets/chapter-5/figura_227.png" style="max-height:6.6cm">Nota. Elaboración propia  
+<img src="../assets/chapter-5/Figura_227.png" style="max-height:6.6cm">Nota. Elaboración propia  
 
 **Figura 228**
 
 *Dashboard con ventas y compras del día, y reporte por período (US15,*
 
 US25)
-<img src="../assets/chapter-5/figura_228.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_228.png" style="max-height:6.6cm">
 
   
 *Nota.* Elaboración propia
@@ -3395,7 +3395,7 @@ US25)
 *Menú lateral según tipo de negocio: (a) bodega y (b) minimarket*
 
 (US01)
-<img src="../assets/chapter-5/figura_229.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_229.png" style="max-height:6.6cm">
 
   
 *Nota.* Elaboración propia
@@ -3729,7 +3729,7 @@ la raíz, sin ese prefijo (por ejemplo, POST /auth/login).
 *Documentación OpenAPI de los endpoints del Sprint 2 en Swagger*
 
 Editor
-<img src="../assets/chapter-5/figura_230.png" style="max-height:6.6cm">  
+<img src="../assets/chapter-5/Figura_230.png" style="max-height:6.6cm">  
 
 *Nota.* Elaboración propia
 
@@ -3738,7 +3738,7 @@ Editor
 *Detalle del endpoint POST /api/ventas con ejemplo de solicitud y*
 
 respuestas documentadas
-<img src="../assets/chapter-5/figura_231.png" style="max-height:6.6cm">  
+<img src="../assets/chapter-5/Figura_231.png" style="max-height:6.6cm">  
 
 *Nota.* Elaboración propia
 
@@ -3839,14 +3839,15 @@ peticiones van a la Fake API.
 
 *Configuración de GitHub Pages con GitHub Actions como fuente.*
 
-<img src="../assets/chapter-5/figura_232.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_232.png" style="max-height:6.6cm">
 
 *Nota.* Pages del repositorio InventiaStock/smartstock-frontend; la aplicación se publica con el workflow deploy.yml al integrar en main.  
 
-Figura 233  
-Ejecución del workflow «Deploy frontend to GitHub Pages» con los jobs
-build y deploy exitosos.
-<img src="../assets/chapter-5/figura_233.png" style="max-height:6.6cm">
+**Figura 233**
+
+*Ejecución del workflow «Deploy frontend to GitHub Pages» con los jobs build y deploy exitosos.*
+
+<img src="../assets/chapter-5/Figura_233.png" style="max-height:6.6cm">
 
 *Nota.* Ejecución disparada por el merge del PR \#20 en main. En la primera corrida, deploy fue rechazado por las reglas del entorno github-pages (no permitían main); tras permitirla, la reejecución terminó con éxito en 19 s.  
 
@@ -3854,7 +3855,7 @@ build y deploy exitosos.
 
 *Fake API desplegada en Render (Live, rama main).*
 
-<img src="../assets/chapter-5/figura_234.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_234.png" style="max-height:6.6cm">
 
 *Nota.* Web Service de Node, plan Free, repositorio
 
@@ -3865,20 +3866,18 @@ InventiaStock/smartstock-frontend, rama main, URL
 
 *Verificación de la Fake API desplegada.*
 
-<img src="../assets/chapter-5/figura_235.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_235.png" style="max-height:6.6cm">
 
 *Nota.* POST /auth/forgot-password responde sent: True y
 
 expiresInHours: 24.
-Figura 236  
-Frontend Web Application funcionando en su URL pública.
-<img src="../assets/chapter-5/figura_236.png" style="max-height:6.6cm">
+**Figura 236**
 
-*Nota.* (a) Dashboard en
+*Frontend Web Application funcionando en su URL pública.*
 
-inventiastock.github.io/smartstock-frontend/dashboard con datos de la
-Fake API; (b) recarga con F5 en /sales, que funciona gracias a
-404.html.
+<img src="../assets/chapter-5/Figura_236.png" style="max-height:6.6cm">
+
+*Nota.* (a) Dashboard en inventiastock.github.io/smartstock-frontend/dashboard con datos de la Fake API; (b) recarga con F5 en /sales, que funciona gracias a 404.html.
 
 <div style="height:16px"></div>
 
@@ -3954,7 +3953,7 @@ para los siguientes sprints.
 
 *Contributors del repositorio InventiaStock/smartstock-frontend*
 
-<img src="../assets/chapter-5/figura_237.png" style="max-height:6.6cm">  
+<img src="../assets/chapter-5/Figura_237.png" style="max-height:6.6cm">  
 
 *Nota.* Elaboración propia  
 
@@ -3964,7 +3963,7 @@ para los siguientes sprints.
 
 67 commits
 
-<img src="../assets/chapter-5/figura_238.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_238.png" style="max-height:6.6cm">
 
 *Nota.* Elaboración propia  
 
@@ -3978,7 +3977,7 @@ commits, y la rama main recibe únicamente las versiones publicadas.
 
 *Network graph del repositorio InventiaStock/smartstock-frontend*
 
-<img src="../assets/chapter-5/figura_239.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_239.png" style="max-height:6.6cm">
 
 *Nota.* Elaboración propia
 
@@ -4248,7 +4247,7 @@ URL pública del tablero:
 
 *Tablero de Trello del Sprint Backlog 3*
 
-<img src="../assets/chapter-5/figura_240.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_240.png" style="max-height:6.6cm">
 
 *Nota.* Elaboración propia
 
@@ -5299,7 +5298,7 @@ Link en Microsoft Stream:
 **Pantalla de Ventas: registro, historial y detalle de ventas (US26,**
 
 US27, US28)  
-<img src="../assets/chapter-5/figura_241.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_241.png" style="max-height:6.6cm">
 
 *Nota.* Elaboración propia
 
@@ -5307,7 +5306,7 @@ US27, US28)
 
 *Vinculación de sensor a un producto y error de sensor en uso (US04)*
 
-<img src="../assets/chapter-5/figura_242.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_242.png" style="max-height:6.6cm">
 
 *Nota.* Elaboración propia
 
@@ -5316,7 +5315,7 @@ US27, US28)
 *Estado de conexión de sensores en línea y desconectados, y peso actual*
 
 (US06, US07)  
-<img src="../assets/chapter-5/figura_243.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_243.png" style="max-height:6.6cm">
 
 *Nota.* Elaboración propia
 
@@ -5324,7 +5323,7 @@ US27, US28)
 
 *Configuración de notificaciones por correo y WhatsApp (US09, US10)*
 
-<img src="../assets/chapter-5/figura_244.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_244.png" style="max-height:6.6cm">
 
 *Nota.* Elaboración propia
 
@@ -5333,7 +5332,7 @@ US27, US28)
 *Alertas activas y botón de compra desde una alerta de stock bajo (US12,*
 
 US32)  
-<img src="../assets/chapter-5/figura_245.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_245.png" style="max-height:6.6cm">
 
 *Nota.* Elaboración propia
 
@@ -5341,7 +5340,7 @@ US32)
 
 *Catálogo: lista de productos con su nivel de stock (US13)*
 
-<img src="../assets/chapter-5/figura_246.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_246.png" style="max-height:6.6cm">
 
 *Nota.* Elaboración propia
 
@@ -6280,12 +6279,86 @@ el envío de mensajes de WhatsApp con Twilio (#16).
 <div style="height:8px"></div>
 
 
+En el Sprint Planning 4 el equipo definió como meta entregar la autenticación de SmartStock: registro, inicio de sesión y recuperación de contraseña, integrada entre los Web Services y la Web Application. El sprint incluye las User Stories US01, US02 y US03 y la Technical Story TS04. La planificación se realizó en reunión virtual y el documento se elaboró el 2026-11-26.
+
+**Tabla 54**
+
+*Sprint Planning 4*
+
+<table style="width:100%; word-break:break-word;">
+<tbody>
+<tr><th>Campo</th><th>Detalle</th></tr>
+<tr><td><b>Sprint #</b></td><td>Sprint 4</td></tr>
+<tr><td><b>Date</b></td><td>2026-11-25</td></tr>
+<tr><td><b>Time</b></td><td>2:00 PM</td></tr>
+<tr><td><b>Location</b></td><td>Reunión virtual</td></tr>
+<tr><td><b>Prepared By</b></td><td>Montañez Salinas, Lorena Ariana</td></tr>
+<tr><td><b>Attendees</b></td><td>Lopez Rimachi, Sebastian Leonardo / Montañez Salinas, Lorena Ariana / Sanchez Osorio, Ruth Yanira / Suarez Chinga, Geraldine / Vizcarra Mamani, Candy Milagros</td></tr>
+<tr><td><b>Sprint 3 – Review Summary</b></td><td>Los Web Services de SmartStock (ASP.NET Core 9, monolito modular con 6 bounded contexts) quedaron desplegados en Render con MySQL en Aiven (16 tablas) y 30 operaciones documentadas en Scalar. La Web App v1.1.0 se conectó con la API real y mantuvo el acceso de demostración temporal hasta implementar la autenticación. Para TB2, el docente observó que faltaban completar las entrevistas de validación, incluir testimonios en el Video About-the-Product y usar el nuevo formato de carátula.</td></tr>
+<tr><td><b>Sprint 3 – Retrospective Summary</b></td><td>Funcionó bien: GitFlow, Conventional Commits, pull requests e integración continua. A mejorar: completar las entrevistas de validación, incluir testimonios en el video, corregir el enlace y la imagen de Trello y contrastar las conclusiones con Lean UX. Para el Sprint 4 se acordó: (1) integrar primero la base de autenticación y luego trabajar los demás pull requests en paralelo; (2) actualizar siempre el Excel de avances; (3) redactar primero en Google Docs y subir los cambios del informe después de la revisión final; y (4) registrar cada corrección con su evidencia.</td></tr>
+<tr><td><b>Sprint 4 Goal</b></td><td>Our focus is on delivering account registration, sign-in and password recovery in the SmartStock Web Services and Web Application. We believe it delivers personal access to their own business information to minimarket and bodega owners. This will be confirmed when a user can register, sign in and reset a password in the deployed web application, and the 4 authentication operations are documented in Scalar.</td></tr>
+<tr><td><b>Sprint 4 Velocity</b></td><td>14 Story Points</td></tr>
+<tr><td><b>Sum of Story Points</b></td><td>14 (US01: 5, US02: 3, US03: 3, TS04: 3)</td></tr>
+</tbody>
+</table>
+
+*Nota.* Elaboración propia.
+
+Los 3 Story Points de TS04 también figuran en la suma del Sprint 3, donde solo se implementaron sus tablas de IAM. En el Sprint 4 se completan el inicio de sesión y el token JWT. La tarea T-TS04.2, que antes agrupaba registro, inicio de sesión y recuperación, ahora cubre solo el inicio de sesión. El registro pasa a T-SH4.2 y la recuperación a T-SH4.4. Los demás endpoints permanecen abiertos.
+
+El equipo registra a continuación las observaciones recibidas y los hallazgos propios, con la mejora acordada y el lugar donde se evidenciará.
+
+**Tabla 55**
+
+*Autocrítica y mejoras acordadas para TB2*
+
+<table style="width:100%; word-break:break-word;">
+<tbody>
+<tr><th>Id</th><th>Origen</th><th>Autocrítica</th><th>Mejora acordada</th><th>Evidencia</th></tr>
+<tr><td>M20</td><td>Docente</td><td>Las entrevistas de validación estaban incompletas.</td><td>Completar la entrevista pendiente y actualizar la sección 5.3.</td><td>Video, secciones 5.3.2 y 5.3.3</td></tr>
+<tr><td>M21</td><td>Docente</td><td>Faltaban testimonios en el Video About-the-Product.</td><td>Nueva versión con opinión por segmento y testimonio de un participante de la validación.</td><td>Video y sección 5.4</td></tr>
+<tr><td>M22</td><td>Docente</td><td>La carátula tenía el formato anterior.</td><td>Aplicar la plantilla nueva.</td><td>Carátula del informe</td></tr>
+<tr><td>M23</td><td>Comentario en el informe</td><td>El enlace y la imagen de Trello requerían corrección.</td><td>Actualizar el enlace del tablero y la captura.</td><td>Sección 5.2.1.3 y Anexo B</td></tr>
+<tr><td>M24</td><td>Revisión interna</td><td>No se encontró la sección Video About-the-Team.</td><td>Agregar la sección debajo de Conclusiones.</td><td>Sección y enlaces</td></tr>
+<tr><td>M25</td><td>Revisión contra la rúbrica</td><td>Las conclusiones no contrastaban la validación con Lean UX.</td><td>Contrastar con Problem Statements, assumptions, hipótesis y criterios de éxito, y agregar recomendaciones.</td><td>Conclusiones</td></tr>
+<tr><td>M26</td><td>Revisión interna</td><td>El Sprint 3 aparecía como Frontend Web Application.</td><td>Corregir a Web Services.</td><td>Conclusiones</td></tr>
+<tr><td>M27</td><td>Revisión interna</td><td>Nombres y distritos del análisis no coincidían con los registros.</td><td>Verificar con las grabaciones y corregir.</td><td>Sección 5.3.2</td></tr>
+<tr><td>M28</td><td>Sprint 3</td><td>Registro, inicio de sesión y recuperación pasaron al Sprint 4.</td><td>Implementar US01, US02, US03 y TS04.</td><td>Pull requests, Scalar y capturas</td></tr>
+<tr><td>M29</td><td>Revisión interna</td><td>El README del informe supera los 500 KiB y GitHub puede cortar la vista.</td><td>Comprobar el final y reducir el marcado si se corta.</td><td>README en GitHub</td></tr>
+</tbody>
+</table>
+
+*Nota.* Elaboración propia.
+
 <div style="height:16px"></div>
 
 #### 5.2.4.2. Aspect Leaders and Collaborators
 
 <div style="height:8px"></div>
 
+
+Los aspectos de este sprint son cinco grupos de trabajo: IAM Base & Integration (contratos, reglas, inicio de sesión, controlador e integración); Registration & Final Video (servicio de registro y actualización del Landing Page con el video final); Token & Deployment (token JWT y despliegue de los Web Services); Password Recovery & Frontend (recuperación de contraseña, conexión de la Web Application y su despliegue); y Testing & Acceptance (pruebas unitarias, colección HTTP y pruebas de aceptación). Cada integrante lidera un aspecto y colabora en los demás (L = líder, C = colaborador). Esta distribución se refleja en las tasks de la sección 5.2.4.3.
+
+**Tabla 56**
+
+*Matriz de liderazgo y colaboración (LACX) del Sprint 4*
+
+<div style="zoom:0.75;">
+
+<table style="width:100%; word-break:break-word;">
+<tbody>
+<tr><th>Team Member</th><th>GitHub Username</th><th>IAM Base &amp; Integration</th><th>Registration &amp; Final Video</th><th>Token &amp; Deployment</th><th>Password Recovery &amp; Frontend</th><th>Testing &amp; Acceptance</th></tr>
+<tr><td>Montañez Salinas, Lorena Ariana</td><td>Lore-MS</td><td>L</td><td>C</td><td>C</td><td>C</td><td>C</td></tr>
+<tr><td>Vizcarra Mamani, Candy Milagros</td><td>candyvizz</td><td>C</td><td>L</td><td>C</td><td>C</td><td>C</td></tr>
+<tr><td>Sanchez Osorio, Ruth Yanira</td><td>Yiya-ciber</td><td>C</td><td>C</td><td>L</td><td>C</td><td>C</td></tr>
+<tr><td>Lopez Rimachi, Sebastian Leonardo</td><td>leonardoXd1323</td><td>C</td><td>C</td><td>C</td><td>L</td><td>C</td></tr>
+<tr><td>Suarez Chinga, Geraldine</td><td>geral07-UNIV</td><td>C</td><td>C</td><td>C</td><td>C</td><td>L</td></tr>
+</tbody>
+</table>
+
+</div>
+
+*Nota.* Elaboración propia.
 
 <div style="height:16px"></div>
 
@@ -6294,12 +6367,94 @@ el envío de mensajes de WhatsApp con Twilio (#16).
 <div style="height:8px"></div>
 
 
+El objetivo del Sprint 4 es entregar el registro, el inicio de sesión y la recuperación de contraseña en los Web Services y la Web Application. El sprint contiene US01, US02, US03 y TS04, que suman 14 Story Points, y 13 tareas con 63 horas estimadas en total. El tablero del sprint está en Trello (figura 288) y su URL pública es:
+
+URL pública del tablero:
+
+<a href="https://trello.com/b/KSPnNOWF/sprint-backlog-4-web" style="color:#2563eb">https://trello.com/b/KSPnNOWF/sprint-backlog-4-web</a>
+
+**Figura 288**
+
+*Tablero de Trello del Sprint Backlog 4*
+
+<img src="../assets/chapter-5/sprint4_figura_288.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
+Las tareas se identifican como T-TS04.# (Technical Story), T-SH4.# (tareas compartidas y de soporte) y T-QA4.# (pruebas de aceptación). Las tareas de soporte no tienen Story Points propios.
+
+**Tabla 57**
+
+*Sprint Backlog 4*
+
+<div style="zoom:0.75;">
+
+<table style="width:100%; word-break:break-word;">
+<tbody>
+<tr><th>Sprint #</th><th>Story Id</th><th>Story Title</th><th>Task Id</th><th>Task Title</th><th>Task Description</th><th>Estimation (Hours)</th><th>Assigned To</th><th>Status</th></tr>
+<tr><td>4</td><td>TS04</td><td>Endpoint de autenticación de usuarios</td><td>T-SH4.1</td><td>IAM contracts and domain changes</td><td>Auth contracts, password reset rules, error codes and JWT package.</td><td>4</td><td>Lorena</td><td>Done</td></tr>
+<tr><td>4</td><td>US01</td><td>Registro de cuenta</td><td>T-SH4.2</td><td>Account registration service</td><td>Validate the data, enforce unique email, hash the password and send the confirmation email.</td><td>6</td><td>Candy</td><td>Done</td></tr>
+<tr><td>4</td><td>TS04</td><td>Endpoint de autenticación de usuarios</td><td>T-SH4.3</td><td>JWT token service and settings</td><td>Create the signed token with user and business claims and its configuration section.</td><td>5</td><td>Ruth</td><td>Done</td></tr>
+<tr><td>4</td><td>US03</td><td>Recuperación de contraseña</td><td>T-SH4.4</td><td>Password recovery services</td><td>Send the reset link, validate the 24-hour expiration and save the new password.</td><td>6</td><td>Leo</td><td>Done</td></tr>
+<tr><td>4</td><td>TS04</td><td>Endpoint de autenticación de usuarios</td><td>T-SH4.5</td><td>Authentication unit tests and HTTP collection</td><td>Unit tests of the credential and reset rules, and auth.http requests.</td><td>5</td><td>Geraldine</td><td>Done</td></tr>
+<tr><td>4</td><td>TS04</td><td>Endpoint de autenticación de usuarios</td><td>T-TS04.2</td><td>Sign-in service</td><td>Validate the credentials and return the session (R3).</td><td>4</td><td>Lorena</td><td>Done</td></tr>
+<tr><td>4</td><td>TS04</td><td>Endpoint de autenticación de usuarios</td><td>T-TS04.3</td><td>Auth controller, documentation and integration</td><td>Controller with OpenAPI, JWT authentication and current business from the token.</td><td>6</td><td>Lorena</td><td>Done</td></tr>
+<tr><td>4</td><td>US02</td><td>Inicio de sesión</td><td>T-SH4.6</td><td>Real authentication in the Web Application</td><td>Remove the demo access, connect to the real API and handle expired sessions.</td><td>6</td><td>Leo</td><td>Done</td></tr>
+<tr><td>4</td><td>US03</td><td>Recuperación de contraseña</td><td>T-SH4.7</td><td>Reset password view</td><td>New view to set a password from the email link, in English and Spanish.</td><td>4</td><td>Leo</td><td>Done</td></tr>
+<tr><td>4</td><td>Soporte</td><td>Soporte técnico del sprint</td><td>T-SH4.8</td><td>Web Services deployment with authentication</td><td>Configure environment variables in Render, deploy and verify.</td><td>5</td><td>Ruth</td><td>Done</td></tr>
+<tr><td>4</td><td>Soporte</td><td>Soporte técnico del sprint</td><td>T-SH4.9</td><td>Web Application deployment</td><td>Release and deploy the final Web Application.</td><td>4</td><td>Leo</td><td>Done</td></tr>
+<tr><td>4</td><td>Soporte</td><td>Soporte técnico del sprint</td><td>T-SH4.10</td><td>Landing update with final video</td><td>Embed the final About-the-Product video and deploy the Landing Page.</td><td>4</td><td>Candy</td><td>Done</td></tr>
+<tr><td>4</td><td>Soporte</td><td>Soporte técnico del sprint</td><td>T-QA4.1</td><td>Acceptance test of authentication endpoints</td><td>Run auth.http against the deployed API and report defects.</td><td>4</td><td>Geraldine</td><td>Done</td></tr>
+</tbody>
+</table>
+
+</div>
+
+*Nota.* Elaboración propia.
+
 <div style="height:16px"></div>
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 
 <div style="height:8px"></div>
 
+
+Durante el Sprint 4 se implementó la autenticación de SmartStock en el repositorio InventiaStock/smartstock-backend y su integración en InventiaStock/smartstock-frontend. Cada grupo de tareas se desarrolló en una rama creada desde develop e integrada mediante pull request con merge commit. La tabla presenta los commits organizados por rama según GitFlow y redactados bajo Conventional Commits, con el identificador de la tarea en el cuerpo del mensaje.
+
+Se exceptúan los merge commits generados por GitHub. En total se listan 21 commits: 16 de smartstock-backend, 3 de smartstock-frontend y 2 de smartstock-landing-page. Los commits del Landing Page no incluyen el identificador de tarea en el cuerpo del mensaje.
+
+**Tabla 58**
+
+*Commits relacionados con la implementación del Sprint 4*
+
+<table style="width:100%; word-break:break-word;">
+<tbody>
+<tr><th>Repository</th><th>Branch</th><th>Commit Id</th><th>Commit Message</th><th>Commit Message Body</th><th>Committed on (Date)</th></tr>
+<tr><td>smartstock-backend</td><td>feature/iam-auth-base</td><td>751c8bd</td><td>feat(iam): add authentication contracts and jwt package</td><td>Task: T-SH4.1</td><td>26/11/2026</td></tr>
+<tr><td>smartstock-backend</td><td>feature/iam-auth-base</td><td>01d6607</td><td>feat(iam): add password reset rules</td><td>Task: T-SH4.1</td><td>26/11/2026</td></tr>
+<tr><td>smartstock-backend</td><td>feature/iam-auth-base</td><td>79e06c1</td><td>feat(shared): add password reset error messages</td><td>Task: T-SH4.1</td><td>26/11/2026</td></tr>
+<tr><td>smartstock-backend</td><td>feature/iam-jwt-token</td><td>8ac93fd</td><td>feat(iam): add jwt settings</td><td>Task: T-SH4.3</td><td>26/11/2026</td></tr>
+<tr><td>smartstock-backend</td><td>feature/iam-jwt-token</td><td>4113342</td><td>feat(iam): create signed jwt tokens</td><td>Task: T-SH4.3</td><td>26/11/2026</td></tr>
+<tr><td>smartstock-backend</td><td>feature/iam-jwt-token</td><td>fd9de12</td><td>chore(iam): add jwt configuration section</td><td>Task: T-SH4.3</td><td>26/11/2026</td></tr>
+<tr><td>smartstock-backend</td><td>feature/iam-registration</td><td>07404d4</td><td>feat(iam): add registration data validation rules</td><td>Task: T-SH4.2</td><td>26/11/2026</td></tr>
+<tr><td>smartstock-backend</td><td>feature/iam-registration</td><td>a2cc009</td><td>feat(iam): add registration confirmation email</td><td>Task: T-SH4.2</td><td>26/11/2026</td></tr>
+<tr><td>smartstock-backend</td><td>feature/iam-registration</td><td>7857c70</td><td>feat(iam): register a business and its owner</td><td>Task: T-SH4.2</td><td>26/11/2026</td></tr>
+<tr><td>smartstock-backend</td><td>feature/iam-password-recovery-service</td><td>f53532e</td><td>feat(iam): add password reset email</td><td>Task: T-SH4.4</td><td>27/11/2026</td></tr>
+<tr><td>smartstock-backend</td><td>feature/iam-password-recovery-service</td><td>86dc0b7</td><td>feat(iam): add password recovery service</td><td>Task: T-SH4.4</td><td>27/11/2026</td></tr>
+<tr><td>smartstock-backend</td><td>test/iam-authentication</td><td>41705ce</td><td>test(iam): add authentication rule tests</td><td>Task: T-SH4.5</td><td>26/11/2026</td></tr>
+<tr><td>smartstock-backend</td><td>test/iam-authentication</td><td>c13c099</td><td>test(iam): add authentication http requests</td><td>Task: T-SH4.5</td><td>26/11/2026</td></tr>
+<tr><td>smartstock-backend</td><td>feature/iam-auth-integration</td><td>8288a63</td><td>feat(iam): add sign-in service</td><td>Task: T-TS04.2</td><td>27/11/2026</td></tr>
+<tr><td>smartstock-backend</td><td>feature/iam-auth-integration</td><td>6c40a5e</td><td>feat(iam): add auth controller with openapi documentation</td><td>Task: T-TS04.3</td><td>27/11/2026</td></tr>
+<tr><td>smartstock-backend</td><td>feature/iam-auth-integration</td><td>30c03bd</td><td>feat(iam): enable jwt authentication and current business from token</td><td>Task: T-TS04.3</td><td>27/11/2026</td></tr>
+<tr><td>smartstock-frontend</td><td>feature/iam-real-auth</td><td>7164b56</td><td>feat(iam): use real authentication and remove demo access</td><td>Task: T-SH4.6</td><td>29/11/2026</td></tr>
+<tr><td>smartstock-frontend</td><td>feature/iam-real-auth</td><td>1fad6e8</td><td>feat(iam): add reset password view</td><td>Task: T-SH4.7</td><td>29/11/2026</td></tr>
+<tr><td>smartstock-frontend</td><td>feature/iam-real-auth</td><td>303c2c2</td><td>feat(iam): close expired sessions</td><td>Task: T-SH4.6</td><td>29/11/2026</td></tr>
+<tr><td>smartstock-landing-page</td><td>feature/landing-final-video</td><td>913cd1b</td><td>feat(landing): update About videos for Sprint 4</td><td>—</td><td>27/11/2026</td></tr>
+<tr><td>smartstock-landing-page</td><td>feature/landing-about-product-final</td><td>ac96abe</td><td>fix(landing): update final About the Product video</td><td>—</td><td>30/11/2026</td></tr>
+</tbody>
+</table>
+
+*Nota.* Elaboración propia.
 
 <div style="height:16px"></div>
 
@@ -6308,6 +6463,128 @@ el envío de mensajes de WhatsApp con Twilio (#16).
 <div style="height:8px"></div>
 
 
+En este sprint la Web Application se conecta a la autenticación real y deja de usar el acceso de demostración. Cada captura se rotula con la historia que cubre.
+
+**Video de navegación del Sprint 4: SmartStock – Video de navegación del Sprint 4**
+
+**Enlace:** <a href="https://upcedupe-my.sharepoint.com/%3Av%3A/g/personal/u20241f946_upc_edu_pe/IQC8dbyT9v1RSrS1F43Pak2KASO6e3bCYYsYaKceQJrTUbA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&amp;e=d0cgUm" style="color:#2563eb">https://upcedupe-my.sharepoint.com/&amp;#58;v&amp;#58;/g/personal/u20241f946_upc_edu_pe/IQC8dbyT9v1RSrS1F43Pak2KASO6e3bCYYsYaKceQJrTUbA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&amp;e=d0cgUm</a>
+
+**Tabla 59**
+
+*Evidencia de ejecución por historia de usuario del Sprint 4*
+
+<table style="width:100%; word-break:break-word;">
+<tbody>
+<tr><th>Contexto</th><th>Historia</th><th>Ruta</th><th>La captura debe mostrar</th><th>Figura</th></tr>
+<tr><td>IAM</td><td>US01</td><td>/sign-up</td><td>Registro con tipo de negocio y error de correo en uso</td><td>289</td></tr>
+<tr><td>IAM</td><td>US02</td><td>/sign-in</td><td>Inicio de sesión y error de credenciales incorrectas</td><td>290</td></tr>
+<tr><td>IAM</td><td>US03</td><td>/forgot-password</td><td>Solicitud del enlace de recuperación</td><td>291</td></tr>
+<tr><td>IAM</td><td>US03</td><td>/reset-password</td><td>Registro de la nueva contraseña</td><td>292</td></tr>
+</tbody>
+</table>
+
+*Nota.* Elaboración propia.
+
+**Figura 289**
+
+*Registro de cuenta con tipo de negocio y error de correo en uso (US01)*
+
+<img src="../assets/chapter-5/sprint4_figura_289.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
+**Figura 290**
+
+*Inicio de sesión con error de credenciales incorrectas (US02)*
+
+<img src="../assets/chapter-5/sprint4_figura_290.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
+**Figura 291**
+
+*Solicitud del enlace de recuperación de contraseña (US03)*
+
+<img src="../assets/chapter-5/sprint4_figura_291.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
+**Figura 292**
+
+*Registro de la nueva contraseña (US03)*
+
+<img src="../assets/chapter-5/sprint4_figura_292.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
+**Pruebas de aceptación de la autenticación (T-QA4.1)**
+
+El 28/11/2026 se probaron en REST Client los endpoints de autenticación de los Web Services desplegados en Render, con ocho solicitudes basadas en el archivo http/auth.http y datos de prueba. En las ocho, el código HTTP obtenido coincidió con el esperado. Estas pruebas incluyen el rechazo de un enlace de recuperación inválido. El cambio de contraseña con un enlace válido se comprobó por separado el 27/11/2026, durante la verificación del despliegue: la solicitud respondió 204 y, después, el inicio de sesión con la nueva contraseña respondió 200.
+
+**Figura 293**
+
+*Prueba de aceptación del registro de una cuenta (201)*
+
+<img src="../assets/chapter-5/sprint4_figura_293.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
+**Figura 294**
+
+*Prueba de aceptación del registro con un correo repetido (409)*
+
+<img src="../assets/chapter-5/sprint4_figura_294.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
+**Figura 295**
+
+*Prueba de aceptación del registro con datos incompletos (400)*
+
+<img src="../assets/chapter-5/sprint4_figura_295.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
+**Figura 296**
+
+*Prueba de aceptación del inicio de sesión correcto (200)*
+
+<img src="../assets/chapter-5/sprint4_figura_296.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
+**Figura 297**
+
+*Prueba de aceptación del inicio de sesión con contraseña incorrecta (401)*
+
+<img src="../assets/chapter-5/sprint4_figura_297.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
+**Figura 298**
+
+*Prueba de aceptación de la solicitud de recuperación de contraseña (200)*
+
+<img src="../assets/chapter-5/sprint4_figura_298.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
+**Figura 299**
+
+*Prueba de aceptación del restablecimiento con un token inválido (400)*
+
+<img src="../assets/chapter-5/sprint4_figura_299.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
+**Figura 300**
+
+*Prueba de aceptación del acceso con un token de sesión inválido (401)*
+
+<img src="../assets/chapter-5/sprint4_figura_300.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
 <div style="height:16px"></div>
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
@@ -6315,12 +6592,90 @@ el envío de mensajes de WhatsApp con Twilio (#16).
 <div style="height:8px"></div>
 
 
+En el Sprint 4 se documentan con OpenAPI las 4 operaciones de autenticación, que se visualizan mediante Scalar. Hay registro, inicio de sesión con JWT y recuperación de contraseña. Los demás endpoints permanecen abiertos: con sesión usan el negocio del usuario y sin sesión usan el negocio de demostración. Un token inválido o vencido se rechaza con 401.
+
+- Repositorio de Web Services: <a href="https://github.com/InventiaStock/smartstock-backend" style="color:#2563eb">https://github.com/InventiaStock/smartstock-backend</a>
+
+- Documentación desplegada (Scalar): <a href="https://smartstock-backend-kj6m.onrender.com/scalar/v1" style="color:#2563eb">https://smartstock-backend-kj6m.onrender.com/scalar/v1</a>
+
+- Contrato OpenAPI (JSON): <a href="https://smartstock-backend-kj6m.onrender.com/openapi/v1.json" style="color:#2563eb">https://smartstock-backend-kj6m.onrender.com/openapi/v1.json</a>
+
+**Tabla 60**
+
+*Documentación de los endpoints de autenticación del Sprint 4*
+
+<div style="zoom:0.75;">
+
+<table style="width:100%; word-break:break-word;">
+<tbody>
+<tr><th>Endpoint</th><th>Método</th><th>Acción</th><th>Parámetros</th><th>Ejemplo de request</th><th>Response y explicación</th><th>Historia</th></tr>
+<tr><td>/api/auth/register</td><td>POST</td><td>Registra un negocio y su propietario.</td><td>Cuerpo JSON: businessName, email, password, businessType.</td><td>{ "email": "qa.owner@example.com", "password": "********" }</td><td>201: token, email, businessName, businessType. 400 INCOMPLETE. 409 EMAIL_TAKEN.</td><td>US01</td></tr>
+<tr><td>/api/auth/login</td><td>POST</td><td>Inicia sesión y devuelve un token.</td><td>Cuerpo JSON: email, password.</td><td>{ "email": "qa.owner@example.com", "password": "********" }</td><td>200: token, email, businessName, businessType. 401 INVALID_CREDENTIALS.</td><td>US02, TS04</td></tr>
+<tr><td>/api/auth/forgot-password</td><td>POST</td><td>Solicita el enlace de recuperación.</td><td>Cuerpo JSON: email.</td><td>{ "email": "usuario.prueba@example.com" }</td><td>200: sent, email, expiresInHours. 400 INCOMPLETE.</td><td>US03</td></tr>
+<tr><td>/api/auth/reset-password</td><td>POST</td><td>Guarda la nueva contraseña.</td><td>Cuerpo JSON: token, password.</td><td>{ "token": "********", "password": "********" }</td><td>204 sin contenido. 400 INCOMPLETE, INVALID_RESET_TOKEN o RESET_LINK_EXPIRED.</td><td>US03</td></tr>
+</tbody>
+</table>
+
+</div>
+
+*Nota.* Elaboración propia.
+
+**Figura 301**
+
+*Registro de cuenta en Scalar (respuesta 201)*
+
+<img src="../assets/chapter-5/sprint4_figura_301.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
+**Figura 302**
+
+*Inicio de sesión correcto en Scalar (respuesta 200)*
+
+<img src="../assets/chapter-5/sprint4_figura_302.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
+**Figura 303**
+
+*Inicio de sesión rechazado en Scalar (respuesta 401)*
+
+<img src="../assets/chapter-5/sprint4_figura_303.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
+**Figura 304**
+
+*POST /api/auth/forgot-password en Scalar (US03)*
+
+<img src="../assets/chapter-5/sprint4_figura_304.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
+**Figura 305**
+
+*POST /api/auth/reset-password en Scalar (US03)*
+
+<img src="../assets/chapter-5/sprint4_figura_305.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
 <div style="height:16px"></div>
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
 
 <div style="height:8px"></div>
 
+
+Durante el Sprint 4, el alcance de despliegue incluye los Web Services con autenticación, la Web Application final y el Landing Page con el video final. Los Web Services se publican en Render, mientras que la Web Application y el Landing Page se publican en GitHub Pages.
+
+Las actividades de despliegue de los Web Services fueron: (1) configurar en Render, antes del release, las variables de entorno de autenticación: Jwt\_\_Secret (clave con la que se firma el token, de 32 caracteres como mínimo) y Frontend\_\_BaseUrl (dirección de la Web Application, que se usa para armar el enlace del correo de recuperación); además, se mantuvieron las variables Smtp\_\_Host, Smtp\_\_Port, Smtp\_\_User, Smtp\_\_Password, Smtp\_\_From y la cadena de conexión a la base de datos en Aiven; (2) integrar la versión en main mediante la rama release/1.1.0 (PR \#24), etiquetada como v1.1.0; (3) desplegar en Render el commit 993f854 de main mediante un despliegue manual (Manual Deploy) y comprobar que quedó en estado Live; (4) comprobar que el Landing Page sigue publicado en <a href="https://inventiastock.github.io/smartstock-landing-page/" style="color:#2563eb">https://inventiastock.github.io/smartstock-landing-page/</a>.
+
+La base de datos MySQL en Aiven no necesitó cambios, porque las tablas de IAM ya existían desde el Sprint 3. Como el servicio de correo es el buzón de pruebas de Mailtrap, los correos de registro y de recuperación llegan a ese buzón y no a correos reales. Además, Mailtrap limita los envíos por segundo, por lo que en las pruebas se debe esperar al menos 10 segundos entre el registro y la recuperación.
+
+El despliegue se verificó abriendo <a href="https://smartstock-backend-kj6m.onrender.com/health" style="color:#2563eb">https://smartstock-backend-kj6m.onrender.com/health</a>, que responde {"status":"ok"}; revisando en <a href="https://smartstock-backend-kj6m.onrender.com/scalar/v1" style="color:#2563eb">https://smartstock-backend-kj6m.onrender.com/scalar/v1</a> la sección IAM con sus cuatro operaciones (register, login, forgot-password y reset-password); y probando con datos de prueba el registro, que responde 201 con un token, y el inicio de sesión, que responde 200 con un token.
+
+La Web Application se publicó integrando la rama release/1.2.0 en main mediante el pull request \#25 del repositorio smartstock-frontend. El workflow Deploy frontend to GitHub Pages finalizó correctamente en el commit a1dde12 y la versión se etiquetó como v1.2.0. La Figura 312 muestra la aplicación publicada con una sesión iniciada. El Landing Page, con el video final, se publicó desde main en el commit 37f9faf y se etiquetó como v1.2.0.
 
 **Tabla 61**
 
@@ -6337,12 +6692,121 @@ el envío de mensajes de WhatsApp con Twilio (#16).
 
 *Nota.* Elaboración propia.
 
+**Figura 306**
+
+*Despliegue exitoso del release 1.1.0 en Render*
+
+<img src="../assets/chapter-5/sprint4_figura_306.jpg" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
+**Figura 307**
+
+*Variables de entorno de los Web Services en Render, con valores ocultos*
+
+<img src="../assets/chapter-5/sprint4_figura_307.jpg" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
+**Figura 308**
+
+*Historial de despliegues de los Web Services en Render*
+
+<img src="../assets/chapter-5/sprint4_figura_308.jpg" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
+**Figura 309**
+
+*Verificación del estado de los Web Services desplegados*
+
+<img src="../assets/chapter-5/sprint4_figura_309.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
+**Figura 310**
+
+*Documentación desplegada de los endpoints de autenticación en Scalar*
+
+<img src="../assets/chapter-5/sprint4_figura_310.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
+**Figura 311**
+
+*Landing Page de SmartStock desplegado*
+
+<img src="../assets/chapter-5/sprint4_figura_311.jpg" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
+**Figura 312**
+
+*Web Application de SmartStock desplegada*
+
+<img src="../assets/chapter-5/sprint4_figura_312.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
 <div style="height:16px"></div>
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
 <div style="height:8px"></div>
 
+
+Durante el Sprint 4, el equipo organizó la implementación según los aspectos definidos en la sección 5.2.4.2. El flujo de trabajo establecido se resume en la siguiente tabla:
+
+**Tabla 62**
+
+*Flujo de ramas de GitFlow del Sprint 4*
+
+<table style="width:100%; word-break:break-word;">
+<tbody>
+<tr><th>Rama</th><th>Nace de</th><th>Se integra en</th><th>Regla</th></tr>
+<tr><td>main</td><td>—</td><td>—</td><td>Recibe únicamente las versiones publicadas; protegida, solo se modifica mediante pull request.</td></tr>
+<tr><td>develop</td><td>—</td><td>—</td><td>Concentra el avance acumulado del sprint.</td></tr>
+<tr><td>feature/&lt;nombre&gt; y test/&lt;nombre&gt;</td><td>develop</td><td>develop</td><td>Una rama corta por grupo de tareas; se integra mediante pull request revisado por otro integrante, con merge commit.</td></tr>
+<tr><td>release/&lt;versión&gt;</td><td>develop</td><td>main y de vuelta a develop</td><td>Prepara la versión a entregar; al integrarse en main se etiqueta con versionado semántico (vX.Y.Z).</td></tr>
+<tr><td>hotfix/&lt;nombre&gt;</td><td>main</td><td>main y de vuelta a develop</td><td>Corrige un error detectado en la versión publicada.</td></tr>
+</tbody>
+</table>
+
+*Nota.* Elaboración propia.
+
+Los mensajes de commit siguen Conventional Commits, en inglés y en minúsculas, con el identificador de la tarea en el cuerpo, por ejemplo feat(iam): add password reset rules.
+
+**Analíticos de colaboración de los repositorios**
+
+Durante el Sprint 4, el repositorio smartstock-backend registró 16 commits, sin contar los merge commits: Lorena (Lore-MS), 6; Ruth (Yiya-ciber), 3; Candy (candyvizz), 3; Leonardo (leonardoXd1323), 2; y Geraldine (geral07-UNIV), 2. La Figura 313 muestra el historial completo de la rama develop, con 50 commits de los cinco integrantes, por lo que incluye también el trabajo de sprints anteriores.
+
+En este repositorio se integraron siete pull requests del Sprint 4, del \#18 al \#24. El pull request \#24 integró la rama release/1.1.0 en main, y esa versión se etiquetó como v1.1.0 en el commit 993f854. La Figura 314 resume la actividad del 23/11/2026 al 30/11/2026, periodo en el que figuran siete pull requests integrados y ninguno abierto, además de 16 commits de cinco autores, sin contar los merge commits. La Figura 315 muestra las ramas y sus integraciones.
+
+En smartstock-frontend se registraron 3 commits de Leonardo, integrados en develop mediante el pull request \#24 de ese repositorio. Luego, el pull request \#25 integró la rama release/1.2.0 en main y la versión se publicó como v1.2.0. En smartstock-landing-page se registraron 2 commits de Candy, integrados mediante los pull requests \#5 al \#8 y publicados en la versión v1.2.0.
+
+**Figura 313**
+
+*Contributors del repositorio smartstock-backend*
+
+<img src="../assets/chapter-5/sprint4_figura_313.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
+**Figura 314**
+
+*Pulse del repositorio smartstock-backend*
+
+<img src="../assets/chapter-5/sprint4_figura_314.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
+**Figura 315**
+
+*Network graph del repositorio smartstock-backend*
+
+<img src="../assets/chapter-5/sprint4_figura_315.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
 
 <div style="height:16px"></div>
 
@@ -7218,7 +7682,9 @@ lectura distinta o ninguna, lo que muestra que los términos no se
 corresponden con el lenguaje del usuario. Además, al cierre de su
 entrevista Lincoln pidió que se explique cómo funciona el sensor.
 
-**Figura 289**
+Asimismo, Marleny Araujo, propietaria de una bodega, consideró que la pantalla de Sensores fue la menos clara y pidió más información sobre qué hacer cuando un sensor no funciona, aunque atribuyó su duda a que es algo nuevo para ella.
+
+**Figura 317**
 
 *Pantalla de Sensores con la columna de estado (En línea, Desconectado*
 
@@ -7226,7 +7692,7 @@ y Disponible)
 
 <img src="../assets/chapter-5/figura_289.png" style="max-height:6.6cm">
 
-*Nota.* Captura de la entrevista a José Martín Montañez (inicio 00:05). Elaboración propia.
+*Nota.* Captura de la entrevista a José Martín Montañez (inicio 00:00). Elaboración propia.
 
 **Recomendación:**
 
@@ -7252,13 +7718,13 @@ botón Nueva venta. Dos de tres participantes que realizaron esta tarea
 no encontraron la acción principal de la pantalla, por lo que la acción
 de registrar y la de consultar una venta no se diferencian con claridad.
 
-**Figura 290**
+**Figura 318**
 
-***Pantalla de Ventas con las opciones Nueva venta y Comprobante***
+*Pantalla de Ventas con las opciones Nueva venta y Comprobante*
 
 <img src="../assets/chapter-5/figura_290.png" style="max-height:6.6cm">
 
-*Nota.* Captura de la entrevista a Cristopher Benavides (inicio 07:47). Elaboración propia.
+*Nota.* Captura de la entrevista a Cristopher Benavides (inicio 07:42). Elaboración propia.
 
 **Recomendación:**
 
@@ -7282,13 +7748,13 @@ surgieron en ambos segmentos y corresponden a la función que diferencia
 a SmartStock, por lo que la información de ayuda no resulta fácil de
 encontrar para el usuario.
 
-**Figura 291**
+**Figura 319**
 
-***Landing Page, sección donde se mencionan los sensores de peso***
+*Landing Page, sección donde se mencionan los sensores de peso*
 
 <img src="../assets/chapter-5/figura_291.png" style="max-height:6.6cm">
 
-*Nota.* Captura de la entrevista a Ruth Osorio (inicio 27:13). Elaboración propia.
+*Nota.* Captura de la entrevista a Ruth Osorio (inicio 27:08). Elaboración propia.
 
 **Recomendación:**
 
@@ -7310,13 +7776,13 @@ sus proveedores llegan con 15, 20, 30 y hasta 40 ítems y digitarlos uno
 por uno toma mucho tiempo. El problema fue señalado por un solo
 participante, pero afecta a una tarea que el negocio repite a diario.
 
-**Figura 292**
+**Figura 320**
 
-***Formulario Nueva compra de la aplicación web***
+*Formulario Nueva compra de la aplicación web*
 
 <img src="../assets/chapter-5/figura_292.png" style="max-height:6.6cm">
 
-*Nota.* Captura de la entrevista a José Martín Montañez (inicio 00:05). Elaboración propia.
+*Nota.* Captura de la entrevista a José Martín Montañez (inicio 00:00). Elaboración propia.
 
 **Recomendación:**
 
@@ -7339,13 +7805,15 @@ Los participantes entendieron bien qué hacer ante la alerta (contactar
 al proveedor o hacer el pedido), por lo que el problema es leve: el
 atajo hacia la compra no fue evidente durante la demostración.
 
-**Figura 293**
+Por su parte, Marleny Araujo valoró que la alerta incluya el botón para registrar la compra, una opinión favorable a mantener visible este acceso.
 
-***Pantalla de Alertas de stock bajo***
+**Figura 321**
+
+*Pantalla de Alertas de stock bajo*
 
 <img src="../assets/chapter-5/figura_293.png" style="max-height:6.6cm">
 
-*Nota.* Captura de la entrevista a Lincoln Bruno (inicio 20:41). Elaboración propia.
+*Nota.* Captura de la entrevista a Lincoln Bruno (inicio 20:37). Elaboración propia.
 
 **Recomendación:**
 

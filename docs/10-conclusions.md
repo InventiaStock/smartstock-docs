@@ -120,4 +120,67 @@ Implicaciones para el producto. En la evaluación de usabilidad destacaron la in
 
 <div style="height:8px"></div>
 
+En esta sección se presenta el video About-the-Team de InventiaStock, en el cual se muestra el proceso de trabajo colaborativo desarrollado por las cinco integrantes durante los cuatro sprints del proyecto SmartStock. El video describe la organización del equipo, la distribución de responsabilidades, la planificación de actividades y el seguimiento de tareas mediante herramientas como GitHub, Trello y Excel. Asimismo, presenta los principales avances alcanzados en cada sprint, desde el desarrollo de la Landing Page y la Web App hasta la implementación del backend y las funcionalidades de autenticación. Además, se explican las dificultades enfrentadas, las decisiones tomadas para superarlas y los aprendizajes obtenidos durante el desarrollo del proyecto. Finalmente, se incluyen los testimonios de las cinco integrantes, quienes describen sus aportes individuales, los logros alcanzados y las competencias técnicas y colaborativas fortalecidas a lo largo del curso.
+
+**Figura 323**
+
+*Captura del video About-the-Team de SmartStock (7:52)*
+
+<img src="../assets/chapter-5/abouttheteam.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
+**Nombre del archivo:**
+
+upc-pre-202620-1asi0730-8168-inventiastock-about-the-team-sprint-4.mp4
+
+**Duración:** 7:52 minutos
+
+**Distribución del contenido del video:**
+
+<table style="width:100%; word-break:break-word;">
+<tbody>
+<tr>
+<th>Parte</th>
+<th>Inicio</th>
+</tr>
+<tr>
+<td>Presentación del equipo y retrospectiva</td>
+<td>00:00:00</td>
+</tr>
+<tr>
+<td>Testimonio de Lorena</td>
+<td>00:03:00</td>
+</tr>
+<tr>
+<td>Testimonio de Ruth</td>
+<td>00:04:00</td>
+</tr>
+<tr>
+<td>Testimonio de Leo</td>
+<td>00:04:54</td>
+</tr>
+<tr>
+<td>Testimonio de Candy</td>
+<td>00:05:34</td>
+</tr>
+<tr>
+<td>Testimonio de Geraldine</td>
+<td>00:06:15</td>
+</tr>
+<tr>
+<td>Reflexión y cierre</td>
+<td>00:07:17</td>
+</tr>
+</tbody>
+</table>
+
+**Video About-the-Team (Microsoft Stream):**
+
+<a href="https://upcedupe-my.sharepoint.com/%3Av%3A/g/personal/u20241f205_upc_edu_pe/IQAfQxYGr6zIT4drbkRViAC0AUwKlR67LoCWYPtvsxheFIs?e=qc2Ke6" style="color:#2563eb">https://upcedupe-my.sharepoint.com/&#58;v&#58;/g/personal/u20241f205_upc_edu_pe/IQAfQxYGr6zIT4drbkRViAC0AUwKlR67LoCWYPtvsxheFIs?e=qc2Ke6</a>
+
+**Video About-the-Team (YouTube):**
+
+<a href="https://youtu.be/33r9JR7VIto" style="color:#2563eb">https://youtu.be/33r9JR7VIto</a>
+
 </div>
