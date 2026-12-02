@@ -2182,9 +2182,20 @@ Nota. Elaboración propia
 
 <div style="page-break-before:always"></div>
 
+<div style="zoom:0.6;">
+
+
 ## Capítulo III: Requirements Specification 
 
+<div style="height:8px"></div>
+
+
+<div style="height:16px"></div>
+
 ## 3.1. User Stories
+
+<div style="height:8px"></div>
+
 
 Nota sobre roles: SmartStock cuenta con un único actor real, el Store
 Owner/Manager (Propietario/Administrador del negocio). Por ello, las
@@ -2199,32 +2210,36 @@ que sostiene a las User Stories.
 
 - **Epics:**
 
-**Tabla 16**
+**Tabla 15**
 
 *Epics de SmartStock*
 
-| **Epic ID** | **Título**                                      | **Descripción**                                                                                                                                                                                                                                                                                                                                                             |
-|-------------|-------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **EP01**    | Gestión de cuenta y autenticación de usuarios   | **Como** administrador de mi negocio, **quiero** registrarme, iniciar sesión y recuperar el acceso a mi cuenta de forma segura, **para** gestionar mi inventario en SmartStock en cualquier momento.                                                                                                                                                                        |
-| **EP02**    | Configuración y vinculación de sensores IoT     | **Como** administrador de mi negocio, **quiero** vincular y configurar mis sensores de peso IoT sobre cada producto, **para** que el sistema monitoree automáticamente mi inventario físico.                                                                                                                                                                                |
-| **EP03**    | Monitoreo de inventario en tiempo real          | **Como** administrador de mi negocio, **quiero** visualizar el nivel de stock de mis productos en tiempo real a partir de las lecturas de los sensores, **para** tomar decisiones oportunas de reposición.                                                                                                                                                                  |
-| **EP04**    | Alertas y notificaciones de stock bajo          | **Como** administrador de mi negocio, **quiero** recibir notificaciones automáticas por correo electrónico o WhatsApp cuando el stock de un producto llegue al umbral mínimo, **para** coordinar su reposición a tiempo.                                                                                                                                                    |
-| **EP05**    | Comparación de inventario físico vs. registrado | **Como** administrador de minimarket, **quiero** comparar el peso físico detectado por los sensores con la cantidad registrada en el sistema, **para** detectar mermas o errores de conteo a tiempo. Para bodegas de barrio, esta detección se resuelve de forma automática mediante alertas de discrepancia (EP04), sin necesidad de una pantalla de comparación dedicada. |
-| **EP06**    | Gestión de catálogo de productos                | **Como** administrador de mi negocio, **quiero** registrar y editar los productos de mi catálogo, **para** mantener actualizada la información monitoreada por SmartStock.                                                                                                                                                                                                  |
-| **EP07**    | Reportes y dashboard de inventario              | **Como** administrador de mi negocio, **quiero** visualizar un dashboard con el resumen general del estado de mi inventario y, en el caso de minimarkets, generar reportes de consumo, ventas, compras y movimientos de inventario, **para** tener una vista rápida de mi negocio y tomar mejores decisiones de reposición y compra.                                        |
-| **EP08**    | Sitio web estático (Landing Page)               | **Como** visitante del sitio web de SmartStock, general o de un segmento específico (bodegas de barrio o minimarkets), **quiero** conocer la propuesta de valor, casos de uso, planes y evidencia social del producto, **para** decidir si me registro o solicito una demostración.                                                                                         |
-| **EP09**    | Servicios RESTful de la API                     | **Como** developer, **quiero** exponer los servicios RESTful necesarios para la recepción de lecturas de sensores, autenticación, consulta de stock, estado de sensores, notificaciones, comparación de inventario, ventas, compras, proveedores y movimientos de stock, **para** soportar el funcionamiento de las aplicaciones web y de los dispositivos IoT.             |
-| **EP10**    | Gestión de ventas                               | **Como** administrador de mi negocio, **quiero** registrar y consultar mis ventas, **para** controlar lo que sale de mi inventario y mantener mi stock registrado actualizado.                                                                                                                                                                                              |
-| **EP11**    | Gestión de compras y proveedores                | **Como** administrador de mi negocio, **quiero** registrar a mis proveedores y las compras que les hago, **para** controlar lo que entra a mi inventario y reponer a tiempo los productos con stock bajo.                                                                                                                                                                   |
+<table style="font-size:10pt; word-break:break-word; table-layout:fixed; width:100%;">
+<colgroup><col style="width:10%"><col style="width:22%"><col style="width:68%"></colgroup>
+<tbody>
+<tr><th>Epic ID</th><th>Título</th><th>Descripción</th></tr>
+<tr><td><b>EP01</b></td><td>Gestión de cuenta y autenticación de usuarios</td><td><b>Como</b> administrador de mi negocio, <b>quiero</b> registrarme, iniciar sesión y recuperar el acceso a mi cuenta de forma segura, <b>para</b> gestionar mi inventario en SmartStock en cualquier momento.</td></tr>
+<tr><td><b>EP02</b></td><td>Configuración y vinculación de sensores IoT</td><td><b>Como</b> administrador de mi negocio, <b>quiero</b> vincular y configurar mis sensores de peso IoT sobre cada producto, <b>para</b> que el sistema monitoree automáticamente mi inventario físico.</td></tr>
+<tr><td><b>EP03</b></td><td>Monitoreo de inventario en tiempo real</td><td><b>Como</b> administrador de mi negocio, <b>quiero</b> visualizar el nivel de stock de mis productos en tiempo real a partir de las lecturas de los sensores, <b>para</b> tomar decisiones oportunas de reposición.</td></tr>
+<tr><td><b>EP04</b></td><td>Alertas y notificaciones de stock bajo</td><td><b>Como</b> administrador de mi negocio, <b>quiero</b> recibir notificaciones automáticas por correo electrónico o WhatsApp cuando el stock de un producto llegue al umbral mínimo, <b>para</b> coordinar su reposición a tiempo.</td></tr>
+<tr><td><b>EP05</b></td><td>Comparación de inventario físico vs. registrado</td><td><b>Como</b> administrador de minimarket, <b>quiero</b> comparar el peso físico detectado por los sensores con la cantidad registrada en el sistema, <b>para</b> detectar mermas o errores de conteo a tiempo. Para bodegas de barrio, esta detección se resuelve de forma automática mediante alertas de discrepancia (EP04), sin necesidad de una pantalla de comparación dedicada.</td></tr>
+<tr><td><b>EP06</b></td><td>Gestión de catálogo de productos</td><td><b>Como</b> administrador de mi negocio, <b>quiero</b> registrar y editar los productos de mi catálogo, <b>para</b> mantener actualizada la información monitoreada por SmartStock.</td></tr>
+<tr><td><b>EP07</b></td><td>Reportes y dashboard de inventario</td><td><b>Como</b> administrador de mi negocio, <b>quiero</b> visualizar un dashboard con el resumen general del estado de mi inventario y, en el caso de minimarkets, generar reportes de consumo, ventas, compras y movimientos de inventario, <b>para</b> tener una vista rápida de mi negocio y tomar mejores decisiones de reposición y compra.</td></tr>
+<tr><td><b>EP08</b></td><td>Sitio web estático (Landing Page)</td><td><b>Como</b> visitante del sitio web de SmartStock, general o de un segmento específico (bodegas de barrio o minimarkets), <b>quiero</b> conocer la propuesta de valor, casos de uso, planes y evidencia social del producto, <b>para</b> decidir si me registro o solicito una demostración.</td></tr>
+<tr><td><b>EP09</b></td><td>Servicios RESTful de la API</td><td><b>Como</b> developer, <b>quiero</b> exponer los servicios RESTful necesarios para la recepción de lecturas de sensores, autenticación, consulta de stock, estado de sensores, notificaciones, comparación de inventario, ventas, compras, proveedores y movimientos de stock, <b>para</b> soportar el funcionamiento de las aplicaciones web y de los dispositivos IoT.</td></tr>
+<tr><td><b>EP10</b></td><td>Gestión de ventas</td><td><b>Como</b> administrador de mi negocio, <b>quiero</b> registrar y consultar mis ventas, <b>para</b> controlar lo que sale de mi inventario y mantener mi stock registrado actualizado.</td></tr>
+<tr><td><b>EP11</b></td><td>Gestión de compras y proveedores</td><td><b>Como</b> administrador de mi negocio, <b>quiero</b> registrar a mis proveedores y las compras que les hago, <b>para</b> controlar lo que entra a mi inventario y reponer a tiempo los productos con stock bajo.</td></tr>
+</tbody>
+</table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
-**Tabla 17**
+**Tabla 16**
 
 *User Stories y Technical Stories de SmartStock*
 
-<table>
-
+<table style="font-size:10pt; word-break:break-word; table-layout:fixed; width:100%;">
+<colgroup><col style="width:9%"><col style="width:16%"><col style="width:26%"><col style="width:38%"><col style="width:11%"></colgroup>
 <tbody>
 <tr class="header">
 <th><strong>Story ID</strong></th>
@@ -2247,7 +2262,7 @@ válido, una contraseña y los datos de su negocio,</p>
 <p><strong>When</strong> el usuario confirma el registro,</p>
 <p><strong>Then</strong> el sistema crea la cuenta y la asocia al
 negocio registrado,</p>
-<p><strong>And</strong> envía un correo de confirmación de registro.</p>
+<p><strong>And</strong> inicia la sesión del usuario.</p>
 <p><strong>Scenario 2: Correo ya registrado</strong></p>
 <p><strong>Given</strong> el correo electrónico ingresado ya está
 registrado en el sistema,</p>
@@ -2258,9 +2273,14 @@ correo ya se encuentra en uso.</p>
 <p><strong>Given</strong> el usuario selecciona el tipo de negocio
 (bodega de barrio o minimarket) durante el registro,</p>
 <p><strong>When</strong> el usuario confirma el registro,</p>
-<p><strong>Then</strong> el sistema asocia el tipo de negocio a la
-cuenta y habilita el conjunto de funcionalidades correspondiente a dicho
-tipo de negocio.</p></td>
+<p><strong>Then</strong> el sistema guarda el tipo de negocio junto
+con los datos de la cuenta.</p>
+<p><strong>Scenario 4: Datos incompletos</strong></p>
+<p><strong>Given</strong> el usuario deja vacío un campo obligatorio
+del formulario,</p>
+<p><strong>When</strong> el usuario intenta completar el registro,</p>
+<p><strong>Then</strong> el sistema rechaza el registro e indica los
+datos que faltan.</p></td>
 <td><strong>EP01</strong></td>
 </tr>
 <tr class="header">
@@ -2299,20 +2319,19 @@ asociado a su cuenta,</p>
 contraseña,</p>
 <p><strong>Then</strong> el sistema envía un enlace de restablecimiento
 al correo registrado, el cual expira transcurridas 24 horas desde su
-generación.<br />
-<br />
-<strong>Escenario 2: Restablecimiento con enlace vigente<br />
-Given</strong> el usuario abre el enlace de restablecimiento antes de
-que transcurran 24 horas desde su generación,<br />
-<strong>When</strong> ingresa una nueva contraseña válida y la
-confirma,<br />
-<strong>Then</strong> el sistema actualiza la contraseña y permite
+generación.</p>
+<p><strong>Scenario 2: Restablecimiento con enlace vigente</strong></p>
+<p><strong>Given</strong> el usuario abre el enlace de restablecimiento antes de
+que transcurran 24 horas desde su generación,</p>
+<p><strong>When</strong> ingresa una nueva contraseña válida y la
+confirma,</p>
+<p><strong>Then</strong> el sistema actualiza la contraseña y permite
 iniciar sesión con ella.</p>
-<p><strong>Scenario 3: Enlace vencido<br />
-Given</strong> el enlace de restablecimiento fue generado hace más de 24
-horas,<br />
-<strong>When</strong> el usuario intenta usarlo,<br />
-<strong>Then</strong> el sistema rechaza el restablecimiento e indica
+<p><strong>Scenario 3: Enlace vencido</strong></p>
+<p><strong>Given</strong> el enlace de restablecimiento fue generado hace más de 24
+horas,</p>
+<p><strong>When</strong> el usuario intenta usarlo,</p>
+<p><strong>Then</strong> el sistema rechaza el restablecimiento e indica
 que el enlace expiró.</p></td>
 <td><strong>EP01</strong></td>
 </tr>
@@ -2990,12 +3009,12 @@ condición de alerta.</p></td>
 </tr>
 <tr class="header">
 <td><strong>TS04</strong></td>
-<td>Endpoint de autenticación de usuarios <strong>(Sprint
-4)</strong></td>
-<td><strong>Como</strong> developer, <strong>quiero</strong> exponer un
-endpoint POST /api/auth/login que valide las credenciales del usuario y
-retorne un token de autenticación, <strong>para</strong> proteger el
-acceso a los servicios de la API.</td>
+<td>Endpoint de autenticación de usuarios</td>
+<td><strong>Como</strong> developer, <strong>quiero</strong> exponer los
+endpoints de registro, inicio de sesión y recuperación de contraseña que
+validen los datos del usuario y retornen un token firmado,
+<strong>para</strong> identificar al usuario y su negocio en las
+solicitudes a la API.</td>
 <td><p><strong>Scenario 1: Credenciales válidas</strong></p>
 <p><strong>Given</strong> el cliente envía una solicitud POST a
 /api/auth/login con un correo electrónico y una contraseña que coinciden
@@ -3009,7 +3028,30 @@ y un token de autenticación.</p>
 registrada,</p>
 <p><strong>When</strong> el sistema valida las credenciales,</p>
 <p><strong>Then</strong> el sistema responde con el código de estado 401
-y no genera ningún token.</p></td>
+y no genera ningún token.</p>
+<p><strong>Scenario 3: Registro de cuenta</strong></p>
+<p><strong>Given</strong> el cliente tiene los datos completos de un
+negocio y un correo no registrado,</p>
+<p><strong>When</strong> envía una solicitud POST a /api/auth/register,</p>
+<p><strong>Then</strong> el sistema responde con el código de estado 201
+y un token de autenticación.</p>
+<p><strong>Scenario 4: Correo ya registrado</strong></p>
+<p><strong>Given</strong> existe una cuenta con el correo enviado,</p>
+<p><strong>When</strong> el cliente envía una solicitud POST a
+/api/auth/register,</p>
+<p><strong>Then</strong> el sistema responde con el código de estado 409.</p>
+<p><strong>Scenario 5: Solicitud de recuperación</strong></p>
+<p><strong>Given</strong> el cliente envía un correo con formato válido,</p>
+<p><strong>When</strong> envía una solicitud POST a
+/api/auth/forgot-password,</p>
+<p><strong>Then</strong> el sistema responde con el código de estado 200
+sin revelar si la cuenta existe.</p>
+<p><strong>Scenario 6: Enlace vencido</strong></p>
+<p><strong>Given</strong> el enlace de restablecimiento se generó hace 24
+horas o más,</p>
+<p><strong>When</strong> el cliente envía una solicitud POST a
+/api/auth/reset-password,</p>
+<p><strong>Then</strong> el sistema responde con el código de estado 400.</p></td>
 <td><strong>EP09</strong></td>
 </tr>
 <tr class="odd">
@@ -3267,9 +3309,14 @@ y una lista vacía.</p></td>
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
+
+<div style="height:16px"></div>
 
 ## 3.2. Impact Mapping
+
+<div style="height:8px"></div>
+
 
 El Impact Mapping de SmartStock relaciona las metas del negocio con las
 personas, los cambios esperados en su comportamiento, los entregables y
@@ -3315,7 +3362,8 @@ aumentan al confirmar su recepción.
 <img src="assets/chapter-3/figura_015_07.png" style="width:11cm;max-height:none;display:block;margin:0 auto;break-before:auto">
 <img src="assets/chapter-3/figura_015_08.png" style="width:11cm;max-height:none;display:block;margin:0 auto;break-before:auto">
 <img src="assets/chapter-3/figura_015_09.png" style="width:11cm;max-height:none;display:block;margin:0 auto;break-before:auto">
-Nota. Impact mapping de SmartStock elaboración propia
+
+*Nota.* Impact mapping de SmartStock elaboración propia
 
 **Medición de las metas**
 
@@ -3364,7 +3412,12 @@ Se priorizan Compras y Ventas porque permiten registrar las entradas y salidas d
 
 SmartStock plantea un modelo de suscripción cuyo precio dependerá de las funcionalidades y la cantidad de sensores contratados. Para evaluar su viabilidad económica se deberán considerar los costos de alojamiento, mantenimiento, soporte, notificaciones y adquisición e instalación de dispositivos IoT. El uso del inventario registrado permite comenzar sin sensores e incorporarlos posteriormente, reduciendo la inversión inicial del negocio. El beneficio esperado es disminuir faltantes y tiempo de control manual. La rentabilidad deberá validarse comparando los ingresos por suscripción con los costos operativos y la disposición a pagar de los usuarios; todavía no se cuenta con cifras suficientes para afirmarla.
 
+<div style="height:16px"></div>
+
 ## 3.3. Product Backlog
+
+<div style="height:8px"></div>
+
 
 El Product Backlog de SmartStock se estructuró a partir de las User
 Stories y las Technical Stories definidas para el proyecto,
@@ -3391,7 +3444,7 @@ presenta a continuación la captura del tablero utilizado en Trello y el
 enlace de acceso correspondiente.
 
 **Enlace del Product Backlog en Trello:**
-<a href="https://trello.com/invite/b/6aa988a0941a5fb8c814af43/ATTI5eecabb28fdc9c85d7ba8336b688a97353B8B08C/trello-web" style="color:#2563eb">https://trello.com/invite/b/6aa988a0941a5fb8c814af43/ATTI5eecabb28fdc9c85d7ba8336b688a97353B8B08C/trello-web</a>
+PENDIENTE POR CORREGIR
 
 **Figura 16**
 
@@ -3399,63 +3452,67 @@ enlace de acceso correspondiente.
 
 ![Figura 16](assets/chapter-3/figura_016.png)
 
-*Nota*. Elaboración propia
+*Nota.* Elaboración propia
 
-**Tabla 18**
+**Tabla 17**
 
 *Product Backlog de SmartStock*
 
-| **\#** | **User Story ID** | **Título**                                        | **Descripción**                                                                                                                                                       | **Story Points** |
-|--------|-------------------|---------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|
-| **1**  | US16              | Información general de SmartStock                 | Como visitante, deseo conocer qué es SmartStock y qué problema resuelve, para evaluar si es útil para mi negocio.                                                     | **2**            |
-| **2**  | US17              | Casos de uso – bodegas de barrio                  | Como visitante del segmento bodegas, deseo ver casos de uso enfocados en negocios pequeños.                                                                           | **2**            |
-| **3**  | US18              | Casos de uso – minimarkets                        | Como visitante del segmento minimarkets, deseo ver casos de uso de mayor volumen.                                                                                     | **2**            |
-| **4**  | US19              | Planes y precios                                  | Como visitante, deseo ver los planes y precios, para decidir cuál se ajusta a mi presupuesto.                                                                         | **3**            |
-| **5**  | US20              | Formulario de contacto                            | Como visitante, deseo completar un formulario para solicitar una demostración.                                                                                        | **3**            |
-| **6**  | US21              | FAQ instalación de sensores                       | Como visitante, deseo ver preguntas frecuentes sobre instalación de sensores.                                                                                         | **2**            |
-| **7**  | US22              | Testimonios de dueños de bodega                   | Como visitante del segmento bodegas, deseo ver testimonios de otros clientes.                                                                                         | **2**            |
-| **8**  | US23              | Comparación frente a otras soluciones             | Como visitante del segmento minimarkets, deseo ver una comparación frente a otras soluciones.                                                                         | **3**            |
-| **9**  | US24              | Acceso a registro desde el sitio web              | Como visitante, deseo acceder a la opción de registro desde cualquier sección.                                                                                        | **1**            |
-| **10** | US01              | Registro de cuenta                                | Como administrador de mi negocio, deseo registrarme con mi correo y datos de mi negocio.                                                                              | **5**            |
-| **11** | US02              | Inicio de sesión                                  | Como administrador de mi negocio, deseo iniciar sesión para acceder al panel.                                                                                         | **3**            |
-| **12** | US03              | Recuperación de contraseña                        | Como administrador de mi negocio, deseo recuperar mi contraseña vía correo.                                                                                           | **3**            |
-| **13** | TS04              | Endpoint de autenticación (API)                   | Como developer, deseo exponer POST /api/auth/login para validar credenciales.                                                                                         | **3**            |
-| **14** | US13              | Registro de nuevo producto                        | Como administrador de mi negocio, deseo registrar un producto con nombre, categoría y peso.                                                                           | **3**            |
-| **15** | US14              | Edición de producto del catálogo                  | Como administrador de mi negocio, deseo editar la información de un producto existente, incluido su precio de venta, costo y proveedor habitual.                      | **2**            |
-| **16** | US29              | Registro de proveedor                             | Como administrador de mi negocio, deseo registrar a mis proveedores con su nombre, teléfono y correo opcional.                                                        | **2**            |
-| **17** | US30              | Registro y recepción de compra                    | Como administrador de mi negocio, deseo registrar una compra a un proveedor y marcarla como recibida para aumentar mi stock.                                          | **5**            |
-| **18** | US26              | Registro de venta                                 | Como administrador de mi negocio, deseo registrar una venta con productos y cantidades para mantener mi stock actualizado.                                            | **5**            |
-| **19** | TS13              | Modelo de datos y migraciones de ventas y compras | Como developer, deseo crear las tablas de ventas, compras, proveedores y movimientos de stock mediante migraciones.                                                   | **5**            |
-| **20** | TS14              | Registro automático de movimientos de stock       | Como developer, deseo que cada venta, compra recibida o ajuste genere un movimiento de stock.                                                                         | **5**            |
-| **21** | TS09              | Endpoints de proveedores                          | Como developer, deseo exponer POST y GET /api/proveedores.                                                                                                            | **2**            |
-| **22** | TS10              | Endpoint de registro de compras                   | Como developer, deseo exponer POST /api/compras.                                                                                                                      | **3**            |
-| **23** | TS11              | Endpoint de recepción de compras                  | Como developer, deseo exponer PATCH /api/compras/{id}/recepcion.                                                                                                      | **3**            |
-| **24** | TS07              | Endpoint de registro de ventas                    | Como developer, deseo exponer POST /api/ventas.                                                                                                                       | **3**            |
-| **25** | US32              | Registro de compra desde una alerta de stock bajo | Como administrador de mi negocio, deseo registrar una compra desde una alerta de stock bajo, con el producto y proveedor precargados.                                 | **3**            |
-| **26** | US27              | Historial de ventas                               | Como administrador de mi negocio, deseo consultar el historial de mis ventas por rango de fechas.                                                                     | **3**            |
-| **27** | US28              | Detalle de una venta                              | Como administrador de mi negocio, deseo ver el detalle de una venta.                                                                                                  | **2**            |
-| **28** | US31              | Historial de compras                              | Como administrador de mi negocio, deseo consultar el historial de mis compras por rango de fechas.                                                                    | **3**            |
-| **29** | TS08              | Endpoints de consulta de ventas                   | Como developer, deseo exponer GET /api/ventas y GET /api/ventas/{id}.                                                                                                 | **3**            |
-| **30** | TS12              | Endpoints de consulta de compras                  | Como developer, deseo exponer GET /api/compras y GET /api/compras/{id}.                                                                                               | **2**            |
-| **31** | US04              | Vinculación de sensor IoT a un producto           | Como administrador de mi negocio, deseo vincular un sensor de peso a un producto.                                                                                     | **5**            |
-| **32** | US05              | Configuración de umbral mínimo de stock           | Como administrador de mi negocio, deseo configurar el umbral mínimo por producto.                                                                                     | **3**            |
-| **33** | US06              | Estado de conexión de sensores                    | Como administrador de mi negocio, deseo ver el estado de conexión de cada sensor.                                                                                     | **3**            |
-| **34** | TS01              | Endpoint de recepción de lecturas (API)           | Como developer, deseo exponer POST /api/sensores/{id}/lecturas.                                                                                                       | **3**            |
-| **35** | TS05              | Endpoint de estado de sensor (API)                | Como developer, deseo exponer GET /api/sensores/{id}/estado.                                                                                                          | **2**            |
-| **36** | US07              | Visualización del peso actual                     | Como administrador de mi negocio, deseo ver el peso actual registrado por el sensor.                                                                                  | **3**            |
-| **37** | US08              | Listado de productos por nivel de stock           | Como administrador de mi negocio, deseo ver un listado con el nivel de stock de mis productos.                                                                        | **3**            |
-| **38** | TS02              | Endpoint de consulta de stock (API)               | Como developer, deseo exponer GET /api/productos/{id}/stock.                                                                                                          | **2**            |
-| **39** | US09              | Notificación por correo de stock bajo             | Como administrador de mi negocio, deseo recibir un correo cuando el stock llegue al umbral.                                                                           | **5**            |
-| **40** | US10              | Notificación por WhatsApp de stock bajo           | Como administrador de mi negocio, deseo recibir WhatsApp cuando el stock llegue al umbral.                                                                            | **5**            |
-| **41** | TS03              | Endpoint de notificación de stock bajo (API)      | Como developer, deseo exponer POST /api/notificaciones/stock-bajo.                                                                                                    | **3**            |
-| **42** | US11              | Comparación inventario físico vs. registrado      | Como administrador de minimarket, deseo comparar el peso físico con lo registrado.                                                                                    | **5**            |
-| **43** | US12              | Alerta por discrepancia de inventario             | Como administrador de mi negocio, deseo recibir alerta si la discrepancia supera 10%.                                                                                 | **3**            |
-| **44** | TS06              | Endpoint de comparación de inventario (API)       | Como developer, deseo exponer GET /api/inventario/comparacion/{productoId}.                                                                                           | **3**            |
-| **45** | US15              | Dashboard resumen de inventario                   | Como administrador de mi negocio, deseo ver un dashboard resumen del inventario, con las ventas y compras del día.                                                    | **5**            |
-| **46** | US25              | Reportes de consumo y movimientos de inventario   | Como administrador de minimarket, deseo generar reportes de consumo, ventas, compras y movimientos por periodo, para tomar mejores decisiones de reposición y compra. | **5**            |
-| **47** | TS15              | Endpoint de movimientos de stock                  | Como developer, deseo exponer GET /api/movimientos-stock con filtro por periodo.                                                                                      | **3**            |
+<table style="font-size:10pt; word-break:break-word; table-layout:fixed; width:100%;">
+<colgroup><col style="width:5%"><col style="width:10%"><col style="width:22%"><col style="width:53%"><col style="width:10%"></colgroup>
+<tbody>
+<tr><th>#</th><th>User Story ID</th><th>Título</th><th>Descripción</th><th>Story Points</th></tr>
+<tr><td><b>1</b></td><td>US16</td><td>Información general de SmartStock</td><td>Como visitante, deseo conocer qué es SmartStock y qué problema resuelve, para evaluar si es útil para mi negocio.</td><td><b>2</b></td></tr>
+<tr><td><b>2</b></td><td>US17</td><td>Casos de uso – bodegas de barrio</td><td>Como visitante del segmento bodegas, deseo ver casos de uso enfocados en negocios pequeños.</td><td><b>2</b></td></tr>
+<tr><td><b>3</b></td><td>US18</td><td>Casos de uso – minimarkets</td><td>Como visitante del segmento minimarkets, deseo ver casos de uso de mayor volumen.</td><td><b>2</b></td></tr>
+<tr><td><b>4</b></td><td>US19</td><td>Planes y precios</td><td>Como visitante, deseo ver los planes y precios, para decidir cuál se ajusta a mi presupuesto.</td><td><b>3</b></td></tr>
+<tr><td><b>5</b></td><td>US20</td><td>Formulario de contacto</td><td>Como visitante, deseo completar un formulario para solicitar una demostración.</td><td><b>3</b></td></tr>
+<tr><td><b>6</b></td><td>US21</td><td>FAQ instalación de sensores</td><td>Como visitante, deseo ver preguntas frecuentes sobre instalación de sensores.</td><td><b>2</b></td></tr>
+<tr><td><b>7</b></td><td>US22</td><td>Testimonios de dueños de bodega</td><td>Como visitante del segmento bodegas, deseo ver testimonios de otros clientes.</td><td><b>2</b></td></tr>
+<tr><td><b>8</b></td><td>US23</td><td>Comparación frente a otras soluciones</td><td>Como visitante del segmento minimarkets, deseo ver una comparación frente a otras soluciones.</td><td><b>3</b></td></tr>
+<tr><td><b>9</b></td><td>US24</td><td>Acceso a registro desde el sitio web</td><td>Como visitante, deseo acceder a la opción de registro desde cualquier sección.</td><td><b>1</b></td></tr>
+<tr><td><b>10</b></td><td>US01</td><td>Registro de cuenta</td><td>Como administrador de mi negocio, deseo registrarme con mi correo y datos de mi negocio.</td><td><b>5</b></td></tr>
+<tr><td><b>11</b></td><td>US02</td><td>Inicio de sesión</td><td>Como administrador de mi negocio, deseo iniciar sesión para acceder al panel.</td><td><b>3</b></td></tr>
+<tr><td><b>12</b></td><td>US03</td><td>Recuperación de contraseña</td><td>Como administrador de mi negocio, deseo recuperar mi contraseña vía correo.</td><td><b>3</b></td></tr>
+<tr><td><b>13</b></td><td>TS04</td><td>Endpoint de autenticación (API)</td><td>Como developer, deseo exponer POST /api/auth/login para validar credenciales.</td><td><b>3</b></td></tr>
+<tr><td><b>14</b></td><td>US13</td><td>Registro de nuevo producto</td><td>Como administrador de mi negocio, deseo registrar un producto con nombre, categoría y peso.</td><td><b>3</b></td></tr>
+<tr><td><b>15</b></td><td>US14</td><td>Edición de producto del catálogo</td><td>Como administrador de mi negocio, deseo editar la información de un producto existente, incluido su precio de venta, costo y proveedor habitual.</td><td><b>2</b></td></tr>
+<tr><td><b>16</b></td><td>US29</td><td>Registro de proveedor</td><td>Como administrador de mi negocio, deseo registrar a mis proveedores con su nombre, teléfono y correo opcional.</td><td><b>2</b></td></tr>
+<tr><td><b>17</b></td><td>US30</td><td>Registro y recepción de compra</td><td>Como administrador de mi negocio, deseo registrar una compra a un proveedor y marcarla como recibida para aumentar mi stock.</td><td><b>5</b></td></tr>
+<tr><td><b>18</b></td><td>US26</td><td>Registro de venta</td><td>Como administrador de mi negocio, deseo registrar una venta con productos y cantidades para mantener mi stock actualizado.</td><td><b>5</b></td></tr>
+<tr><td><b>19</b></td><td>TS13</td><td>Modelo de datos y migraciones de ventas y compras</td><td>Como developer, deseo crear las tablas de ventas, compras, proveedores y movimientos de stock mediante migraciones.</td><td><b>5</b></td></tr>
+<tr><td><b>20</b></td><td>TS14</td><td>Registro automático de movimientos de stock</td><td>Como developer, deseo que cada venta, compra recibida o ajuste genere un movimiento de stock.</td><td><b>5</b></td></tr>
+<tr><td><b>21</b></td><td>TS09</td><td>Endpoints de proveedores</td><td>Como developer, deseo exponer POST y GET /api/proveedores.</td><td><b>2</b></td></tr>
+<tr><td><b>22</b></td><td>TS10</td><td>Endpoint de registro de compras</td><td>Como developer, deseo exponer POST /api/compras.</td><td><b>3</b></td></tr>
+<tr><td><b>23</b></td><td>TS11</td><td>Endpoint de recepción de compras</td><td>Como developer, deseo exponer PATCH /api/compras/{id}/recepcion.</td><td><b>3</b></td></tr>
+<tr><td><b>24</b></td><td>TS07</td><td>Endpoint de registro de ventas</td><td>Como developer, deseo exponer POST /api/ventas.</td><td><b>3</b></td></tr>
+<tr><td><b>25</b></td><td>US32</td><td>Registro de compra desde una alerta de stock bajo</td><td>Como administrador de mi negocio, deseo registrar una compra desde una alerta de stock bajo, con el producto y proveedor precargados.</td><td><b>3</b></td></tr>
+<tr><td><b>26</b></td><td>US27</td><td>Historial de ventas</td><td>Como administrador de mi negocio, deseo consultar el historial de mis ventas por rango de fechas.</td><td><b>3</b></td></tr>
+<tr><td><b>27</b></td><td>US28</td><td>Detalle de una venta</td><td>Como administrador de mi negocio, deseo ver el detalle de una venta.</td><td><b>2</b></td></tr>
+<tr><td><b>28</b></td><td>US31</td><td>Historial de compras</td><td>Como administrador de mi negocio, deseo consultar el historial de mis compras por rango de fechas.</td><td><b>3</b></td></tr>
+<tr><td><b>29</b></td><td>TS08</td><td>Endpoints de consulta de ventas</td><td>Como developer, deseo exponer GET /api/ventas y GET /api/ventas/{id}.</td><td><b>3</b></td></tr>
+<tr><td><b>30</b></td><td>TS12</td><td>Endpoints de consulta de compras</td><td>Como developer, deseo exponer GET /api/compras y GET /api/compras/{id}.</td><td><b>2</b></td></tr>
+<tr><td><b>31</b></td><td>US04</td><td>Vinculación de sensor IoT a un producto</td><td>Como administrador de mi negocio, deseo vincular un sensor de peso a un producto.</td><td><b>5</b></td></tr>
+<tr><td><b>32</b></td><td>US05</td><td>Configuración de umbral mínimo de stock</td><td>Como administrador de mi negocio, deseo configurar el umbral mínimo por producto.</td><td><b>3</b></td></tr>
+<tr><td><b>33</b></td><td>US06</td><td>Estado de conexión de sensores</td><td>Como administrador de mi negocio, deseo ver el estado de conexión de cada sensor.</td><td><b>3</b></td></tr>
+<tr><td><b>34</b></td><td>TS01</td><td>Endpoint de recepción de lecturas (API)</td><td>Como developer, deseo exponer POST /api/sensores/{id}/lecturas.</td><td><b>3</b></td></tr>
+<tr><td><b>35</b></td><td>TS05</td><td>Endpoint de estado de sensor (API)</td><td>Como developer, deseo exponer GET /api/sensores/{id}/estado.</td><td><b>2</b></td></tr>
+<tr><td><b>36</b></td><td>US07</td><td>Visualización del peso actual</td><td>Como administrador de mi negocio, deseo ver el peso actual registrado por el sensor.</td><td><b>3</b></td></tr>
+<tr><td><b>37</b></td><td>US08</td><td>Listado de productos por nivel de stock</td><td>Como administrador de mi negocio, deseo ver un listado con el nivel de stock de mis productos.</td><td><b>3</b></td></tr>
+<tr><td><b>38</b></td><td>TS02</td><td>Endpoint de consulta de stock (API)</td><td>Como developer, deseo exponer GET /api/productos/{id}/stock.</td><td><b>2</b></td></tr>
+<tr><td><b>39</b></td><td>US09</td><td>Notificación por correo de stock bajo</td><td>Como administrador de mi negocio, deseo recibir un correo cuando el stock llegue al umbral.</td><td><b>5</b></td></tr>
+<tr><td><b>40</b></td><td>US10</td><td>Notificación por WhatsApp de stock bajo</td><td>Como administrador de mi negocio, deseo recibir WhatsApp cuando el stock llegue al umbral.</td><td><b>5</b></td></tr>
+<tr><td><b>41</b></td><td>TS03</td><td>Endpoint de notificación de stock bajo (API)</td><td>Como developer, deseo exponer POST /api/notificaciones/stock-bajo.</td><td><b>3</b></td></tr>
+<tr><td><b>42</b></td><td>US11</td><td>Comparación inventario físico vs. registrado</td><td>Como administrador de minimarket, deseo comparar el peso físico con lo registrado.</td><td><b>5</b></td></tr>
+<tr><td><b>43</b></td><td>US12</td><td>Alerta por discrepancia de inventario</td><td>Como administrador de mi negocio, deseo recibir alerta si la discrepancia supera 10%.</td><td><b>3</b></td></tr>
+<tr><td><b>44</b></td><td>TS06</td><td>Endpoint de comparación de inventario (API)</td><td>Como developer, deseo exponer GET /api/inventario/comparacion/{productoId}.</td><td><b>3</b></td></tr>
+<tr><td><b>45</b></td><td>US15</td><td>Dashboard resumen de inventario</td><td>Como administrador de mi negocio, deseo ver un dashboard resumen del inventario, con las ventas y compras del día.</td><td><b>5</b></td></tr>
+<tr><td><b>46</b></td><td>US25</td><td>Reportes de consumo y movimientos de inventario</td><td>Como administrador de minimarket, deseo generar reportes de consumo, ventas, compras y movimientos por periodo, para tomar mejores decisiones de reposición y compra.</td><td><b>5</b></td></tr>
+<tr><td><b>47</b></td><td>TS15</td><td>Endpoint de movimientos de stock</td><td>Como developer, deseo exponer GET /api/movimientos-stock con filtro por periodo.</td><td><b>3</b></td></tr>
+</tbody>
+</table>
 
-Nota. Corresponde a una tabla a base de la info de US elaboración propia
+*Nota.* Corresponde a una tabla a base de la info de US elaboración propia
 
 - **Evidencia de la técnica de priorización - Método de los 100 puntos**
 
@@ -3468,10 +3525,6 @@ reclasificaron como TS01–TS06). Las historias de Compras y Ventas
 la votación y se ubicaron en la parte alta del backlog por ser el núcleo
 del producto, por lo que no figuran en los gráficos.  
 
-##
-##
-##
-
 **Figura 17**
 
 *Lote 1: Método de los 100 puntos (US01–US011)*
@@ -3479,7 +3532,7 @@ del producto, por lo que no figuran en los gráficos.
 <img src="assets/chapter-3/figura_017.png" style="max-height:6.6cm; display: block; margin: 0 auto;">
 
 
-Nota. Evidencia de priorización mediante el Método de los 100 puntos -
+*Nota.* Evidencia de priorización mediante el Método de los 100 puntos -
 Lote 1.
 
 **Figura 18**
@@ -3489,7 +3542,7 @@ Lote 1.
 <img src="assets/chapter-3/figura_018.png" style="max-height:6.6cm; display: block; margin: 0 auto;">
 
 
-Nota. Evidencia de priorización mediante el Método de los 100 puntos -
+*Nota.* Evidencia de priorización mediante el Método de los 100 puntos -
 Lote 2.
 
 **Figura 19**
@@ -3498,13 +3551,25 @@ Lote 2.
 
 <img src="assets/chapter-3/figura_019.png" style="max-height:6.6cm; display: block; margin: 0 auto;">
 
-Nota. Evidencia de priorización mediante el Método de los 100 puntos -
+*Nota.* Evidencia de priorización mediante el Método de los 100 puntos -
 Lote 3.
+
+</div>
 
 <div style="page-break-before:always"></div>
 
+<div style="zoom:0.6;">
+
 # Capítulo IV: Product Design
+
+<div style="height:8px"></div>
+
+<div style="height:16px"></div>
+
 ## 4.1. Style Guidelines 
+
+<div style="height:8px"></div>
+
 
 En este apartado estableceremos los criterios visuales y de comunicación
 que se utilizarán en el diseño del Landing Page y de la Web
@@ -3515,7 +3580,12 @@ dirigido a propietarios y administradores de minimarkets y bodegas de
 barrio, se evitará un diseño demasiado complejo y se priorizará una
 interfaz sencilla y fácil de usar para los usuarios
 
+<div style="height:16px"></div>
+
 ### 4.1.1. General Style Guidelines
+
+<div style="height:8px"></div>
+
 
 **Branding**
 
@@ -3543,7 +3613,7 @@ acentos adicionales (cian y verde menta) incorporados para reforzar
 puntos de interés visual en etiquetas, testimonios y elementos
 decorativos:
 
-**Tabla 19**
+**Tabla 18**
 
 *Paleta de colores y tokens de diseño de SmartStock*
 
@@ -3597,7 +3667,7 @@ decorativos:
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 El blanco (#ffffff) es el fondo dominante, reforzando una identidad
 limpia y confiable, apropiada para un producto que maneja datos de
@@ -3616,7 +3686,8 @@ inventario que el producto presenta al usuario.
 *Paleta de colores de SmartStock*
 
 <img src="assets/chapter-4/figura_020.png" style="max-height:12.9cm">
-Nota. Elección y elaboración propia
+
+*Nota.* Elección y elaboración propia
 
 **Spacing**
 
@@ -3645,7 +3716,12 @@ técnico.
   - **Entusiasta – Sereno:** más cerca de Entusiasta, transmitiendo confianza y motivación para adoptar la solución.
 - **Objetivo:** facilitar la comprensión del producto y conectar con los usuarios sin recurrir a tecnicismos innecesarios.
 
+<div style="height:16px"></div>
+
 ### 4.1.2. Web Style Guidelines 
+
+<div style="height:8px"></div>
+
 
 - **Botones:** se definieron tres variantes: .btn como botón primario, con relleno en degradado de navy y estado hover con elevación (desplazamiento sutil hacia arriba) y sombra reforzada; .btn.ghost como botón secundario, con borde y sin relleno; y .btn.block como botón de ancho completo, utilizado en las tarjetas de planes. Las tres variantes cuentan con un estado hover definido.
 
@@ -3653,9 +3729,9 @@ técnico.
 
 *Botones del Landing Page: primario, secundario y de selección de plan*
 
-![Figura 21](assets/chapter-4/figura_021.png) style="width:5.05729in;height:0.56766in" /> style="width:5.01563in;height:0.39646in" />
+![Figura 21](assets/chapter-4/figura_021.png)
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 - **Formularios:** los campos de entrada utilizan un borde de 1px y un radio de 8px. El estado de error se identifica mediante aria-invalid="true", acompañado de un borde rojo \#c0392b y un mensaje de error asociado mediante aria-describedby. La validación se ejecuta en el evento blur, en lugar de realizarse mientras el usuario escribe, evitando marcar como inválido un campo que aún se encuentra en proceso de completarse.
 
@@ -3665,14 +3741,20 @@ Nota. Elaboración propia
 Landing Page*
 
 <img src="assets/chapter-4/figura_022.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 - **Foco visible:** se define :focus-visible con un outline azul de 2px en toda la interfaz, facilitando la navegación mediante teclado como parte de los criterios de accesibilidad.
 - **Avatares de testimonios:** cada testimonio incorpora un avatar circular con las iniciales de la persona sobre un fondo en degradado (rosa, azul o verde según el caso), reforzando la identificación visual de cada historia sin depender de fotografías reales.
 - **Responsive breakpoints:** se establecen dos puntos de quiebre principales: 900px, donde las grillas de 3 o 2 columnas se reducen a una sola columna; y 720px, donde la barra de navegación se transforma en un menú hamburguesa y el botón "Crear cuenta" se incorpora dentro del menú móvil. Adicionalmente, se definieron puntos de quiebre intermedios (850px, 980px y 1180px) para ajustar con mayor precisión el espaciado y la disposición de secciones específicas como testimonios y tarjetas.
 - **Reduced motion:** se respeta la configuración prefers-reduced-motion: reduce, desactivando las transiciones y animaciones para los usuarios que tienen activada esta preferencia en su sistema, como parte del compromiso de accesibilidad e inclusión declarado en el propio sitio (sección 6 de Términos y Condiciones).
 
+<div style="height:16px"></div>
+
 ## 4.2. Information Architecture 
+
+<div style="height:8px"></div>
+
 
 La arquitectura de información de SmartStock integra tanto el Landing
 Page como la Web Application dentro de una misma estructura, debido a
@@ -3692,7 +3774,8 @@ sistemas.
 *Mapa de arquitectura de información de SmartStock*
 
 <img src="assets/chapter-4/figura_023.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 El mapa de arquitectura de información representa la organización de
 ambos productos y muestra también las conexiones existentes entre ellos.
@@ -3700,7 +3783,12 @@ Asimismo, permite identificar visualmente la navegación que ya se
 encuentra implementada y aquella integración que todavía se encuentra
 pendiente.
 
+<div style="height:16px"></div>
+
 ### 4.2.1. Organization Systems 
+
+<div style="height:8px"></div>
+
 
 Para la organización visual del contenido, SmartStock utiliza diferentes
 esquemas dependiendo del tipo de información y del flujo que realiza el
@@ -3730,14 +3818,16 @@ sesión se encuentran ubicadas al final del menú.
 *Dashboard con barra lateral de la Web Application para minimarkets*
 
 <img src="assets/chapter-4/figura_024.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 **Figura 25**
 
 *Pantalla de inicio de la Web Application para bodegas de barrio*
 
 <img src="assets/chapter-4/figura_025.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 **Organización secuencial**
 
@@ -3793,7 +3883,8 @@ importantes dentro de SmartStock.
 *Pantalla de creación de cuenta con selección de segmento*
 
 <img src="assets/chapter-4/figura_026.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 Las funcionalidades disponibles se organizan dependiendo del segmento
 seleccionado por el usuario durante el registro.
@@ -3878,7 +3969,12 @@ Por este motivo, esta funcionalidad se considera una limitación conocida
 del alcance actual del proyecto y no una integración completamente
 implementada.
 
+<div style="height:16px"></div>
+
 ### 4.2.2. Labeling Systems 
+
+<div style="height:8px"></div>
+
 
 Las etiquetas utilizadas en SmartStock fueron diseñadas buscando
 mantener textos simples, cortos y fáciles de comprender.
@@ -3923,7 +4019,8 @@ opción, permitiendo mantener textos cortos sin perder claridad.
 *Pantalla de registro de producto de la Web Application*
 
 <img src="assets/chapter-4/figura_027.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 Además, tanto el Landing Page como la Web Application se encuentran
 disponibles en inglés y español.
@@ -3957,7 +4054,12 @@ sección se denomina:
 Esta diferencia fue implementada de manera intencional para utilizar una
 terminología más sencilla en el segmento de negocio más pequeño.
 
+<div style="height:16px"></div>
+
 ### 4.2.3. SEO Tags and Meta Tags 
+
+<div style="height:8px"></div>
+
 
 **Landing Page**
 
@@ -4014,7 +4116,12 @@ Esta etiqueta puede emplearse para indicar que la Web Application, al
 tratarse de un sistema protegido o autenticado, no está destinada a ser
 indexada por los motores de búsqueda.
 
+<div style="height:16px"></div>
+
 ### 4.2.4. Searching Systems 
+
+<div style="height:8px"></div>
+
 
 El sistema de búsqueda de SmartStock se encuentra implementado
 principalmente dentro de la Web Application, mientras que el Landing
@@ -4057,7 +4164,8 @@ contiene las siguientes opciones:
 *Sección Productos con búsqueda y filtro por estado*
 
 <img src="assets/chapter-4/figura_028.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 Después de realizar una búsqueda, las filas que no coinciden con los
 criterios ingresados se ocultan.
@@ -4100,7 +4208,8 @@ los resultados actualmente visibles.
 *Sección Comparación con búsqueda y filtro de discrepancias*
 
 <img src="assets/chapter-4/figura_029.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 **Alertas**
 
@@ -4126,9 +4235,15 @@ disponibles. Cada alerta conserva información relevante como:
 *Sección Alertas con pestañas por categoría*
 
 <img src="assets/chapter-4/figura_030.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
+
+<div style="height:16px"></div>
 
 ### 4.2.5. Navigation Systems 
+
+<div style="height:8px"></div>
+
 
 SmartStock utiliza diferentes sistemas de navegación para facilitar el
 desplazamiento del usuario tanto dentro del Landing Page como dentro de
@@ -4189,7 +4304,8 @@ mediante una navegación similar a un breadcrumb:
 *Sección Sensores IoT de la Web Application*
 
 <img src="assets/chapter-4/figura_031.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 Esto permite identificar la ubicación actual dentro de la aplicación y
 regresar hacia niveles anteriores.
@@ -4207,7 +4323,8 @@ mediante:
 *Pantalla de inicio de sesión de la Web Application*
 
 <img src="assets/chapter-4/figura_032.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 Sin embargo, desde el Landing Page todavía no existe una conexión
 funcional hacia la Web Application, debido a que los principales botones
@@ -4216,7 +4333,12 @@ Call to Action continúan utilizando enlaces temporales.
 Esta situación se considera una limitación conocida correspondiente al
 estado actual del proyecto.
 
+<div style="height:16px"></div>
+
 ## 4.3. Landing Page UI Design 
+
+<div style="height:8px"></div>
+
 
 El diseño de la interfaz de usuario (UI) de la página de inicio de
 SmartStock es clave para captar la atención de los administradores y
@@ -4227,7 +4349,12 @@ elemento de la página sea accesible, interactivo y fácil de usar,
 transmitiendo confianza, mientras refleja el compromiso de SmartStock
 con la innovación tecnológica y la claridad en la comunicación.
 
+<div style="height:16px"></div>
+
 ### 4.3.1. Landing Page Wireframe 
+
+<div style="height:8px"></div>
+
 
 El wireframe de SmartStock organiza de forma clara la página de inicio,
 mostrando la secuencia lógica de secciones: desde el problema de la
@@ -4241,7 +4368,8 @@ hasta los beneficios que ofrece la plataforma.
 *Interfaz principal de bienvenida del landing page de SmartStock*
 
 <img src="assets/chapter-4/figura_033.png" style="max-height:12.9cm">
-Nota. Wireframe de la estructura principal de inicio del landing page de
+
+*Nota.* Wireframe de la estructura principal de inicio del landing page de
 SmartStock en versión de escritorio.
 
 **Figura 34**
@@ -4250,7 +4378,8 @@ SmartStock en versión de escritorio.
 escritorio*
 
 <img src="assets/chapter-4/figura_034.png" style="max-height:12.9cm">
-Nota. Wireframe de la estructura de la sección de problemas y beneficios
+
+*Nota.* Wireframe de la estructura de la sección de problemas y beneficios
 de SmartStock en versión de escritorio.
 
 **Figura 35**
@@ -4259,7 +4388,8 @@ de SmartStock en versión de escritorio.
 escritorio*
 
 <img src="assets/chapter-4/figura_035.png" style="max-height:12.9cm">
-Nota. Wireframe de la estructura de la sección de casos de uso de
+
+*Nota.* Wireframe de la estructura de la sección de casos de uso de
 SmartStock en versión de escritorio.
 
 **Figura 36**
@@ -4268,7 +4398,8 @@ SmartStock en versión de escritorio.
 escritorio*
 
 <img src="assets/chapter-4/figura_036.png" style="max-height:12.9cm">
-Nota. Estructura de la sección comparativa de SmartStock en versión de
+
+*Nota.* Estructura de la sección comparativa de SmartStock en versión de
 escritorio.
 
 **Figura 37**
@@ -4277,7 +4408,8 @@ escritorio.
 escritorio*
 
 <img src="assets/chapter-4/figura_037.png" style="max-height:12.9cm">
-Nota. Estructura de la sección de planes de SmartStock en versión de
+
+*Nota.* Estructura de la sección de planes de SmartStock en versión de
 escritorio.
 
 **Figura 38**
@@ -4286,7 +4418,8 @@ escritorio.
 escritorio*
 
 <img src="assets/chapter-4/figura_038.png" style="max-height:12.9cm">
-Nota. Wireframe de la estructura de la sección de testimonios de
+
+*Nota.* Wireframe de la estructura de la sección de testimonios de
 SmartStock en versión de escritorio.
 
 **Figura 39**
@@ -4295,7 +4428,8 @@ SmartStock en versión de escritorio.
 de escritorio*
 
 <img src="assets/chapter-4/figura_039.png" style="max-height:12.9cm">
-Nota. Wireframe de la estructura de la sección de preguntas frecuentes
+
+*Nota.* Wireframe de la estructura de la sección de preguntas frecuentes
 de SmartStock en versión de escritorio.
 
 **Figura 40**
@@ -4304,7 +4438,8 @@ de SmartStock en versión de escritorio.
 escritorio*
 
 <img src="assets/chapter-4/figura_040.png" style="max-height:12.9cm">
-Nota. Wireframe de la estructura del formulario de demostración de
+
+*Nota.* Wireframe de la estructura del formulario de demostración de
 SmartStock en versión de escritorio.
 
 **Figura 41**
@@ -4313,7 +4448,7 @@ SmartStock en versión de escritorio.
 
 ![Figura 41](assets/chapter-4/figura_041.png)
 
-Nota. Wireframe del pie de página del landing page de SmartStock
+*Nota.* Wireframe del pie de página del landing page de SmartStock
 
 - **Mobile:**
 
@@ -4324,7 +4459,7 @@ móvil*
 
 ![Figura 42](assets/chapter-4/figura_042.png)
 
-Nota. Wireframe de la estructura principal de inicio del landing page de
+*Nota.* Wireframe de la estructura principal de inicio del landing page de
 SmartStock adaptada para dispositivos móviles.
 
 **Figura 43**
@@ -4334,7 +4469,7 @@ versión móvil*
 
 ![Figura 43](assets/chapter-4/figura_043.png)
 
-Nota. Wireframe de la estructura de la sección de problemas y beneficios
+*Nota.* Wireframe de la estructura de la sección de problemas y beneficios
 de SmartStock adaptada para dispositivos móviles.
 
 **Figura 44**
@@ -4343,7 +4478,7 @@ de SmartStock adaptada para dispositivos móviles.
 
 ![Figura 44](assets/chapter-4/figura_044.png)
 
-Nota. Wireframe de la estructura de la sección de casos de uso de
+*Nota.* Wireframe de la estructura de la sección de casos de uso de
 SmartStock adaptada para dispositivos móviles.
 
 **Figura 45**
@@ -4352,7 +4487,7 @@ SmartStock adaptada para dispositivos móviles.
 
 ![Figura 45](assets/chapter-4/figura_045.png)
 
-Nota. Estructura de la sección comparativa de SmartStock adaptada para
+*Nota.* Estructura de la sección comparativa de SmartStock adaptada para
 dispositivos móviles.
 
 **Figura 46**
@@ -4361,7 +4496,7 @@ dispositivos móviles.
 
 ![Figura 46](assets/chapter-4/figura_046.png)
 
-Nota. Estructura de la sección de planes de SmartStock adaptada para
+*Nota.* Estructura de la sección de planes de SmartStock adaptada para
 dispositivos móviles.
 
 **Figura 47**
@@ -4370,7 +4505,7 @@ dispositivos móviles.
 
 ![Figura 47](assets/chapter-4/figura_047.png)
 
-Nota. Wireframe de la estructura de la sección de testimonios de
+*Nota.* Wireframe de la estructura de la sección de testimonios de
 SmartStock adaptada para dispositivos móviles.
 
 **Figura 48**
@@ -4380,7 +4515,7 @@ móvil*
 
 ![Figura 48](assets/chapter-4/figura_048.png)
 
-Nota. Estructura de la sección de preguntas frecuentes adaptada para
+*Nota.* Estructura de la sección de preguntas frecuentes adaptada para
 dispositivos móviles.
 
 **Figura 49**
@@ -4389,7 +4524,7 @@ dispositivos móviles.
 
 ![Figura 49](assets/chapter-4/figura_049.png)
 
-Nota. Estructura del formulario de demostración de SmartStock adaptada
+*Nota.* Estructura del formulario de demostración de SmartStock adaptada
 para celulares
 
 **Figura 50**
@@ -4398,10 +4533,15 @@ para celulares
 
 ![Figura 50](assets/chapter-4/figura_050.png)
 
-Nota.Wireframe de la estructura del menú de navegación de SmartStock
+*Nota.* Wireframe de la estructura del menú de navegación de SmartStock
 adaptado para dispositivos móviles.
 
+<div style="height:16px"></div>
+
 ### 4.3.2. Landing Page Mock-up 
+
+<div style="height:8px"></div>
+
 
 El mock-up de la página de inicio de SmartStock actúa como un mapa
 visual que organiza la estructura y el flujo de la información, mientras
@@ -4417,7 +4557,8 @@ plataforma.
 de escritorio*
 
 <img src="assets/chapter-4/figura_051.png" style="max-height:12.9cm">
-Nota. Interfaz principal de inicio del landing page de SmartStock en
+
+*Nota.* Interfaz principal de inicio del landing page de SmartStock en
 versión de escritorio.
 
 **Figura 52**
@@ -4426,7 +4567,8 @@ versión de escritorio.
 escritorio*
 
 <img src="assets/chapter-4/figura_052.png" style="max-height:12.9cm">
-Nota. Interfaz de problemas y beneficios de SmartStock en versión de
+
+*Nota.* Interfaz de problemas y beneficios de SmartStock en versión de
 escritorio.
 
 **Figura 53**
@@ -4434,7 +4576,8 @@ escritorio.
 *Interfaz de casos de uso de SmartStock en versión de escritorio*
 
 <img src="assets/chapter-4/figura_053.png" style="max-height:12.9cm">
-Nota. Mockup de la interfaz de casos de uso de SmartStock en versión de
+
+*Nota.* Mockup de la interfaz de casos de uso de SmartStock en versión de
 escritorio.
 
 **Figura 54**
@@ -4442,7 +4585,8 @@ escritorio.
 *Interfaz de planes de SmartStock en versión de escritorio*
 
 <img src="assets/chapter-4/figura_054.png" style="max-height:12.9cm">
-Nota. Mockup de la interfaz de planes de SmartStock en versión de
+
+*Nota.* Mockup de la interfaz de planes de SmartStock en versión de
 escritorio.
 
 **Figura 55**
@@ -4450,7 +4594,8 @@ escritorio.
 *Interfaz principal de bienvenida del landing page de SmartStock*
 
 <img src="assets/chapter-4/figura_055.png" style="max-height:12.9cm">
-Nota. Imagen de la interfaz principal de bienvenida del landing page de
+
+*Nota.* Imagen de la interfaz principal de bienvenida del landing page de
 SmartStock
 
 **Figura 56**
@@ -4458,7 +4603,8 @@ SmartStock
 *Interfaz de testimonios de SmartStock en versión de escritorio*
 
 <img src="assets/chapter-4/figura_056.png" style="max-height:12.9cm">
-Nota. Mockup de la interfaz de testimonios de SmartStock en versión de
+
+*Nota.* Mockup de la interfaz de testimonios de SmartStock en versión de
 escritorio.
 
 **Figura 57**
@@ -4467,7 +4613,8 @@ escritorio.
 escritorio*
 
 <img src="assets/chapter-4/figura_057.png" style="max-height:12.9cm">
-Nota. Mockup de la interfaz de preguntas frecuentes de SmartStock en
+
+*Nota.* Mockup de la interfaz de preguntas frecuentes de SmartStock en
 versión de escritorio.
 
 **Figura 58**
@@ -4476,7 +4623,8 @@ versión de escritorio.
 escritorio*
 
 <img src="assets/chapter-4/figura_058.png" style="max-height:12.9cm">
-Nota. Interfaz del formulario de demostración de SmartStock en versión
+
+*Nota.* Interfaz del formulario de demostración de SmartStock en versión
 de escritorio.
 
 **Figura 59**
@@ -4485,7 +4633,7 @@ de escritorio.
 
 ![Figura 59](assets/chapter-4/figura_059.png)
 
-*Nota*. Mockup del pie de página de SmartStock
+*Nota.* Mockup del pie de página de SmartStock
 
 - **Mobile:**
 
@@ -4496,7 +4644,7 @@ móvil*
 
 ![Figura 60](assets/chapter-4/figura_060.png)
 
-*Nota*. Mockup de la interfaz principal de inicio del landing page de
+*Nota.* Mockup de la interfaz principal de inicio del landing page de
 SmartStock adaptada para dispositivos móviles.
 
 **Figura 61**
@@ -4505,7 +4653,7 @@ SmartStock adaptada para dispositivos móviles.
 
 ![Figura 61](assets/chapter-4/figura_061.png)
 
-*Nota*. Mockup de la interfaz de problemas y beneficios de SmartStock
+*Nota.* Mockup de la interfaz de problemas y beneficios de SmartStock
 adaptada para dispositivos móviles.
 
 **Figura 62**
@@ -4514,7 +4662,7 @@ adaptada para dispositivos móviles.
 
 ![Figura 62](assets/chapter-4/figura_062.png)
 
-*Nota*. Mockup de la interfaz de casos de uso de SmartStock para
+*Nota.* Mockup de la interfaz de casos de uso de SmartStock para
 dispositivos móviles.
 
 **Figura 63**
@@ -4523,7 +4671,7 @@ dispositivos móviles.
 
 ![Figura 63](assets/chapter-4/figura_063.png)
 
-*Nota*. Mockup de la interfaz comparativa de SmartStock adaptada para
+*Nota.* Mockup de la interfaz comparativa de SmartStock adaptada para
 dispositivos móviles.
 
 **Figura 64**
@@ -4532,7 +4680,7 @@ dispositivos móviles.
 
 ![Figura 64](assets/chapter-4/figura_064.png)
 
-*Nota*. Mockup de la interfaz de planes de SmartStock adaptada para
+*Nota.* Mockup de la interfaz de planes de SmartStock adaptada para
 dispositivos móviles.
 
 **Figura 65**
@@ -4541,7 +4689,7 @@ dispositivos móviles.
 
 ![Figura 65](assets/chapter-4/figura_065.png)
 
-*Nota*. Mockup de la interfaz de testimonios de SmartStock para
+*Nota.* Mockup de la interfaz de testimonios de SmartStock para
 dispositivos móviles.
 
 **Figura 66**
@@ -4551,7 +4699,7 @@ escritorio*
 
 ![Figura 66](assets/chapter-4/figura_066.png)
 
-*Nota*. Mockup de la interfaz de preguntas frecuentes de SmartStock
+*Nota.* Mockup de la interfaz de preguntas frecuentes de SmartStock
 adaptada para dispositivos móviles.
 
 **Figura 67**
@@ -4561,7 +4709,7 @@ escritorio*
 
 ![Figura 67](assets/chapter-4/figura_067.png)
 
-*Nota*. Mockup de la interfaz del formulario de demostración de
+*Nota.* Mockup de la interfaz del formulario de demostración de
 SmartStock adaptada para dispositivos móviles.
 
 **Figura 68**
@@ -4570,10 +4718,15 @@ SmartStock adaptada para dispositivos móviles.
 
 ![Figura 68](assets/chapter-4/figura_068.png)
 
-Nota. Mockup del menú de navegación del landing page de SmartStock
+*Nota.* Mockup del menú de navegación del landing page de SmartStock
 adaptado para dispositivos móviles.
 
+<div style="height:16px"></div>
+
 ## 4.4. Web Applications UX/UI Design 
+
+<div style="height:8px"></div>
+
 
 En esta sección se presentan los wireframes, wireflows, mock-ups y
 diagramas de flujo de usuario desarrollados para los dos segmentos
@@ -4585,7 +4738,12 @@ inventario. Asimismo, se evidencia cómo cada interfaz ha sido adaptada a
 las necesidades operativas y al nivel de digitalización particular de
 cada tipo de negocio, garantizando una navegación intuitiva y eficiente.
 
+<div style="height:16px"></div>
+
 ### 4.4.1. Web Applications Wireframes 
+
+<div style="height:8px"></div>
+
 
 - **Dueños y administradores de Minimarkets**
 
@@ -4595,7 +4753,8 @@ cada tipo de negocio, garantizando una navegación intuitiva y eficiente.
 minimarkets*
 
 <img src="assets/chapter-4/figura_069.png" style="max-height:12.9cm">
-*Nota*. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 70**
 
@@ -4603,7 +4762,8 @@ minimarkets*
 minimarkets*
 
 <img src="assets/chapter-4/figura_070.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 71**
 
@@ -4611,7 +4771,8 @@ Nota. Elaboración propia.
 minimarkets*
 
 <img src="assets/chapter-4/figura_071.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 72**
 
@@ -4619,7 +4780,8 @@ Nota. Elaboración propia.
 minimarkets*
 
 <img src="assets/chapter-4/figura_072.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 73**
 
@@ -4627,7 +4789,8 @@ Nota. Elaboración propia.
 minimarkets*
 
 <img src="assets/chapter-4/figura_073.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 74**
 
@@ -4635,7 +4798,8 @@ Nota. Elaboración propia.
 minimarkets*
 
 <img src="assets/chapter-4/figura_074.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 75**
 
@@ -4643,7 +4807,8 @@ Nota. Elaboración propia.
 minimarkets*
 
 <img src="assets/chapter-4/figura_075.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 76**
 
@@ -4651,7 +4816,8 @@ Nota. Elaboración propia.
 minimarkets*
 
 <img src="assets/chapter-4/figura_076.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 77**
 
@@ -4659,7 +4825,8 @@ Nota. Elaboración propia.
 minimarkets*
 
 <img src="assets/chapter-4/figura_077.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 78**
 
@@ -4667,7 +4834,8 @@ Nota. Elaboración propia.
 de minimarkets*
 
 <img src="assets/chapter-4/figura_078.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 79**
 
@@ -4675,7 +4843,8 @@ Nota. Elaboración propia.
 de minimarkets*
 
 <img src="assets/chapter-4/figura_079.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 80**
 
@@ -4683,7 +4852,8 @@ Nota. Elaboración propia.
 de minimarkets*
 
 <img src="assets/chapter-4/figura_080.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 81**
 
@@ -4691,7 +4861,8 @@ Nota. Elaboración propia.
 de minimarkets*
 
 <img src="assets/chapter-4/figura_081.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 82**
 
@@ -4699,7 +4870,8 @@ Nota. Elaboración propia.
 de minimarkets*
 
 <img src="assets/chapter-4/figura_082.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 83**
 
@@ -4707,7 +4879,8 @@ Nota. Elaboración propia.
 de minimarkets*
 
 <img src="assets/chapter-4/figura_083.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 84**
 
@@ -4715,7 +4888,8 @@ Nota. Elaboración propia.
 de minimarkets*
 
 <img src="assets/chapter-4/figura_084.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 85**
 
@@ -4723,7 +4897,8 @@ Nota. Elaboración propia.
 de minimarkets*
 
 <img src="assets/chapter-4/figura_085.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 86**
 
@@ -4731,7 +4906,8 @@ Nota. Elaboración propia.
 de minimarkets*
 
 <img src="assets/chapter-4/figura_086.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 87**
 
@@ -4739,7 +4915,8 @@ Nota. Elaboración propia.
 de minimarkets*
 
 <img src="assets/chapter-4/figura_087.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 - **Dueños y administradores de Bodegas**
 
@@ -4749,7 +4926,8 @@ Nota. Elaboración propia.
 bodegas de barrio*
 
 <img src="assets/chapter-4/figura_088.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 89**
 
@@ -4757,7 +4935,8 @@ Nota. Elaboración propia.
 bodegas de barrio*
 
 <img src="assets/chapter-4/figura_089.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 90**
 
@@ -4765,7 +4944,8 @@ Nota. Elaboración propia.
 bodegas de barrio*
 
 <img src="assets/chapter-4/figura_090.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 91**
 
@@ -4773,7 +4953,8 @@ Nota. Elaboración propia.
 bodegas de barrio*
 
 <img src="assets/chapter-4/figura_091.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 92**
 
@@ -4781,7 +4962,8 @@ Nota. Elaboración propia.
 bodegas de barrio*
 
 <img src="assets/chapter-4/figura_092.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 93**
 
@@ -4789,7 +4971,8 @@ Nota. Elaboración propia.
 bodegas de barrio*
 
 <img src="assets/chapter-4/figura_093.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 94**
 
@@ -4797,7 +4980,8 @@ Nota. Elaboración propia.
 bodegas de barrio*
 
 <img src="assets/chapter-4/figura_094.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 95**
 
@@ -4805,7 +4989,8 @@ Nota. Elaboración propia.
 bodegas de barrio*
 
 <img src="assets/chapter-4/figura_095.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 96**
 
@@ -4813,7 +4998,8 @@ Nota. Elaboración propia.
 bodegas de barrio*
 
 <img src="assets/chapter-4/figura_096.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 97**
 
@@ -4821,7 +5007,8 @@ Nota. Elaboración propia.
 de bodegas de barrio*
 
 <img src="assets/chapter-4/figura_097.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 98**
 
@@ -4829,7 +5016,8 @@ Nota. Elaboración propia.
 de bodegas de barrio*
 
 <img src="assets/chapter-4/figura_098.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 99**
 
@@ -4837,7 +5025,8 @@ Nota. Elaboración propia.
 de bodegas de barrio*
 
 <img src="assets/chapter-4/figura_099.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 100**
 
@@ -4845,7 +5034,8 @@ Nota. Elaboración propia.
 de bodegas de barrio*
 
 <img src="assets/chapter-4/figura_100.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 101**
 
@@ -4853,7 +5043,8 @@ Nota. Elaboración propia.
 de bodegas de barrio*
 
 <img src="assets/chapter-4/figura_101.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 102**
 
@@ -4861,7 +5052,8 @@ Nota. Elaboración propia.
 de bodegas de barrio*
 
 <img src="assets/chapter-4/figura_102.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 103**
 
@@ -4869,9 +5061,15 @@ Nota. Elaboración propia.
 de bodegas de barrio*
 
 <img src="assets/chapter-4/figura_103.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
+
+<div style="height:16px"></div>
 
 ### 4.4.2. Web Applications Wireflow Diagrams 
+
+<div style="height:8px"></div>
+
 
 Los wireflows ilustran las rutas de navegación entre pantallas según
 cada segmento. Cada diagrama parte de un objetivo del usuario (User
@@ -4903,7 +5101,8 @@ de bodegas.
 minimarkets: iniciar sesión (US02)*
 
 <img src="assets/chapter-4/figura_104.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 105**
 
@@ -4911,7 +5110,8 @@ Nota. Elaboración propia.
 minimarkets: registrar una cuenta (US01)*
 
 <img src="assets/chapter-4/figura_105.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 106**  
 *Wireflow 3 de la aplicación web para propietarios y administradores de
@@ -4919,7 +5119,8 @@ minimarkets: consultar el resumen del negocio y navegar a sus módulos
 (US15)*
 
 <img src="assets/chapter-4/figura_106.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 107**
 
@@ -4927,7 +5128,8 @@ Nota. Elaboración propia.
 minimarkets: registrar un producto en el catálogo (US13)*
 
 <img src="assets/chapter-4/figura_107.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 108**
 
@@ -4936,7 +5138,8 @@ minimarkets: consultar el stock de un producto y su peso en el sensor
 (US07, US08, US06)*
 
 <img src="assets/chapter-4/figura_108.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 109**
 
@@ -4944,7 +5147,8 @@ Nota. Elaboración propia.
 minimarkets: vincular un sensor IoT a un producto (US04)*
 
 <img src="assets/chapter-4/figura_109.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 110**
 
@@ -4952,7 +5156,8 @@ Nota. Elaboración propia.
 minimarkets: configurar el umbral mínimo de stock (US05)*
 
 <img src="assets/chapter-4/figura_110.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 111**
 
@@ -4960,7 +5165,8 @@ Nota. Elaboración propia.
 minimarkets: registrar una compra (US30)*
 
 <img src="assets/chapter-4/figura_111.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 112**
 
@@ -4968,7 +5174,8 @@ Nota. Elaboración propia.
 minimarkets: registrar una venta (US26)*
 
 <img src="assets/chapter-4/figura_112.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 113**
 
@@ -4976,7 +5183,8 @@ Nota. Elaboración propia.
 minimarkets: registrar un proveedor (US211)*
 
 <img src="assets/chapter-4/figura_113.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 114**
 
@@ -4984,7 +5192,8 @@ Nota. Elaboración propia.
 minimarkets: reponer un producto desde una alerta de stock bajo (US32)*
 
 <img src="assets/chapter-4/figura_114.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 115**
 
@@ -4993,7 +5202,8 @@ minimarkets: comparar el inventario físico con el registrado (US11,
 US12)*
 
 <img src="assets/chapter-4/figura_115.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 - **Dueños y administradores de Bodegas**
 
@@ -5009,7 +5219,8 @@ las funciones disponibles.
 bodegas de barrio: iniciar sesión (US02)*
 
 <img src="assets/chapter-4/figura_116.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 117**
 
@@ -5017,7 +5228,8 @@ Nota. Elaboración propia.
 bodegas de barrio: registrar una cuenta (US01)*
 
 <img src="assets/chapter-4/figura_117.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 118**
 
@@ -5026,7 +5238,8 @@ bodegas de barrio: consultar el resumen del negocio y navegar a sus
 módulos (US15)*
 
 <img src="assets/chapter-4/figura_118.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 119**
 
@@ -5034,7 +5247,8 @@ Nota. Elaboración propia.
 bodegas de barrio: registrar un producto en el catálogo (US13)*
 
 <img src="assets/chapter-4/figura_119.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 120**
 
@@ -5043,7 +5257,8 @@ bodegas de barrio: consultar el stock de un producto y su peso en el
 sensor (US07, US08, US06)*
 
 <img src="assets/chapter-4/figura_120.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 121**
 
@@ -5051,7 +5266,8 @@ Nota. Elaboración propia.
 bodegas de barrio: vincular un sensor IoT a un producto (US04)*
 
 <img src="assets/chapter-4/figura_121.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 122**
 
@@ -5059,7 +5275,8 @@ Nota. Elaboración propia.
 bodegas de barrio: configurar el umbral mínimo de stock (US05)*
 
 <img src="assets/chapter-4/figura_122.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 123**
 
@@ -5067,7 +5284,8 @@ Nota. Elaboración propia.
 bodegas de barrio: registrar una compra (US30)*
 
 <img src="assets/chapter-4/figura_123.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 124**
 
@@ -5075,7 +5293,8 @@ Nota. Elaboración propia.
 bodegas de barrio: registrar una venta (US26)*
 
 <img src="assets/chapter-4/figura_124.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 125**
 
@@ -5083,7 +5302,8 @@ Nota. Elaboración propia.
 bodegas de barrio: registrar un proveedor (US29)*
 
 <img src="assets/chapter-4/figura_125.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 126**
 
@@ -5092,9 +5312,15 @@ bodegas de barrio: reponer un producto desde una alerta de stock bajo
 (US32)*
 
 <img src="assets/chapter-4/figura_126.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
+
+<div style="height:16px"></div>
 
 ### 4.4.3. Web Applications Mock-ups 
+
+<div style="height:8px"></div>
+
 
 - **Dueños y administradores de minimarkets**
 
@@ -5103,6 +5329,7 @@ Nota. Elaboración propia.
 *Mock-up 1 de la aplicación web para propietarios y administradores
 de minimarkets: registro de cuenta (US01)*
 <img src="assets/chapter-4/figura_127.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 128**
@@ -5110,6 +5337,7 @@ de minimarkets: registro de cuenta (US01)*
 *Mock-up 2 de la aplicación web para propietarios y administradores
 de minimarkets: inicio de sesión (US02)*
 <img src="assets/chapter-4/figura_128.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 129**
@@ -5117,6 +5345,7 @@ de minimarkets: inicio de sesión (US02)*
 *Mock-up 3 de la aplicación web para propietarios y administradores
 de minimarkets: inicio de sesión con credenciales incorrectas (US02)*
 <img src="assets/chapter-4/figura_129.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 130**
@@ -5124,6 +5353,7 @@ de minimarkets: inicio de sesión con credenciales incorrectas (US02)*
 *Mock-up 4 de la aplicación web para propietarios y administradores
 de minimarkets: dashboard inicial del negocio (US15)*
 <img src="assets/chapter-4/figura_130.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 131**
@@ -5131,6 +5361,7 @@ de minimarkets: dashboard inicial del negocio (US15)*
 *Mock-up 5 de la aplicación web para propietarios y administradores
 de minimarkets: catálogo de productos sin registros (US07)*
 <img src="assets/chapter-4/figura_131.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 132**
@@ -5138,6 +5369,7 @@ de minimarkets: catálogo de productos sin registros (US07)*
 *Mock-up 6 de la aplicación web para propietarios y administradores
 de minimarkets: formulario para registrar un producto (US13)*
 <img src="assets/chapter-4/figura_132.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 133**
@@ -5145,6 +5377,7 @@ de minimarkets: formulario para registrar un producto (US13)*
 *Mock-up 7 de la aplicación web para propietarios y administradores
 de minimarkets: catálogo con el producto registrado (US07)*
 <img src="assets/chapter-4/figura_133.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 134**
@@ -5152,6 +5385,7 @@ de minimarkets: catálogo con el producto registrado (US07)*
 *Mock-up 8 de la aplicación web para propietarios y administradores
 de minimarkets: detalle de un producto y nivel de stock (US08)*
 <img src="assets/chapter-4/figura_134.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 135**
@@ -5159,6 +5393,7 @@ de minimarkets: detalle de un producto y nivel de stock (US08)*
 *Mock-up 9 de la aplicación web para propietarios y administradores
 de minimarkets: listado de sensores IoT (US06)*
 <img src="assets/chapter-4/figura_135.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 136**
@@ -5166,6 +5401,7 @@ de minimarkets: listado de sensores IoT (US06)*
 *Mock-up 10 de la aplicación web para propietarios y administradores
 de minimarkets: vincular un sensor a un producto (US04)*
 <img src="assets/chapter-4/figura_136.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 137**
@@ -5173,6 +5409,7 @@ de minimarkets: vincular un sensor a un producto (US04)*
 *Mock-up 11 de la aplicación web para propietarios y administradores
 de minimarkets: confirmación de sensor vinculado (US04)*
 <img src="assets/chapter-4/figura_137.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 138**
@@ -5180,6 +5417,7 @@ de minimarkets: confirmación de sensor vinculado (US04)*
 *Mock-up 12 de la aplicación web para propietarios y administradores
 de minimarkets: alertas, vista de todas*
 <img src="assets/chapter-4/figura_138.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 139**
@@ -5187,6 +5425,7 @@ de minimarkets: alertas, vista de todas*
 *Mock-up 13 de la aplicación web para propietarios y administradores
 de minimarkets: alertas de stock bajo*
 <img src="assets/chapter-4/figura_139.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 140**
@@ -5194,6 +5433,7 @@ de minimarkets: alertas de stock bajo*
 *Mock-up 14 de la aplicación web para propietarios y administradores
 de minimarkets: alertas de discrepancias de inventario*
 <img src="assets/chapter-4/figura_140.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 141**
@@ -5201,6 +5441,7 @@ de minimarkets: alertas de discrepancias de inventario*
 *Mock-up 15 de la aplicación web para propietarios y administradores
 de minimarkets: alertas de sensores*
 <img src="assets/chapter-4/figura_141.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 142**
@@ -5210,6 +5451,7 @@ de minimarkets: comparación del inventario físico con el registrado
 (US11, US12)  
 
 <img src="assets/chapter-4/figura_142.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 143**
@@ -5217,6 +5459,7 @@ de minimarkets: comparación del inventario físico con el registrado
 *Mock-up 17 de la aplicación web para propietarios y administradores
 de minimarkets: reportes de consumo (US25)*
 <img src="assets/chapter-4/figura_143.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 144**
@@ -5224,6 +5467,7 @@ de minimarkets: reportes de consumo (US25)*
 *Mock-up 18 de la aplicación web para propietarios y administradores
 de minimarkets: configuración del negocio*
 <img src="assets/chapter-4/figura_144.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 145**
@@ -5231,6 +5475,7 @@ de minimarkets: configuración del negocio*
 *Mock-up 19 de la aplicación web para propietarios y administradores
 de minimarkets: confirmación de cambios en la configuración*
 <img src="assets/chapter-4/figura_145.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 - **Dueños y administradores de Bodegas**
@@ -5241,6 +5486,7 @@ de minimarkets: confirmación de cambios en la configuración*
 de bodegas de barrio: registro de cuenta (US01)  
 
 <img src="assets/chapter-4/figura_146.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 147**
@@ -5249,6 +5495,7 @@ de bodegas de barrio: registro de cuenta (US01)
 de bodegas de barrio: inicio de sesión (US02)  
 
 <img src="assets/chapter-4/figura_147.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 148**
@@ -5257,6 +5504,7 @@ de bodegas de barrio: inicio de sesión (US02)
 de bodegas de barrio: pantalla de inicio “Mi inventario” (US15)  
 
 <img src="assets/chapter-4/figura_148.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 149**
@@ -5265,6 +5513,7 @@ de bodegas de barrio: pantalla de inicio “Mi inventario” (US15)
 de bodegas de barrio: catálogo de productos sin registros (US07)  
 
 <img src="assets/chapter-4/figura_149.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 150**
@@ -5273,6 +5522,7 @@ de bodegas de barrio: catálogo de productos sin registros (US07)
 de bodegas de barrio: formulario para registrar un producto (US13)  
 
 <img src="assets/chapter-4/figura_150.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 151**
@@ -5281,6 +5531,7 @@ de bodegas de barrio: formulario para registrar un producto (US13)
 de bodegas de barrio: catálogo con el producto registrado (US07)  
 
 <img src="assets/chapter-4/figura_151.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 152**
@@ -5289,6 +5540,7 @@ de bodegas de barrio: catálogo con el producto registrado (US07)
 de bodegas de barrio: detalle de un producto y nivel de stock (US08)  
 
 <img src="assets/chapter-4/figura_152.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 153**
@@ -5297,6 +5549,7 @@ de bodegas de barrio: detalle de un producto y nivel de stock (US08)
 de bodegas de barrio: alertas, vista de todas  
 
 <img src="assets/chapter-4/figura_153.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 154**
@@ -5305,6 +5558,7 @@ de bodegas de barrio: alertas, vista de todas
 de bodegas de barrio: alertas de stock bajo  
 
 <img src="assets/chapter-4/figura_154.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 155**
@@ -5313,6 +5567,7 @@ de bodegas de barrio: alertas de stock bajo
 de bodegas de barrio: alertas de sensores  
 
 <img src="assets/chapter-4/figura_155.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 156**
@@ -5321,6 +5576,7 @@ de bodegas de barrio: alertas de sensores
 de bodegas de barrio: listado de sensores IoT (US06)  
 
 <img src="assets/chapter-4/figura_156.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 157**
@@ -5329,6 +5585,7 @@ de bodegas de barrio: listado de sensores IoT (US06)
 de bodegas de barrio: vincular un sensor a un producto (US04)  
 
 <img src="assets/chapter-4/figura_157.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 158**
@@ -5337,6 +5594,7 @@ de bodegas de barrio: vincular un sensor a un producto (US04)
 de bodegas de barrio: confirmación de sensor vinculado (US04)  
 
 <img src="assets/chapter-4/figura_158.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 159**
@@ -5345,6 +5603,7 @@ de bodegas de barrio: confirmación de sensor vinculado (US04)
 de bodegas de barrio: configuración del negocio  
 
 <img src="assets/chapter-4/figura_159.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
 **Figura 160**
@@ -5353,9 +5612,15 @@ de bodegas de barrio: configuración del negocio
 de bodegas de barrio: confirmación de cambios en la configuración  
 
 <img src="assets/chapter-4/figura_160.png" style="max-height:12.9cm">
+
 *Nota.* Elaboración propia.
 
+<div style="height:16px"></div>
+
 ### 4.4.4. Web Applications User Flow Diagrams 
+
+<div style="height:8px"></div>
+
 
 Los user flows muestran el recorrido que sigue el usuario para lograr un
 objetivo concreto dentro de la aplicación según su segmento. Cada
@@ -5388,7 +5653,8 @@ alerta y la comparación entre el inventario físico y el registrado.
 (US02)*
 
 <img src="assets/chapter-4/figura_161.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 162**
 
@@ -5396,7 +5662,8 @@ Nota. Elaboración propia.
 minimarkets: registrar una cuenta (US01)*
 
 <img src="assets/chapter-4/figura_162.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 163**
 
@@ -5405,7 +5672,8 @@ minimarkets: consultar el resumen del negocio y navegar a sus módulos
 (US15)*
 
 <img src="assets/chapter-4/figura_163.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 164**
 
@@ -5413,7 +5681,8 @@ Nota. Elaboración propia.
 minimarkets: registrar un producto en el catálogo (US13)*
 
 <img src="assets/chapter-4/figura_164.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 165**
 
@@ -5422,7 +5691,8 @@ minimarkets: consultar el stock de un producto y su peso en el sensor
 (US07, US08, US06)*
 
 <img src="assets/chapter-4/figura_165.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 166**
 
@@ -5430,7 +5700,8 @@ Nota. Elaboración propia.
 minimarkets: vincular un sensor IoT a un producto (US04)*
 
 <img src="assets/chapter-4/figura_166.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 167**
 
@@ -5438,7 +5709,8 @@ Nota. Elaboración propia.
 minimarkets: configurar el umbral mínimo de stock (US05)*
 
 <img src="assets/chapter-4/figura_167.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 168**
 
@@ -5446,7 +5718,8 @@ Nota. Elaboración propia.
 minimarkets: registrar una compra (US30)*
 
 <img src="assets/chapter-4/figura_168.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 169**
 
@@ -5454,7 +5727,8 @@ Nota. Elaboración propia.
 minimarkets: registrar una venta (US26)*
 
 <img src="assets/chapter-4/figura_169.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 170**
 
@@ -5462,7 +5736,8 @@ Nota. Elaboración propia.
 de minimarkets: registrar un proveedor (US29)*
 
 <img src="assets/chapter-4/figura_170.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 171**
 
@@ -5471,7 +5746,8 @@ de minimarkets: reponer un producto desde una alerta de stock bajo
 (US32)*
 
 <img src="assets/chapter-4/figura_171.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 172**
 
@@ -5480,7 +5756,8 @@ de minimarkets: comparar el inventario físico con el registrado (US11,
 US12)*
 
 <img src="assets/chapter-4/figura_172.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 - **Dueños y administradores de Bodegas**
 
@@ -5497,7 +5774,8 @@ de bodegas.
 bodegas de barrio: iniciar sesión (US02)*
 
 <img src="assets/chapter-4/figura_173.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 174**
 
@@ -5505,7 +5783,8 @@ Nota. Elaboración propia.
 bodegas de barrio: registrar una cuenta (US01)*
 
 <img src="assets/chapter-4/figura_174.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 175**
 
@@ -5514,7 +5793,8 @@ bodegas de barrio: consultar el resumen del negocio y navegar a sus
 módulos (US15)*
 
 <img src="assets/chapter-4/figura_175.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 176**
 
@@ -5522,7 +5802,8 @@ Nota. Elaboración propia.
 bodegas de barrio: registrar un producto en el catálogo (US13)*
 
 <img src="assets/chapter-4/figura_176.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 177**
 
@@ -5531,7 +5812,8 @@ bodegas de barrio: consultar el stock de un producto y su peso en el
 sensor (US07, US08, US06)*
 
 <img src="assets/chapter-4/figura_177.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 178**
 
@@ -5539,7 +5821,8 @@ Nota. Elaboración propia.
 bodegas de barrio: vincular un sensor IoT a un producto (US04)*
 
 <img src="assets/chapter-4/figura_178.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 179**
 
@@ -5547,7 +5830,8 @@ Nota. Elaboración propia.
 bodegas de barrio: configurar el umbral mínimo de stock (US05)*
 
 <img src="assets/chapter-4/figura_179.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 180**
 
@@ -5555,7 +5839,8 @@ Nota. Elaboración propia.
 bodegas de barrio: registrar una compra (US30)*
 
 <img src="assets/chapter-4/figura_180.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 181**
 
@@ -5563,7 +5848,8 @@ Nota. Elaboración propia.
 bodegas de barrio: registrar una venta (US26)*
 
 <img src="assets/chapter-4/figura_181.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 182**
 
@@ -5571,7 +5857,8 @@ Nota. Elaboración propia.
 de bodegas de barrio: registrar un proveedor (US29)*
 
 <img src="assets/chapter-4/figura_182.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Figura 183**
 
@@ -5580,9 +5867,15 @@ de bodegas de barrio: reponer un producto desde una alerta de stock bajo
 (US32)*
 
 <img src="assets/chapter-4/figura_183.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
+
+<div style="height:16px"></div>
 
 ## 4.5. Web Applications Prototyping 
+
+<div style="height:8px"></div>
+
 
 **Prototipo Desktop**
 
@@ -5598,9 +5891,19 @@ Link:<a href="https://www.figma.com/proto/2LwKTN6fwKJFIL49MOMgnh/Untitled?node-i
 
 Link:<a href="https://www.figma.com/design/ZXJ7Yk6gBQYIItE5B7hcvj/Wireframes-y-mockup-Mobile?node-id=0-1&t=gTdd0STYXGH6kUgr-1" style="color:#2563eb">https://www.figma.com/design/ZXJ7Yk6gBQYIItE5B7hcvj/Wireframes-y-mockup-Mobile?node-id=0-1&t=gTdd0STYXGH6kUgr-1</a>
 
+<div style="height:16px"></div>
+
 ## 4.6. Domain-Driven Software Architecture 
 
+<div style="height:8px"></div>
+
+
+<div style="height:16px"></div>
+
 ### 4.6.1. Design-Level Event Storming 
+
+<div style="height:8px"></div>
+
 
 Se utilizó la guía de Philippe Bourgau, proporcionada en la rúbrica del
 Final Problem Statement, para llevar a cabo el proceso de Design-Level
@@ -5628,16 +5931,23 @@ siguiendo sus etapas:
 Contexts*
 
 <img src="assets/chapter-4/figura_184.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
+
+<div style="height:16px"></div>
 
 ### 4.6.2. Software Architecture Context Diagram 
+
+<div style="height:8px"></div>
+
 
 **Figura 185**
 
 *Diagrama de contexto C4 de SmartStock*
 
 <img src="assets/chapter-4/figura_185.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Descripción:** El diagrama de contexto muestra a SmartStock como un
 único sistema de software que utiliza el propietario de un minimarket o
@@ -5649,14 +5959,20 @@ externos: un servicio de notificaciones que envía alertas por correo o
 WhatsApp, y un servicio de correo para la confirmación de cuenta y la
 recuperación de contraseña.
 
+<div style="height:16px"></div>
+
 ### 4.6.3. Software Architecture Container Diagrams 
+
+<div style="height:8px"></div>
+
 
 **Figura 186**
 
 *Diagrama de contenedores C4 de SmartStock*
 
 <img src="assets/chapter-4/figura_186.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Descripción:** SmartStock se compone de tres contenedores. La interfaz
 web, implementada en Vue 3 con PrimeVue, es utilizada por el propietario
@@ -5671,22 +5987,38 @@ IoT envían sus lecturas de peso al Backend API y no modifican el stock
 registrado. El Backend API envía las alertas por correo (SMTP) y por
 WhatsApp (Twilio).
 
+<div style="height:16px"></div>
+
 ### 4.6.4. Software Architecture Components Diagrams 
+
+<div style="height:8px"></div>
+
 
 **Figura 187**
 
 *Diagrama de componentes C4 de SmartStock, parte 1*
 
 <img src="assets/chapter-4/figura_187.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
 
-**Descripción:** IAM es un módulo del Backend API implementado en
-ASP.NET Core en el Sprint 3, con la persistencia de negocios, usuarios y
-recuperación de contraseña. El registro y la autenticación se completan
-en el Sprint 4. Gestiona el registro, la autenticación y la recuperación
-de contraseña desde Vue, con persistencia en MySQL y un servicio externo
-de correo. BusinessType determina el menú según el negocio. En el Sprint
-2 se utiliza una Fake API.
+*Nota.* Elaboración propia.
+
+**Descripción:** IAM es un módulo del Backend API implementado en ASP.NET Core. Su
+persistencia de negocios, usuarios y recuperación de contraseña se
+implementó en el Sprint 3, y en el Sprint 4 se completaron el registro,
+el inicio de sesión con JWT y la recuperación de contraseña. En el
+código, Auth Controller corresponde a AuthController; Account Service, a
+RegistrationService; Authentication Service, a LoginService; y Password
+Reset Service, a PasswordRecoveryService. La generación del token está a
+cargo de JwtTokenService, utilizado en el registro y en el inicio de
+sesión. User Repository representa de forma agrupada a UserRepository,
+BusinessRepository y PasswordResetRepository, con persistencia en MySQL.
+Los correos se envían mediante un servicio externo, que en las pruebas
+es el buzón de pruebas de Mailtrap. Aunque el diagrama indica que el
+token protege las operaciones de SmartStock, en la versión 1.1.0 los
+demás endpoints todavía no lo exigen: con una sesión válida usan el
+negocio del usuario, sin sesión usan el negocio de demostración, y un
+token inválido o vencido se rechaza con 401. BusinessType determina el
+menú según el negocio. En el Sprint 2 se utilizó una Fake API.
 
 **Leyenda:** Azul oscuro: frontend; azul claro: componentes IAM; verde:
 base de datos; amarillo: servicio externo. Los recuadros delimitan el
@@ -5697,7 +6029,8 @@ sistema, contenedor y módulo; las flechas indican sus relaciones.
 *Diagrama de componentes C4 de SmartStock, parte 2*
 
 <img src="assets/chapter-4/figura_188.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Descripción:** Product Catalog es un módulo del Backend API
 implementado en ASP.NET Core en el Sprint 3. Gestiona los productos, sus
@@ -5717,7 +6050,8 @@ indican solicitudes y dependencias.
 *Diagrama de componentes C4 de SmartStock, parte 3*
 
 <img src="assets/chapter-4/figura_189.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Descripción:** IoT Device es un módulo del Backend API implementado en
 ASP.NET Core en el Sprint 3. Gestiona la vinculación de sensores con
@@ -5737,7 +6071,8 @@ módulos; las flechas indican solicitudes, lecturas y eventos internos.
 *Diagrama de componentes C4 de SmartStock, parte 4*
 
 <img src="assets/chapter-4/figura_190.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Descripción:** Inventory Monitoring es un módulo del Backend API
 implementado en ASP.NET Core en el Sprint 3. Gestiona Compras, Ventas,
@@ -5757,7 +6092,8 @@ flechas indican solicitudes y eventos internos.
 *Diagrama de componentes C4 de SmartStock, parte 5*
 
 <img src="assets/chapter-4/figura_191.png" style="max-height:12.9cm">
-Nota. Elaboración propia.
+
+*Nota.* Elaboración propia.
 
 **Descripción:** Alerts & Restocking es un módulo del Backend API
 implementado en ASP.NET Core en el Sprint 3. Evalúa los umbrales del
@@ -5787,9 +6123,9 @@ solicitudes y eventos internos.
 <img src="assets/chapter-4/figura_192_06.png" style="width:11cm;max-height:none;display:block;margin:0 auto;break-before:auto">
 <img src="assets/chapter-4/figura_192_07.png" style="width:11cm;max-height:none;display:block;margin:0 auto;break-before:auto">
 
-Nota. Elaboración propia.
+*Nota.* Elaboración propia.
 
-**Analytics** & Reporting es un módulo de consulta del Backend API
+**Descripción:** Analytics & Reporting es un módulo de consulta del Backend API
 implementado en ASP.NET Core en el Sprint 3. Construye el dashboard y
 los reportes por periodo con información de stock, Compras, Ventas y
 movimientos de Inventory Monitoring, y alertas activas de Alerts &
@@ -5801,70 +6137,106 @@ análisis y reportes; morado: módulos consultados; verde: base de datos
 MySQL. Los recuadros delimitan el sistema, el contenedor y los módulos;
 las flechas indican solicitudes y consultas.
 
+<div style="height:16px"></div>
+
 ## 4.7. Software Object-Oriented Design 
 
+<div style="height:8px"></div>
+
+
+<div style="height:16px"></div>
+
 ### 4.7.1. Class Diagrams 
+
+<div style="height:8px"></div>
+
 
 **Figura 193**
 
 *Diagrama de clases del Bounded Context 1*
 
 <img src="assets/chapter-4/figura_193.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 **Figura 194**
 
 *Diagrama de clases del Bounded Context 2*
 
 <img src="assets/chapter-4/figura_194.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 **Figura 195**
 
 *Diagrama de clases del Bounded Context 3*
 
 <img src="assets/chapter-4/figura_195.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 **Figura 196**
 
 *Diagrama de clases del Bounded Context 4*
 
 <img src="assets/chapter-4/figura_196.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 **Figura 197**
 
 *Diagrama de clases del Bounded Context 5*
 
 <img src="assets/chapter-4/figura_197.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 **Figura 198**
 
 *Diagrama de clases del Bounded Context 6*
 
 <img src="assets/chapter-4/figura_198.png" style="max-height:12.9cm">
-Nota. Elaboración propia
 
-En la implementación del Sprint 3 el diseño de dominio se simplificó sin
-cambiar las reglas de negocio: por indicación del docente, la
-autenticación (login y token JWT) pasa al Sprint 4 y por ahora los
-endpoints van abiertos con un negocio fijo (sin entidad AuthSession), la
-categoría del producto se guarda como texto, y el umbral mínimo y el
-stock registrado viven en el producto. Los diagramas muestran el modelo
-de dominio; las tablas reales están en la sección 4.8.
+*Nota.* Elaboración propia
+
+En la implementación, el diseño de dominio se simplificó. Por indicación
+del docente, la autenticación con inicio de sesión y token JWT se
+implementó en el Sprint 4. En el contexto IAM, las clases del dominio
+son Business, User y PasswordReset: User corresponde a UserAccount del
+diagrama, y PasswordReset, a PasswordRecoveryToken. Sus identificadores
+son numéricos (long) en lugar de UUID. No se implementaron AuthSession,
+AccountStatus ni el objeto de valor Email: el token JWT no se almacena
+como sesión, el correo se guarda como texto y su formato se valida en la
+capa de aplicación. Las operaciones de registro, inicio de sesión y
+recuperación se realizan en servicios de aplicación. La contraseña se
+guarda como un hash generado con BCrypt. El token de recuperación se
+almacena como un hash SHA-256, vence a las 24 horas y se usa una sola
+vez. En los otros contextos, la categoría del producto se guarda como
+texto, y el umbral mínimo y el stock registrado pertenecen al producto.
+Los diagramas muestran el modelo de dominio de diseño; las tablas
+implementadas se presentan en la sección 4.8.
+
+<div style="height:16px"></div>
 
 ## 4.8. Database Design 
 
+<div style="height:8px"></div>
+
+
+<div style="height:16px"></div>
+
 ### 4.8.1. Database Diagrams 
+
+<div style="height:8px"></div>
+
 
 **Figura 199**
 
 *Diagrama de base de datos de SmartStock*
 
 <img src="assets/chapter-4/figura_199.png" style="max-height:12.9cm">
-Nota. Elaboración propia
+
+*Nota.* Elaboración propia
 
 El diseño de la base de datos organiza las tablas por bounded context.
 Los negocios se relacionan con usuarios, productos, proveedores y
@@ -5877,6 +6249,8 @@ necesidades de reposición y compras asociadas, mientras que las
 preferencias y notificaciones permiten gestionar los canales de aviso.
 Analytics & Reporting consulta estos datos para construir el dashboard y
 los reportes.
+
+</div>
 
 <div style="page-break-before:always"></div>
 
@@ -6507,18 +6881,18 @@ Landing Page (Ruth Sánchez y Geraldine Suárez) según su rol de diseño y
 desarrollo dentro del proyecto."
 
 Trello link:
-<a href="https://trello.com/invite/b/6aa988a0941a5fb8c814af43/ATTI5eecabb28fdc9c85d7ba8336b688a97353B8B08C/trello-web" style="color:#2563eb">https://trello.com/invite/b/6aa988a0941a5fb8c814af43/ATTI5eecabb28fdc9c85d7ba8336b688a97353B8B08C/trello-web</a>
+<a href="https://trello.com/b/mIlztF2E/sprint-backlog-1-web" style="color:#2563eb">https://trello.com/b/mIlztF2E/sprint-backlog-1-web</a>
 
 **Figura 202**
 
 *Tablero de Trello del Sprint Backlog 1*
 
-<img src="assets/chapter-5/figura_202.png" style="max-height:6.6cm">
+<img src="assets/chapter-5/Figura_202.png" style="max-height:6.6cm">
 
 Nota. Elaboración propia
 
 
-**Tabla 32**
+**Tabla 31**
 
 *Sprint Backlog 1*
 
@@ -12280,21 +12654,23 @@ evaluación según heurísticas (5.3.3).
 
 ### 5.3.2. Registro de Entrevistas.
 
-**Needfinding Interviews Link:**
+Video de entrevistas de validación del Sprint 4:
 
-<a href="https://upcedupe-my.sharepoint.com/%3Av%3A/g/personal/u20241f205_upc_edu_pe/IQCD31owQgSgTZFdrCyY4KOZAU7JcAG4oKshYrSLWzAkljE?e=TSODlh&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D" style="color:#2563eb">https://upcedupe-my.sharepoint.com/&#58;v&#58;/g/personal/u20241f205_upc_edu_pe/IQCD31owQgSgTZFdrCyY4KOZAU7JcAG4oKshYrSLWzAkljE?e=TSODlh&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D</a>
+[Ver video de entrevistas en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQCgg2G2sb-MQozROaTomVT9AXoo4tV9hiD4p7T092DwV8w?e=XVVBI1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
-Entrevista 01: 00:05 - 07:42
+Entrevista 01: 00:00 - 07:41
 
-Entrevista 02: 07:47 - 14:23
+Entrevista 02: 07:42 - 14:21
 
-Entrevista 03: 14:28 - 20:36
+Entrevista 03: 14:22 - 20:36
 
-Entrevista 04: 20:41 - 27:08
+Entrevista 04: 20:37 - 27:07
 
-Entrevista 05: 27:13 - 39:48
+Entrevista 05: 27:08 - 39:47
 
-**Figura 288**
+Entrevista 06: 39:48 - 47:20
+
+**Figura 316**
 
 *Video de entrevistas de validación a propietarios y administradores de minimarkets y bodegas de barrio*
 <img src="assets/chapter-5/figura_288.png" style="max-height:6.6cm">
@@ -12305,7 +12681,7 @@ Nota. Elaboración propia
 
 minimarkets)
 
-**Tabla 55**
+**Tabla 64**
 
 *Registro de la entrevista 1 a propietarios y administradores de*
 
@@ -12318,11 +12694,11 @@ minimarkets
 </tr>
 <tr>
 <td>Inicia:</td>
-<td>00:05</td>
+<td>00:00</td>
 </tr>
 <tr>
 <td>Duración:</td>
-<td>07:37</td>
+<td>07:41</td>
 </tr>
 <tr>
 <td>Nombre completo:</td>
@@ -12334,7 +12710,7 @@ minimarkets
 </tr>
 <tr>
 <td>Distrito:</td>
-<td>Pueblo Libre</td>
+<td>Jesús María</td>
 </tr>
 <tr>
 <td>Resumen:</td>
@@ -12345,7 +12721,7 @@ minimarkets
 
 Nota. Elaboración propia
 
-**Tabla 56**
+**Tabla 65**
 
 *Registro de la entrevista 2 a propietarios y administradores de*
 
@@ -12358,11 +12734,11 @@ minimarkets
 </tr>
 <tr>
 <td>Inicia:</td>
-<td>07:47</td>
+<td>07:42</td>
 </tr>
 <tr>
 <td>Duración:</td>
-<td>06:36</td>
+<td>06:39</td>
 </tr>
 <tr>
 <td>Nombre completo:</td>
@@ -12385,7 +12761,7 @@ minimarkets
 
 Nota. Elaboración propia
 
-**Tabla 57**
+**Tabla 66**
 
 *Registro de la entrevista 3 a propietarios y administradores de*
 
@@ -12398,11 +12774,11 @@ minimarkets
 </tr>
 <tr>
 <td>Inicia:</td>
-<td>14:28</td>
+<td>14:22</td>
 </tr>
 <tr>
 <td>Duración:</td>
-<td>06:08</td>
+<td>06:14</td>
 </tr>
 <tr>
 <td>Nombre completo:</td>
@@ -12429,7 +12805,7 @@ Nota. Elaboración propia
 
 de barrio)
 
-**Tabla 58**
+**Tabla 67**
 
 *Registro de la entrevista 1 a propietarios y administradores de bodegas*
 
@@ -12442,11 +12818,11 @@ de barrio
 </tr>
 <tr>
 <td>Inicia:</td>
-<td>20:41</td>
+<td>20:37</td>
 </tr>
 <tr>
 <td>Duración:</td>
-<td>06:27</td>
+<td>06:30</td>
 </tr>
 <tr>
 <td>Nombre completo:</td>
@@ -12469,7 +12845,7 @@ de barrio
 
 Nota. Elaboración propia
 
-**Tabla 59**
+**Tabla 68**
 
 *Registro de la entrevista 2 a propietarios y administradores de bodegas*
 
@@ -12482,11 +12858,11 @@ de barrio
 </tr>
 <tr>
 <td>Inicia:</td>
-<td>27:13</td>
+<td>27:08</td>
 </tr>
 <tr>
 <td>Duración:</td>
-<td>12:35</td>
+<td>12:39</td>
 </tr>
 <tr>
 <td>Nombre completo:</td>
@@ -12509,344 +12885,186 @@ de barrio
 
 Nota. Elaboración propia
 
+**Tabla 69**
+
+*Registro de la entrevista 3 a propietarios y administradores de bodegas de barrio*
+
+<table>
+<tbody>
+<tr>
+<th>Screenshot:</th>
+<th><img src="assets/chapter-5/figura_288_f.png" style="max-height:6.6cm"></th>
+</tr>
+<tr>
+<td>Inicia:</td>
+<td>39:48</td>
+</tr>
+<tr>
+<td>Duración:</td>
+<td>07:32</td>
+</tr>
+<tr>
+<td>Nombre completo:</td>
+<td>Marleny Araujo</td>
+</tr>
+<tr>
+<td>Edad:</td>
+<td>42 años</td>
+</tr>
+<tr>
+<td>Distrito:</td>
+<td>San Juan de Lurigancho</td>
+</tr>
+<tr>
+<td>Resumen:</td>
+<td>Marleny Araujo, de 42 años y dueña de una bodega en San Juan de Lurigancho, ya conocía el prototipo y probó SmartStock ya funcionando. Consideró que la herramienta le serviría para controlar su mercadería y evitar perder ventas cuando se le acaba un producto sin darse cuenta. Entendió con facilidad los apartados de Productos, Ventas, Alertas y Compras, y valoró que el stock se descuente solo y que la alerta incluya el botón para registrar la compra. La pantalla de Sensores fue la menos clara; pidió más información sobre qué hacer cuando un sensor no funciona, aunque lo atribuyó a que es algo nuevo para ella. Respecto al precio, su referencia fue de unos S/ 30 mensuales, pero indicó que no tendría problema en pagar los S/ 49 del plan Inicial si le ayuda a ordenarse y a no perder ventas. En general, le pareció una buena herramienta para una bodega como la suya, donde todo se lleva en cuaderno.</td>
+</tr>
+</tbody>
+</table>
+
+Nota. Elaboración propia
+
 **Análisis de entrevistas de validación**
 
-Se analizaron las respuestas de cinco participantes: tres del segmento
-de propietarios y administradores de minimarkets y dos del segmento de
-propietarios y administradores de bodegas de barrio. Las sesiones
-permitieron recoger opiniones sobre la comprensión de SmartStock, la
-navegación de la aplicación, las alertas y las mejoras esperadas.
+El análisis reúne los registros de seis participantes: tres propietarios o administradores de minimarkets y tres de bodegas de barrio. Las sesiones permitieron recoger opiniones sobre la comprensión de SmartStock, la navegación, las alertas y las mejoras esperadas.
 
-Se dispone de la transcripción completa de cuatro entrevistas y de una
-transcripción parcial de la entrevista de Ruth Osorio. Por ello, los
-resultados de esta última se limitan a las respuestas disponibles. Los
-porcentajes describen únicamente a los participantes analizados y no
-representan a la totalidad de negocios de cada segmento.
+El análisis se basa en los registros de las seis entrevistas. Para Ruth Osorio se consideran las respuestas disponibles en su transcripción parcial y en su ficha. Los porcentajes describen las menciones documentadas dentro de cada segmento.
 
-**Primer segmento objetivo: propietarios y administradores de**
+**Primer segmento objetivo: propietarios y administradores de minimarkets**
 
-minimarkets
-Participaron José Montañez, Cristopher Benavides y Yngrid Ruiz, con
-edades declaradas de 51, 23 y 23 años, respectivamente. El 66,7 % de los
-participantes tiene 23 años. José y Cristopher señalaron residir en
-Jesús María, mientras que el distrito de Yngrid no se especificó en la
-entrevista disponible.
+Participaron José Montañez, Cristopher Benavides y Yngrid Ruiz, de 51, 23 y 23 años, respectivamente. Dos de tres participantes (66,7 %) tienen 23 años. José indicó en la grabación de validación que es de Jesús María. La ficha de Cristopher registra Jesús María. Para Yngrid se consigna Pueblo Libre, según el registro de la entrevista inicial (Tabla 10).
 
-Los tres participantes relacionaron SmartStock con el control del
-inventario. José destacó su utilidad para gestionar las existencias, las
-reposiciones y las alertas; Cristopher reconoció el registro de entradas
-y salidas de productos; y Yngrid identificó la solución como una
-herramienta para registrar y administrar el inventario. Asimismo, los
-tres expresaron confianza en las alertas para decidir cuándo reponer
-productos.
+Los tres participantes relacionaron SmartStock con el control del inventario. José destacó su utilidad para gestionar las existencias, las reposiciones y las alertas; Cristopher reconoció el registro de entradas y salidas de productos; y Yngrid identificó la solución como una herramienta para registrar y administrar el inventario. Asimismo, los tres expresaron confianza en las alertas para decidir cuándo reponer productos.
 
-Se identificaron dificultades específicas durante la demostración. José
-manifestó que no comprendía el significado de los estados de los
-sensores y propuso incorporar la lectura de códigos de barras para
-agilizar las ventas y compras. Cristopher indicó que necesitaba mayor
-claridad en el recorrido de compras porque no había observado con
-precisión dónde se hacía clic. Además, al preguntarle cómo registrar una
-venta, señaló la opción «Comprobante», lo que sugiere revisar la
-claridad de esa acción. Yngrid consideró claro el registro de inventario
-y no manifestó dudas al finalizar la sesión.
+Se identificaron dificultades específicas durante la demostración. José manifestó que no comprendía el significado de los estados de los sensores y propuso incorporar la lectura de códigos de barras para agilizar las ventas y compras. Cristopher indicó que necesitaba mayor claridad en el recorrido de compras porque no había observado con precisión dónde se hacía clic. Además, al preguntarle cómo registrar una venta, señaló la opción «Comprobante», lo que sugiere revisar la claridad de esa acción. Yngrid consideró claro el registro de inventario y no manifestó dudas al finalizar la sesión.
 
-**Hallazgos identificados en las entrevistas de validación de**
+**Hallazgos identificados en las entrevistas de validación de minimarkets**
 
-minimarkets
+**Tabla 70**
 
-**Tabla 60**
+*Hallazgos de las entrevistas de validación a propietarios y administradores de minimarkets*
 
-*Hallazgos de las entrevistas de validación a propietarios y*
-
-administradores de minimarkets
 <table>
-
 <tbody>
 <tr>
-<th>
-<p><strong>Aspecto evaluado</strong></p>
-</th>
-<th>
-<p><strong>Hallazgo identificado</strong></p>
-</th>
-<th>
-<p><strong>Frecuencia</strong></p>
-</th>
+<th>Aspecto evaluado</th>
+<th>Hallazgo identificado</th>
+<th>Frecuencia</th>
 </tr>
 <tr>
-<td>
-<p>Comprensión de la propuesta</p>
-</td>
-<td>
-<p>Relacionaron SmartStock con el registro o control del inventario.</p>
-</td>
-<td>
-<p>3 de 3 (100 %)</p>
-</td>
+<td>Comprensión de la propuesta</td>
+<td>Relacionaron SmartStock con el registro o control del inventario.</td>
+<td>3 de 3 (100 %)</td>
 </tr>
 <tr>
-<td>
-<p>Confianza en las alertas</p>
-</td>
-<td>
-<p>Expresaron que confiarían en las alertas para decidir cuándo reponer
-productos.</p>
-</td>
-<td>
-<p>3 de 3 (100 %)</p>
-</td>
+<td>Confianza en las alertas</td>
+<td>Expresaron que confiarían en las alertas para decidir cuándo reponer productos.</td>
+<td>3 de 3 (100 %)</td>
 </tr>
 <tr>
-<td>
-<p>Comprensión de los sensores</p>
-</td>
-<td>
-<p>José manifestó explícitamente que no comprendía los estados
-mostrados.</p>
-</td>
-<td>
-<p>1 de 3 (33,3 %)</p>
-</td>
+<td>Comprensión de los sensores</td>
+<td>José manifestó explícitamente que no comprendía los estados mostrados.</td>
+<td>1 de 3 (33,3 %)</td>
 </tr>
 <tr>
-<td>
-<p>Claridad del recorrido de compras</p>
-</td>
-<td>
-<p>Cristopher solicitó mayor claridad sobre los pasos mostrados durante
-la demostración.</p>
-</td>
-<td>
-<p>1 de 3 (33,3 %)</p>
-</td>
+<td>Claridad del recorrido de compras</td>
+<td>Cristopher solicitó mayor claridad sobre los pasos mostrados durante la demostración.</td>
+<td>1 de 3 (33,3 %)</td>
 </tr>
 <tr>
-<td>
-<p>Agilidad del registro</p>
-</td>
-<td>
-<p>José propuso incorporar códigos de barras para reducir la digitación
-de productos.</p>
-</td>
-<td>
-<p>1 de 3 (33,3 %)</p>
-</td>
+<td>Agilidad del registro</td>
+<td>José propuso incorporar códigos de barras para reducir la digitación de productos.</td>
+<td>1 de 3 (33,3 %)</td>
 </tr>
 <tr>
-<td>
-<p>Ausencia de dudas declaradas</p>
-</td>
-<td>
-<p>Yngrid manifestó que no tenía dudas al finalizar la sesión.</p>
-</td>
-<td>
-<p>1 de 3 (33,3 %)</p>
-</td>
+<td>Ausencia de dudas declaradas</td>
+<td>Yngrid manifestó que no tenía dudas al finalizar la sesión.</td>
+<td>1 de 3 (33,3 %)</td>
 </tr>
 <tr>
-<td>
-<p>Referencia de precio mensual</p>
-</td>
-<td>
-<p>Cristopher propuso aproximadamente S/ 100 y Yngrid, S/ 50.</p>
-</td>
-<td>
-<p>2 de 3 (66,7 %)</p>
-</td>
+<td>Referencia de precio mensual</td>
+<td>Cristopher propuso aproximadamente S/ 100 y Yngrid, S/ 50.</td>
+<td>2 de 3 (66,7 %)</td>
 </tr>
 </tbody>
 </table>
 
-Nota. Elaboración propia a partir de las respuestas de validación. Las
+Nota. Elaboración propia a partir de las respuestas de validación. Las frecuencias registran menciones explícitas; la ausencia de una mención no implica una opinión contraria. La respuesta de José sobre el precio no permitió identificar con claridad una tarifa mensual comparable.
 
-frecuencias registran menciones explícitas; la ausencia de una mención
-no implica una opinión contraria. La respuesta de José sobre el precio
-no permitió identificar con claridad una tarifa mensual comparable.
+En conclusión, los resultados de este segmento muestran una comprensión compartida de la finalidad de SmartStock y una valoración favorable de las alertas de reposición. No obstante, la aceptación general no elimina las dificultades específicas encontradas. Se recomienda explicar los estados de los sensores con lenguaje sencillo, mostrar de forma más clara la secuencia de compras y evaluar la incorporación de códigos de barras. Las referencias de precio presentan diferencias, por lo que no permiten establecer una tarifa única aceptada por el segmento.
 
-En conclusión, los resultados de este segmento muestran una comprensión
-compartida de la finalidad de SmartStock y una valoración favorable de
-las alertas de reposición. No obstante, la aceptación general no elimina
-las dificultades específicas encontradas. Se recomienda explicar los
-estados de los sensores con lenguaje sencillo, mostrar de forma más
-clara la secuencia de compras y evaluar la incorporación de códigos de
-barras. Las referencias de precio presentan diferencias, por lo que no
-permiten establecer una tarifa única aceptada por el segmento.
+**Segundo segmento objetivo: propietarios y administradores de bodegas de barrio**
 
-**Segundo segmento objetivo: propietarios y administradores de bodegas**
+Se analizaron los registros de Lincoln Bruno, de 49 años, Ruth Osorio y Marleny Araujo, ambas de 42 años. Según sus fichas, Lincoln figura en Comas y Ruth y Marleny en San Juan de Lurigancho.
 
-de barrio
-Se analizaron las entrevistas de Lincoln Bruno, de 49 años y residente
-en Comas, e Ian Kimi San Martin Cauti, de 20 años y residente en
-Santiago de Surco. La entrevista de Lincoln cuenta con transcripción
-completa y la de Ian dispone de una transcripción parcial.
+Los tres participantes relacionaron SmartStock con el control de inventario. Lincoln destacó el control del stock de su tienda y almacén. Ruth valoró identificar productos próximos a agotarse sin revisarlos manualmente. Marleny señaló que la aplicación le ayudaría a controlar su mercadería y evitar ventas perdidas por falta de stock.
 
-Ambos participantes identificaron beneficios relacionados con el control
-de productos y la reposición. Lincoln vinculó la solución con la gestión
-del almacén y del stock de su tienda. Ian destacó la posibilidad de
-organizar el inventario, reconocer qué productos se están agotando y
-saber cuándo reponer mercadería. Explicó que, durante los periodos de
-numerosas ventas, resulta difícil revisar manualmente las existencias.
+Los tres solicitaron más información sobre los sensores. Lincoln pidió una explicación de su funcionamiento. Ruth preguntó cómo se instalan y cuánto costaría implementarlos. Marleny quiso saber qué hacer cuando un sensor deja de funcionar.
 
-Los dos participantes solicitaron información adicional sobre los
-sensores. Lincoln expresó que necesitaba comprender mejor su
-funcionamiento y cómo apoyarían el control de estantes con numerosos
-productos. Ian planteó dudas sobre su funcionamiento, los posibles
-costos adicionales y los requisitos necesarios para implementarlos.
-Estas respuestas muestran la necesidad de explicar tanto el uso de los
-dispositivos como las condiciones para incorporarlos al negocio.
+Lincoln eligió el plan Inicial para aprender a usar la herramienta. Ruth describió las funciones de entradas, salidas y alertas incluidas en ese plan. Marleny señaló S/ 30 como referencia mensual y consideró aceptable pagar S/ 49 si la aplicación le ayudaba a controlar su stock. Lincoln esperaba acceder al registro de compras desde la alerta y Marleny valoró que ese acceso estuviera disponible.
 
-Respecto a la adopción, Lincoln prefirió comenzar con el plan Inicial
-para aprender a utilizar la herramienta y evaluar posteriormente otros
-planes. Ian también consideró que el plan Inicial podía ser adecuado
-para una bodega pequeña. Lincoln, además, manifestó que esperaba pasar
-desde las alertas hacia la compra de los productos faltantes.
+**Hallazgos identificados en las entrevistas de validación de bodegas de barrio**
 
-Hallazgos identificados en las entrevistas de validación de bodegas de
-barrio
+**Tabla 71**
 
-**Tabla 61**
+*Hallazgos de las entrevistas de validación a propietarios y administradores de bodegas de barrio*
 
-*Hallazgos de las entrevistas de validación a propietarios y*
-
-administradores de bodegas de barrio
 <table>
-
 <tbody>
 <tr>
-<th>
-<p>Aspecto evaluado</p>
-</th>
-<th>
-<p>Hallazgo identificado</p>
-</th>
-<th>
-<p>Alcance de la evidencia</p>
-</th>
+<th>Aspecto evaluado</th>
+<th>Hallazgo identificado</th>
+<th>Alcance de la evidencia</th>
 </tr>
 <tr>
-<td>
-<p>Comprensión de la propuesta</p>
-</td>
-<td>
-<p>Ambos relacionaron SmartStock con el control de productos, almacén o
-stock.</p>
-</td>
-<td>
-<p>2 de 2 (100 %)</p>
-</td>
+<td>Comprensión de la propuesta</td>
+<td>Los tres relacionaron SmartStock con el control del inventario de su bodega.</td>
+<td>3 de 3 (100 %)</td>
 </tr>
 <tr>
-<td>
-<p>Comprensión de los sensores</p>
-</td>
-<td>
-<p>Ambos solicitaron explicaciones adicionales sobre su funcionamiento o
-implementación.</p>
-</td>
-<td>
-<p>2 de 2 (100 %)</p>
-</td>
+<td>Comprensión de los sensores</td>
+<td>Lincoln, Ruth y Marleny solicitaron información adicional sobre el funcionamiento, la instalación o el uso de los sensores.</td>
+<td>3 de 3 (100 %)</td>
 </tr>
 <tr>
-<td>
-<p>Reposición de productos</p>
-</td>
-<td>
-<p>Lincoln indicó que realizaría pedidos al recibir una alerta de stock
-bajo.</p>
-</td>
-<td>
-<p>Respuesta verificada en Lincoln; sin respuesta disponible de Ruth a
-esa pregunta.</p>
-</td>
+<td>Reposición de productos</td>
+<td>Lincoln indicó que realizaría pedidos al recibir una alerta de stock bajo.</td>
+<td>Respuesta verificada en Lincoln; sin respuesta disponible de Ruth a esa pregunta.</td>
 </tr>
 <tr>
-<td>
-<p>Continuidad entre alertas y compras</p>
-</td>
-<td>
-<p>Lincoln manifestó que esperaba pasar desde las alertas hacia la
-compra de los productos faltantes.</p>
-</td>
-<td>
-<p>Hallazgo individual de Lincoln.</p>
-</td>
+<td>Continuidad entre alertas y compras</td>
+<td>Lincoln esperaba acceder al registro de compras desde una alerta. Marleny valoró que la alerta incluyera ese acceso.</td>
+<td>2 de 3 (66,7 %)</td>
 </tr>
 <tr>
-<td>
-<p>Adopción gradual</p>
-</td>
-<td>
-<p>Lincoln prefirió comenzar con el plan inicial para aprender y evaluar
-posteriormente otros planes.</p>
-</td>
-<td>
-<p>Hallazgo individual de Lincoln.</p>
-</td>
+<td>Adopción gradual</td>
+<td>Lincoln prefirió comenzar con el plan inicial para aprender y evaluar posteriormente otros planes.</td>
+<td>Hallazgo individual de Lincoln.</td>
 </tr>
 <tr>
-<td>
-<p>Reducción del trabajo manual</p>
-</td>
-<td>
-<p>Ruth destacó el beneficio de controlar productos sin revisar todo
-manualmente.</p>
-</td>
-<td>
-<p>Hallazgo individual de Ruth.</p>
-</td>
+<td>Reducción del trabajo manual</td>
+<td>Ruth destacó el beneficio de controlar productos sin revisar todo manualmente.</td>
+<td>Hallazgo individual de Ruth.</td>
 </tr>
 <tr>
-<td>
-<p>Instalación y costo de sensores</p>
-</td>
-<td>
-<p>Ruth solicitó información sobre su colocación y costo de
-implementación.</p>
-</td>
-<td>
-<p>Hallazgo individual de Ruth.</p>
-</td>
+<td>Instalación y costo de sensores</td>
+<td>Ruth solicitó información sobre su colocación y costo de implementación.</td>
+<td>Hallazgo individual de Ruth.</td>
 </tr>
 </tbody>
 </table>
 
-Nota. Elaboración propia. Los porcentajes se utilizan únicamente en
+Nota. Elaboración propia a partir de los registros del segmento. Las frecuencias contabilizan las menciones explícitas documentadas.
 
-aspectos con respuestas disponibles de ambos participantes. No se
-atribuyen a Ruth opiniones sobre pantallas o preguntas que no aparecen
-en su transcripción parcial.
-
-En conclusión, los participantes de este segmento reconocieron la
-utilidad de SmartStock para controlar existencias y apoyar la
-reposición. La principal necesidad compartida fue comprender el
-funcionamiento de los sensores, mencionada por el 100 % de los
-participantes analizados. Se recomienda incorporar explicaciones
-visuales sobre su instalación, ejemplos de uso y una presentación clara
-de sus costos. Asimismo, conviene facilitar el paso desde una alerta
-hacia el registro de una compra y acompañar a los usuarios durante su
-aprendizaje inicial.
+Los tres participantes reconocieron la utilidad de SmartStock para controlar sus existencias y pidieron más información sobre los sensores. Se recomienda explicar con ejemplos cómo instalarlos, cuánto cuestan y qué hacer si dejan de funcionar. También conviene mantener visible el acceso al registro de compras desde las alertas.
 
 **Conclusión general**
 
-Las entrevistas muestran que los cinco participantes comprendieron la
-finalidad de SmartStock como herramienta para controlar el inventario.
-En los minimarkets destacó la confianza declarada en las alertas de
-reposición, mientras que en las bodegas se identificó una necesidad
-compartida de información adicional sobre los sensores y su
-implementación.
+En los seis registros, los participantes relacionaron SmartStock con el control de inventario. Los tres participantes de minimarkets indicaron que confiarían en las alertas para decidir la reposición. Los tres de bodegas solicitaron más información sobre los sensores y dos mencionaron el acceso a compras desde las alertas.
 
-Las mejoras prioritarias son explicar los estados y el funcionamiento de
-los dispositivos, hacer más comprensible el recorrido de compras y
-facilitar la identificación del registro de ventas. La propuesta de
-incorporar códigos de barras constituye una oportunidad adicional para
-reducir la digitación de productos.
+Las mejoras prioritarias son explicar los estados y el funcionamiento de los dispositivos, hacer más comprensible el recorrido de compras y facilitar la identificación del registro de ventas. La propuesta de incorporar códigos de barras constituye una oportunidad adicional para reducir la digitación de productos.
 
-Estos hallazgos sirven como insumo para la evaluación de usabilidad y
-las propuestas de mejora de la interfaz. Las opiniones favorables
-expresadas durante una demostración guiada no permiten afirmar, por sí
-solas, que todos los participantes puedan completar las tareas sin
-ayuda.
+Estos hallazgos sirven como insumo para la evaluación de usabilidad y las propuestas de mejora de la interfaz. Las opiniones favorables expresadas durante una demostración guiada no permiten afirmar, por sí solas, que todos los participantes puedan completar las tareas sin ayuda.
 
 ### 5.3.3. Evaluaciones según heurísticas
 
@@ -13171,80 +13389,79 @@ https://youtu.be/29-uqeuxnIY
 <div style="page-break-before:always"></div>
 
 # Conclusiones
+
 **Sprint 1 – Landing Page y documentación del proyecto**
 
 - **Sobre el análisis del problema y la investigación del usuario:** Se concluye que el análisis realizado sobre propietarios y administradores de minimarkets y bodegas de barrio permitió identificar problemas recurrentes relacionados con el control manual del inventario, las diferencias entre el stock registrado y las existencias físicas, la detección tardía de productos con bajo stock y el tiempo invertido en verificaciones manuales. Esta etapa permitió comprender las necesidades de ambos segmentos y orientar la propuesta de SmartStock hacia una gestión de inventario más automatizada mediante tecnologías web e IoT.
+
 - **Sobre la propuesta de valor y validación inicial:** La elaboración e implementación de la Landing Page permitió comunicar de manera clara la propuesta de valor de SmartStock, presentando el problema que busca resolver, los casos de uso para bodegas y minimarkets, los planes y precios, testimonios, preguntas frecuentes, comparación con otras soluciones y el formulario para solicitar una demostración. De esta manera, el Landing Page funciona como un primer medio de presentación y validación de la solución propuesta para los potenciales usuarios.
+
 - **Sobre la documentación y modelado del proyecto:** La elaboración del reporte permitió consolidar los resultados obtenidos mediante herramientas y técnicas como Lean UX, User Personas, User Task Matrix, User Journey Mapping, Empathy Mapping, Big Picture Event Storming y Ubiquitous Language. Asimismo, el modelado realizado permitió estructurar de manera progresiva el dominio de SmartStock y definir una base para el diseño de la arquitectura, la interfaz y las funcionalidades que serán desarrolladas durante los siguientes sprints.
+
 - **Sobre la definición de requerimientos:** La definición de Epics, User Stories, criterios de aceptación y Product Backlog permitió transformar las necesidades identificadas en funcionalidades concretas y organizadas. Asimismo, la priorización de las historias correspondientes al Landing Page permitió establecer un alcance claro para el Sprint 1, concentrando el desarrollo en las User Stories US16 hasta US24.
+
 - **Sobre la gestión y colaboración del equipo:** El uso de Trello, GitHub, GitFlow y Conventional Commits permitió organizar las tareas del Sprint, mantener un control de los cambios realizados y registrar la participación de los integrantes del equipo. La utilización de ramas feature, develop y main permitió mantener un flujo de trabajo estructurado y evidenciar los aportes realizados durante el desarrollo del Landing Page.
 
 **Sprint 2 – Frontend Web Application**
 
 - **Sobre la implementación del frontend y el cumplimiento del objetivo del sprint:** Se concluye que el equipo logró entregar la primera versión navegable y desplegada de la Frontend Web Application de SmartStock, desarrollada en Vue 3 en el repositorio InventiaStock/smartstock-frontend. Las 23 User Stories del Product Backlog que no corresponden al Landing Page (84 Story Points) se implementaron en seis bounded contexts: IAM, IoT Device, Alerts & Restocking, Product Catalog, Inventory Monitoring y Analytics & Reporting. De este modo, un usuario puede registrarse, iniciar sesión, registrar productos, proveedores, compras y ventas, y consultar su stock, sus alertas, el dashboard y los reportes.
-- **Sobre el núcleo funcional de Compras y Ventas:** La incorporación de las pantallas de Ventas, Proveedores y Compras permitió que SmartStock controle lo que entra y sale del inventario, que es el registro que luego el sensor IoT verifica. Reglas como el rechazo de una venta cuando la cantidad supera el stock disponible, el aumento del stock solo al marcar una compra como recibida y el registro de cada operación como movimiento de stock permitieron mantener coherente el inventario y sentaron la base para la comparación entre el peso físico y el stock registrado.
-- **Sobre el uso de servicios simulados y la documentación de contratos:** Durante el sprint, las pantallas consumieron una Fake API desarrollada con json-server y desplegada en Render, lo que permitió avanzar con el frontend sin esperar a los Web Services reales. Los contratos que esta API implementa se documentaron en OpenAPI 3.0.3 con Swagger Editor y Swagger UI, en 21 operaciones que cubren las Technical Stories TS01 a TS15 y la autenticación. Esta decisión permite que los Web Services del Sprint 3 se construyan sobre el mismo contrato, sin modificar las pantallas ya desarrolladas.
-- **Sobre el despliegue y la entrega de la versión 1.0.0:** La publicación de la aplicación en GitHub Pages mediante GitHub Actions, a partir de la rama release/1.0.0 integrada en main y etiquetada como v1.0.0, permitió contar con una versión accesible públicamente. La verificación de la URL pública, de la recarga de páginas mediante 404.html y de las peticiones hacia la Fake API permitió validar el despliegue. Asimismo, el rechazo inicial del job de despliegue por las reglas del entorno github-pages y su posterior corrección dejaron como aprendizaje la importancia de revisar la configuración del entorno antes de cada entrega.
-- **Sobre la gestión y colaboración del equipo:** La aplicación de GitFlow y Conventional Commits se consolidó durante el Sprint 2: cada tarea se trabajó en una rama corta feature/\<contexto\>-\<tarea\> creada desde develop, integrada mediante pull request revisado por otro integrante y con merge commit, sin commits directos en main ni en develop. La asignación de un integrante líder por contexto, junto con el uso de Trello, el Sprint Backlog y las vistas Contributors, Pulse y Network graph de GitHub, permitió distribuir la carga de trabajo y evidenciar el aporte de cada miembro. Como aspecto a mejorar, el uso de un correo de git mal configurado impidió que algunos commits se atribuyeran a su autor, situación que ya fue corregida.
 
-**Sprint 3 – Frontend Web Application**
+- **Sobre el núcleo funcional de Compras y Ventas:** La incorporación de las pantallas de Ventas, Proveedores y Compras permitió que SmartStock controle lo que entra y sale del inventario, que es el registro que luego el sensor IoT verifica. Reglas como el rechazo de una venta cuando la cantidad supera el stock disponible, el aumento del stock solo al marcar una compra como recibida y el registro de cada operación como movimiento de stock permitieron mantener coherente el inventario y sentaron la base para la comparación entre el peso físico y el stock registrado.
+
+- **Sobre el uso de servicios simulados y la documentación de contratos:** Durante el sprint, las pantallas consumieron una Fake API desarrollada con json-server y desplegada en Render, lo que permitió avanzar con el frontend sin esperar a los Web Services reales. Los contratos que esta API implementa se documentaron en OpenAPI 3.0.3 con Swagger Editor y Swagger UI, en 21 operaciones que cubren las Technical Stories TS01 a TS15 y la autenticación. Esta decisión permite que los Web Services del Sprint 3 se construyan sobre el mismo contrato, sin modificar las pantallas ya desarrolladas.
+
+- **Sobre el despliegue y la entrega de la versión 1.0.0:** La publicación de la aplicación en GitHub Pages mediante GitHub Actions, a partir de la rama release/1.0.0 integrada en main y etiquetada como v1.0.0, permitió contar con una versión accesible públicamente. La verificación de la URL pública, de la recarga de páginas mediante 404.html y de las peticiones hacia la Fake API permitió validar el despliegue. Asimismo, el rechazo inicial del job de despliegue por las reglas del entorno github-pages y su posterior corrección dejaron como aprendizaje la importancia de revisar la configuración del entorno antes de cada entrega.
+
+- **Sobre la gestión y colaboración del equipo:** La aplicación de GitFlow y Conventional Commits se consolidó durante el Sprint 2: cada tarea se trabajó en una rama corta `feature/<contexto>-<tarea>` creada desde develop, integrada mediante pull request revisado por otro integrante y con merge commit, sin commits directos en main ni en develop. La asignación de un integrante líder por contexto, junto con el uso de Trello, el Sprint Backlog y las vistas Contributors, Pulse y Network graph de GitHub, permitió distribuir la carga de trabajo y evidenciar el aporte de cada miembro. Como aspecto a mejorar, el uso de un correo de git mal configurado impidió que algunos commits se atribuyeran a su autor, situación que ya fue corregida.
+
+**Sprint 3 – Web Services**
 
 - **Sobre la arquitectura del backend:** Se concluye que el backend de SmartStock, desarrollado en ASP.NET Core 9 como monolito modular con 6 bounded contexts, permitió organizar de forma clara las responsabilidades del sistema (catálogo, stock, compras, ventas, sensores IoT, alertas y reportes), y facilitó su mantenimiento y evolución en los siguientes sprints.
+
 - **Sobre los Web Services y su documentación:** Se implementaron y documentaron en Scalar 30 operaciones (17 de Nivel 1 y 13 de Nivel 2), que permiten probar el funcionamiento de la API de manera directa y sirven como contrato para la integración con la Web App.
+
 - **Sobre la persistencia de datos:** El uso de EF Core con MySQL (Aiven, 16 tablas) permitió almacenar y consultar de forma consistente productos, movimientos de stock, compras, proveedores, lecturas de sensores y alertas.
+
 - **Sobre las reglas de negocio:** Se verificaron con pruebas sobre la API real reglas clave como la recepción de compras que suma stock y registra el movimiento de entrada (R16), la imposibilidad de recibir dos veces una misma compra y la detección de discrepancias de más del 10 % entre el stock físico y el registrado (R20).
+
 - **Sobre el despliegue y la integración:** La publicación del backend en Render y la conexión de la Web App v1.1.0 con la API real permitieron validar el flujo completo entre la interfaz y los servicios, aunque el acceso de demostración temporal se mantiene hasta implementar la autenticación.
+
 - **Sobre el trabajo en equipo y el control de versiones:** El uso de GitFlow, Conventional Commits, pull requests e integración continua permitió mantener un historial ordenado y trazable del desarrollo.
+
+**Sprint 4 – Autenticación e integración final**
+
+El backend incorporó el registro, el inicio de sesión y la recuperación de contraseña. Antes de publicar la Web Application, en las pruebas del frontend local contra la API publicada en Render se verificaron el registro, el acceso al panel, la recepción del correo en Mailtrap, el cambio de contraseña y el ingreso con la nueva clave. Después, la Web Application se publicó como versión 1.2.0. La integración de estos flujos reduce la dependencia del acceso de demostración en la aplicación web.
+
+**Contraste con Lean UX**
+
+Problema y supuestos. Los seis registros de validación muestran que los participantes asociaron SmartStock con el control del inventario. En las bodegas, los tres participantes solicitaron más información sobre los sensores. Los resultados respaldan la pertinencia del problema de inventario y la necesidad de explicar la instalación, el funcionamiento y la respuesta ante fallos de los dispositivos.
+
+Hipótesis y criterios de éxito. Los tres participantes de minimarkets declararon que confiarían en las alertas para decidir cuándo reponer. Esto aporta evidencia favorable sobre su utilidad percibida. Para comprobar la meta de que al menos el 80 % identifique oportunamente productos que requieren reposición, falta observar el desempeño con casos de stock bajo. Las entrevistas tampoco midieron la consistencia de las lecturas en el 80 % de los productos monitoreados ni si el 75 % de los usuarios detecta discrepancias sin conteo manual.
+
+Implicaciones para el producto. En la evaluación de usabilidad destacaron la interpretación de los estados de los sensores y la dificultad para distinguir el registro de ventas de la opción Comprobante. Las siguientes pruebas deben observar si los usuarios interpretan una alerta, encuentran la acción correcta y registran una compra o una venta sin asistencia.
 
 **Recomendaciones**
 
 - **Sobre la continuidad de la integración frontend y backend:** Se recomienda continuar verificando la integración entre la aplicación web y los RESTful Web Services, asegurando que las operaciones de consulta, registro, edición y actualización funcionen correctamente. También es importante comprobar el manejo de errores, las respuestas HTTP y la consistencia de los datos intercambiados entre ambos componentes.
-- **Sobre la autenticación y seguridad:** Se recomienda fortalecer los mecanismos de autenticación y autorización, verificando el manejo de sesiones, la protección de rutas y el acceso a las funcionalidades según los permisos de cada usuario. Asimismo, es importante validar los procesos de recuperación de contraseñas y registro para garantizar una experiencia segura.
-- **Sobre la integración de sensores IoT:** Se recomienda continuar desarrollando y validando la comunicación entre los sensores de peso y la plataforma SmartStock, asegurando que las lecturas obtenidas puedan utilizarse para conocer las existencias físicas de los productos. También será importante evaluar la estabilidad de la conexión y el comportamiento del sistema ante sensores desconectados, lecturas incorrectas o datos no disponibles.
+
+- **Sobre la autenticación y seguridad:** Aplicar autorización a los endpoints que aún admiten acceso de demostración. Comprobar con cuentas de dos negocios que cada usuario solo pueda consultar y modificar sus propios datos. Verificar también el rechazo de tokens vencidos, la recuperación de contraseña y el uso único de cada enlace.
+
+- **Sobre la integración de sensores IoT:** Explicar en la pantalla qué significa cada estado y qué hacer si el sensor se desconecta. Añadir una guía breve de instalación, funcionamiento y costo. En un piloto con sensores físicos, comparar las lecturas con el inventario registrado y medir el porcentaje de productos con datos consistentes.
+
 - **Sobre las alertas y la gestión preventiva del inventario:** Se recomienda continuar validando las condiciones que generan alertas de bajo stock y diferencias entre las existencias físicas y las registradas. Asimismo, se debe comprobar la entrega de las notificaciones mediante los canales configurados, considerando posibles fallos de comunicación y mecanismos de reintento.
+
 - **Sobre la gestión de compras y proveedores:** Se recomienda fortalecer las validaciones del proceso de abastecimiento, verificando que la recepción de compras actualice correctamente las existencias y que el historial permita consultar las operaciones realizadas. También es conveniente mantener la integridad de la información relacionada con proveedores, productos y cantidades recibidas.
+
 - **Sobre los reportes y la toma de decisiones:** Se recomienda continuar mejorando las funcionalidades de analítica y generación de reportes, incorporando información sobre ventas, movimientos, rotación e historial del inventario. Estos datos permitirán brindar información útil para planificar las compras, identificar productos de mayor demanda y mejorar las decisiones de reposición.
-- **Sobre las pruebas y la validación con usuarios:** Se recomienda continuar ejecutando pruebas funcionales y técnicas sobre los diferentes módulos de SmartStock, complementándolas con entrevistas y evaluaciones de usabilidad con representantes de los segmentos objetivo. Los resultados permitirán identificar oportunidades de mejora en la navegación, comprensión de las funcionalidades y facilidad de uso de la plataforma.
+
+- **Sobre las pruebas y la validación con usuarios:** Probar con propietarios o administradores de ambos segmentos si pueden identificar un producto con stock bajo, pasar de la alerta a registrar una compra y ubicar la acción para registrar ventas. Registrar tareas completadas sin ayuda, errores y tiempos. Comparar esos resultados con los criterios de Lean UX antes de declarar validada cada hipótesis.
+
 - **Sobre la experiencia de usuario (UX/UI):** Se recomienda mantener una interfaz sencilla, clara y accesible, considerando las características de los propietarios y administradores de minimarkets y bodegas de barrio. Es importante que las operaciones frecuentes, como consultar productos, registrar ventas, revisar alertas y gestionar compras, puedan realizarse de manera intuitiva.
+
 - **Sobre la escalabilidad y mantenimiento del proyecto:** Finalmente, se recomienda mantener la arquitectura modular y las convenciones de desarrollo utilizadas durante los sprints, documentando las modificaciones realizadas y manteniendo actualizados los servicios web. Esto permitirá incorporar nuevas funcionalidades, mejorar los módulos existentes y facilitar el mantenimiento de SmartStock sin afectar los componentes previamente implementados.
 
 
 ## Video About-the-Team
-
-En esta sección se presenta el video About-the-Team de InventiaStock, en el cual se muestra el proceso de trabajo colaborativo desarrollado por las cinco integrantes durante los cuatro sprints del proyecto SmartStock. El video describe la organización del equipo, la distribución de responsabilidades, la planificación de actividades y el seguimiento de tareas mediante herramientas como GitHub, Trello y Excel. Asimismo, presenta los principales avances alcanzados en cada sprint, desde el desarrollo de la Landing Page y la Web App hasta la implementación del backend y las funcionalidades de autenticación. Además, se explican las dificultades enfrentadas, las decisiones tomadas para superarlas y los aprendizajes obtenidos durante el desarrollo del proyecto. Finalmente, se incluyen los testimonios de las cinco integrantes, quienes describen sus aportes individuales, los logros alcanzados y las competencias técnicas y colaborativas fortalecidas a lo largo del curso.
-
-
-**Figura 323**
-
-*Captura del video About-the-Team de SmartStock (7:52)*
-
-<img src="assets/chapter-5/aboutheteam.png" style="max-height:6.6cm">
-
-*Nota.* Elaboración propia.
-
-**Nombre del archivo:** upc-pre-202620-1asi0730-8168-inventiastock-about-the-team-sprint-4.mp4
-
-**Duración:** 7:52 minutos
-
-**Distribución del contenido del video:**
-
-| **Parte** | **Inicio** |
-| --- | --- |
-| Presentación del equipo y retrospectiva | 00:00:00 |
-| Testimonio de Lorena | 00:03:00 |
-| Testimonio de Ruth | 00:04:00 |
-| Testimonio de Leo | 00:04:54 |
-| Testimonio de Candy | 00:05:34 |
-| Testimonio de Geraldine | 00:06:15 |
-| Reflexión y cierre | 00:07:17 |
-
-**Video About-the-Team (Microsoft Stream):**
-
-<a href="https://upcedupe-my.sharepoint.com/%3Av%3A/g/personal/u20241f205_upc_edu_pe/IQAfQxYGr6zIT4drbkRViAC0AUwKlR67LoCWYPtvsxheFIs?e=qc2Ke6">https://upcedupe-my.sharepoint.com/&#58;v&#58;/g/personal/u20241f205_upc_edu_pe/IQAfQxYGr6zIT4drbkRViAC0AUwKlR67LoCWYPtvsxheFIs?e=qc2Ke6</a>
-
-**Video About-the-Team (YouTube):**
-
-https://youtu.be/33r9JR7VIto
 
 <div style="page-break-before:always"></div>
 
