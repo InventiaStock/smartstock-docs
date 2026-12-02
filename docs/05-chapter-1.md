@@ -1,6 +1,16 @@
+<div style="zoom:0.6;">
+
+<div style="height:16px"></div>
 
 # Capítulo I: Introducción
+
+<div style="height:8px"></div>
+
+<div style="height:16px"></div>
+
 ## 1.1. Startup Profile 
+
+<div style="height:8px"></div>
 
 Actualmente, muchas bodegas y minimarkets realizan el control de sus
 productos mediante registros manuales o sistemas que no reflejan de
@@ -37,7 +47,11 @@ los productos que requieren abastecimiento y recibir un aviso oportuno
 (por correo o WhatsApp) para coordinar externamente la reposición con
 sus proveedores.
 
+<div style="height:16px"></div>
+
 ### 1.1.1. Descripción de la Startup 
+
+<div style="height:8px"></div>
 
 **InventiaStock** es una startup tecnológica orientada al desarrollo de
 soluciones digitales para mejorar la gestión de inventarios en bodegas y
@@ -68,19 +82,18 @@ coordinación entre los pequeños comercios y sus proveedores.
 A continuación, se presentan la misión, visión y valores que guían a
 nuestra startup:
 
-**Tabla 2**
+**Tabla 1**
 
 *Misión, visión y valores de InventiaStock*
 
-<table>
-
+<table style="width:100%; word-break:break-word;">
 <tbody>
-<tr class="header">
+<tr>
 <th><strong>Misión</strong></th>
 <th><strong>Visión</strong></th>
 <th><strong>Valores</strong></th>
 </tr>
-<tr class="odd">
+<tr>
 <td>Brindar soluciones tecnológicas que permitan a bodegas y minimarkets
 gestionar sus inventarios de manera eficiente mediante tecnologías web e
 IoT, facilitando el monitoreo de productos y el envío de alertas
@@ -106,21 +119,29 @@ oportuna.</p></li>
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia.
 
-**1.1.2. Perfiles de integrantes del equipo**
+<div style="height:16px"></div>
 
-![ch1](../assets/chapter-1/ch1_img_001.png)
+### 1.1.2. Perfiles de integrantes del equipo
 
-![ch1](../assets/chapter-1/ch1_img_002.png)
+<div style="height:8px"></div>
 
-![ch1](../assets/chapter-1/ch1_img_003.png)
+<img src="../assets/chapter-1/ch1_img_001.png" style="max-height:6.6cm">
 
-![ch1](../assets/chapter-1/ch1_img_004.png)
+<img src="../assets/chapter-1/ch1_img_002.png" style="max-height:6.6cm">
 
-![ch1](../assets/chapter-1/ch1_img_005.png)
+<img src="../assets/chapter-1/ch1_img_003.png" style="max-height:6.6cm">
+
+<img src="../assets/chapter-1/ch1_img_004.png" style="max-height:6.6cm">
+
+<img src="../assets/chapter-1/ch1_img_005.png" style="max-height:6.6cm">
+
+<div style="height:16px"></div>
 
 ## 1.2. Solution Profile 
+
+<div style="height:8px"></div>
 
 Nuestra solución, **SmartStock**, es una plataforma web inteligente
 orientada a mejorar la gestión de inventarios en bodegas y minimarkets
@@ -155,7 +176,11 @@ actualizada que contribuya a reducir pérdidas económicas, mejorar la
 disponibilidad de productos y facilitar una gestión de inventarios más
 eficiente.
 
+<div style="height:16px"></div>
+
 ### 1.2.1 Antecedentes y problemática 
+
+<div style="height:8px"></div>
 
 En el contexto de las bodegas y minimarkets, el control de inventarios
 constituye una actividad crítica para garantizar la disponibilidad de
@@ -205,12 +230,13 @@ precisión el origen del problema dentro del sector retail peruano,
 evidenciando la necesidad de mecanismos de monitoreo interno como el que
 propone SmartStock.
 
-**Figura 1**  
+**Figura 1**
+
 *Responsabilidad de los productos no repuestos en góndola en el Perú.*
 
-![Figura 1](../assets/chapter-1/figura_001.png)
+<img src="../assets/chapter-1/figura_001.png" style="max-height:6.6cm">
 
-Nota. Fuente: Ñaupari et al. (2021), con datos nacionales de 2014.
+*Nota.* Fuente: Ñaupari et al. (2021), con datos nacionales de 2014.
 Elaboración propia.
 
 **Conclusiones a partir de la Figura 1:**
@@ -229,7 +255,7 @@ mecanismos adecuados de control y abastecimiento.
 *Evolución de la disponibilidad en góndola (OSA) después de mejorar los
 procesos de recepción y reposición.*
 
-![Figura 2](../assets/chapter-1/figura_002.png)
+<img src="../assets/chapter-1/figura_002.png" style="max-height:6.6cm">
 
 *Nota.* Fuente: Ñaupari et al. (2021). Elaboración propia.
 
@@ -253,7 +279,7 @@ problemática.
 *Diagrama de Ishikawa sobre las causas de la gestión ineficiente del
 inventario en bodegas y minimarkets. (2026)*
 
-![Figura 3](../assets/chapter-1/figura_003.png)
+<img src="../assets/chapter-1/figura_003.png" style="max-height:6.6cm">
 
 *Nota.* Elaboración propia.
 
@@ -276,9 +302,9 @@ punto en el que SmartStock interviene.
 *Diagrama de flujo sobre el ciclo de detección tardía y reposición del
 inventario en bodegas y minimarkets. (2026)*
 
-![Figura 4](../assets/chapter-1/figura_004.png)
+<img src="../assets/chapter-1/figura_004.png" style="max-height:6.6cm">
 
-*Nota*. Elaboración propia.
+*Nota.* Elaboración propia.
 
 **Conclusiones a partir de la Figura 4:**
 
@@ -342,16 +368,23 @@ operativos y mejorar la disponibilidad de productos.
 
 **Figura 5**
 
-Equipo InventiaStock. The 5 W’s y 2H’s sobre la problemática de la
-gestión de inventarios en bodegas y minimarkets. (2026)
+*Equipo InventiaStock. The 5 W’s y 2H’s sobre la problemática de la gestión de inventarios en bodegas y minimarkets. (2026)*
 
-![Figura 5](../assets/chapter-1/figura_005.png)
+<img src="../assets/chapter-1/figura_005.png" style="max-height:6.6cm">
 
-*Nota*. Elaboración propia.
+*Nota.* Elaboración propia.
+
+<div style="height:16px"></div>
 
 ### 1.2.2 Lean UX Process
 
+<div style="height:8px"></div>
+
+<div style="height:16px"></div>
+
 #### 1.2.2.1. Lean UX Problem Statements
+
+<div style="height:8px"></div>
 
 Actualmente, la gestión de inventarios en **minimarkets y bodegas de
 barrio** depende en gran medida de conteos manuales, registros
@@ -430,7 +463,11 @@ Statement:**
 
 ¿De qué manera podríamos mejorar la gestión de inventarios en minimarkets y bodegas de barrio para que sus propietarios y administradores puedan conocer oportunamente los niveles reales de stock, detectar faltantes y diferencias de inventario, y gestionar la reposición de productos mediante una solución automatizada basada en tecnologías IoT?
 
+<div style="height:16px"></div>
+
 #### 1.2.2.2. Lean UX Assumptions
+
+<div style="height:8px"></div>
 
 Para abordar la problemática relacionada con la gestión de inventarios
 en minimarkets y bodegas de barrio, se han definido una serie de
@@ -549,7 +586,11 @@ cumplimiento de los siguientes criterios:
 - Las principales funcionalidades pueden ser utilizadas por los usuarios objetivo sin requerir conocimientos técnicos especializados.
 - Las pruebas realizadas con usuarios permiten recopilar evidencia suficiente para validar o rechazar los principales supuestos de negocio, usuario y funcionalidades.
 
+<div style="height:16px"></div>
+
 #### 1.2.2.3. Lean UX Hypothesis Statements 
+
+<div style="height:8px"></div>
 
 De acuerdo con los supuestos definidos previamente, se plantean las
 siguientes hipótesis con el propósito de validar si las funcionalidades
@@ -636,17 +677,25 @@ determinar qué supuestos pueden considerarse validados, cuáles requieren
 ajustes y qué funcionalidades deben ser mejoradas antes de continuar con
 las siguientes etapas de desarrollo del producto.
 
+<div style="height:16px"></div>
+
 #### 1.2.2.4. Lean UX Canvas 
+
+<div style="height:8px"></div>
 
 **Figura 6**
 
 *Lean UX Canvas de SmartStock*
 
-![Figura 6](../assets/chapter-1/figura_006.png)
+<img src="../assets/chapter-1/figura_006.png" style="max-height:6.6cm">
 
-*Nota*. Elaboración propia
+*Nota.* Elaboración propia.
+
+<div style="height:16px"></div>
 
 ## 1.3. Segmentos objetivo
+
+<div style="height:8px"></div>
 
 - **Propietarios y administradores de minimarkets**
 
@@ -735,3 +784,4 @@ segmentos, priorizando una experiencia de uso sencilla, información
 clara sobre el inventario, alertas oportunas y mecanismos que faciliten
 la planificación de la reposición.
 
+</div>

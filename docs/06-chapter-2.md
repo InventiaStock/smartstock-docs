@@ -1,9 +1,16 @@
+<div style="zoom:0.6;">
+
+<div style="height:16px"></div>
 
 # **Capítulo II: Requirements Elicitation & Analysis** 
 
-## 
+<div style="height:8px"></div>
+
+<div style="height:16px"></div>
 
 ## 2.1. Competidores 
+
+<div style="height:8px"></div>
 
 - **FacilVenta:**
 
@@ -27,7 +34,7 @@ operaciones dentro del establecimiento. A diferencia de SmartStock,
 Adiasoft se orienta principalmente al control administrativo del
 inventario, mientras que SmartStock propone complementar el registro
 digital con información proveniente del stock físico mediante sensores
-de peso IoT y alertas automáticas. .
+de peso IoT y alertas automáticas.
 
 - **PACAY:**
 
@@ -49,7 +56,11 @@ sensores IoT, la detección de diferencias entre inventario físico y
 registrado, la generación de alertas y el apoyo a los procesos de
 reposición en bodegas de barrio y minimarkets.
 
+<div style="height:16px"></div>
+
 ### 2.1.1. Análisis competitivo 
+
+<div style="height:8px"></div>
 
 **Competitive Analysis Landscape**
 
@@ -60,32 +71,45 @@ inventarios, reconocer sus limitaciones y diferenciar a SmartStock
 mediante el monitoreo con sensores IoT, alertas de stock y una mejor
 coordinación con proveedores.
 
-**Tabla 3**
+**Tabla 2**
 
 *Logos de SmartStock y de sus competidores*
 
-| **SmartStock**                                 | **FacilVenta**                                | **Adiasoft**                                   | **PACAY**                                      |
-|------------------------------------------------|-----------------------------------------------|------------------------------------------------|------------------------------------------------|
-| <img src="../assets/chapter-2/ch2_img_3200.png" style="height:2.3cm">     | <img src="../assets/chapter-2/ch2_img_3297.png" style="height:2.3cm">    | <img src="../assets/chapter-2/ch2_img_3392.png" style="height:2.3cm">     | <img src="../assets/chapter-2/ch2_img_3489.png" style="height:2.3cm">     |
+<table style="width:100%; word-break:break-word;">
+<tbody>
+<tr>
+<th>SmartStock</th>
+<th>FacilVenta</th>
+<th>Adiasoft</th>
+<th>PACAY</th>
+</tr>
+<tr>
+<td><img src="../assets/chapter-2/ch2_img_3200.png" style="height:2.3cm"></td>
+<td><img src="../assets/chapter-2/ch2_img_3297.png" style="height:2.3cm"></td>
+<td><img src="../assets/chapter-2/ch2_img_3392.png" style="height:2.3cm"></td>
+<td><img src="../assets/chapter-2/ch2_img_3489.png" style="height:2.3cm"></td>
+</tr>
+</tbody>
+</table>
 
-*Nota*. Elaboración propia
+*Nota.* Elaboración propia.
 
-**Tabla 4**
+**Tabla 3**
 
 *Perfil general y ventaja competitiva de SmartStock y de sus
 competidores*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
-<tr class="header">
+<tr>
 <th></th>
 <th><strong>SmartStock</strong></th>
 <th><strong>FacilVenta</strong></th>
 <th><strong>Adiasoft</strong></th>
 <th><strong>PACAY</strong></th>
 </tr>
-<tr class="odd">
-<td>Overview</td>
+<tr>
+<td><b>Overview</b></td>
 <td>SmartStock es una plataforma web orientada a bodegas y minimarkets
 que utiliza sensores de peso IoT para monitorear el inventario físico,
 compararlo con el stock registrado y generar alertas ante faltantes o
@@ -95,7 +119,7 @@ coordinación con proveedores.</td>
 inventario orientado a bodegas, minimarkets y tiendas en Perú. Permite
 gestionar ventas, compras, proveedores, stock, productos, caja y
 facturación, además de trabajar con lectores de código de barras.</td>
-<td>Adiasoft es un ERP orientado, entre otros sectores , a minimarkets,
+<td>Adiasoft es un ERP orientado, entre otros sectores, a minimarkets,
 bodegas y comercios retail. Integra ventas, compras, inventario, POS,
 facturación, Kardex, almacenes y reportes. También contempla
 integraciones opcionales con balanzas, lectores de código de barras y
@@ -105,8 +129,8 @@ compras, inventario, caja, bancos, contabilidad, producción y reportes
 en una sola plataforma. Está orientado a emprendedores y negocios
 peruanos.</td>
 </tr>
-<tr class="header">
-<td>Ventaja competitiva ¿Qué valor ofrece a los clientes?</td>
+<tr>
+<td><b>Ventaja competitiva ¿Qué valor ofrece a los clientes?</b></td>
 <td><p>• Monitoreo mediante sensores de peso IoT.</p>
 <p>• Alertas de stock bajo.</p>
 <p>• Comparación entre inventario físico y registrado.</p>
@@ -136,23 +160,23 @@ automáticas</p>
 </tbody>
 </table>
 
-*Nota*. Elaboración propia
+*Nota.* Elaboración propia.
 
-**Tabla 5**
+**Tabla 4**
 
 *Perfil de marketing de SmartStock y de sus competidores*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
-<tr class="header">
+<tr>
 <th></th>
 <th><strong>SmartStock</strong></th>
 <th><strong>FacilVenta</strong></th>
 <th><strong>Adiasoft</strong></th>
 <th><strong>PACAY</strong></th>
 </tr>
-<tr class="odd">
-<td>Mercado Objetivo</td>
+<tr>
+<td><b>Mercado Objetivo</b></td>
 <td>Propietarios y administradores de minimarkets como segmento
 principal y propietarios y administradores de bodegas de barrio como
 segmento secundario. Ambos requieren mejorar el control del inventario
@@ -167,15 +191,15 @@ inventario y administración del negocio.</td>
 ventas, compras, inventario, facturación y administración financiera en
 una sola plataforma.</td>
 </tr>
-<tr class="header">
-<td>Estrategias de Marketing</td>
+<tr>
+<td><b>Estrategias de Marketing</b></td>
 <td><p>• Marketing digital mediante redes sociales y contenido sobre
 gestión de inventarios.</p>
-<p>•Demostraciones del producto.</p>
+<p>• Demostraciones del producto.</p>
 <p>• Pruebas piloto en establecimientos.</p>
 <p>• Alianzas con proveedores y distribuidores.</p>
 <p>• Modelo de suscripción adaptable al tamaño del negocio.</p></td>
-<td><p>.• Marketing digital dirigido a negocios peruanos.</p>
+<td><p>• Marketing digital dirigido a negocios peruanos.</p>
 <p>• Pruebas gratuitas.</p>
 <p>• Contenido orientado a bodegas, minimarkets y comercios.</p>
 <p>• Prueba/demo del sistema.</p>
@@ -195,23 +219,23 @@ gestión de inventarios.</p>
 </tbody>
 </table>
 
-*Nota*. Elaboración propia
+*Nota.* Elaboración propia.
 
-**Tabla 6**
+**Tabla 5**
 
 *Perfil de producto de SmartStock y de sus competidores*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
-<tr class="header">
+<tr>
 <th></th>
 <th><strong>SmartStock</strong></th>
 <th><strong>FacilVenta</strong></th>
 <th><strong>Adiasoft</strong></th>
 <th><strong>PACAY</strong></th>
 </tr>
-<tr class="odd">
-<td>Productos y Servicios</td>
+<tr>
+<td><b>Productos y Servicios</b></td>
 <td>Plataforma web para monitorear inventarios mediante sensores de peso
 IoT. Incluye niveles de stock, comparación entre inventario físico y
 registrado, alertas, historial de movimientos, reportes de rotación y
@@ -229,8 +253,8 @@ demanda, control de balanza e integración IoT opcional.</td>
 cuentas por cobrar y pagar, contabilidad, producción, facturación SUNAT
 y reportes. También ofrece POS y alertas de reorden del inventario.</td>
 </tr>
-<tr class="header">
-<td>Precios y costos</td>
+<tr>
+<td><b>Precios y costos</b></td>
 <td>SmartStock se vende por suscripción mensual por tienda, con tres
 planes: Starter S/ 49 (hasta 20 productos monitoreados, alertas por
 correo y panel en tiempo real), Growth S/ 129 (hasta 120 productos,
@@ -253,8 +277,8 @@ empresa.</p></td>
 días y permite contratar módulos adicionales según las necesidades del
 negocio.</td>
 </tr>
-<tr class="odd">
-<td>Canales de distribución (Web y/o móvil)</td>
+<tr>
+<td><b>Canales de distribución (Web y/o móvil)</b></td>
 <td><p>Web: plataforma principal para propietarios y administradores de
 minimarkets y bodegas de barrio.</p>
 <p>IoT: sensores instalados físicamente en los
@@ -272,31 +296,31 @@ Internet. La empresa indica acceso desde cualquier dispositivo.</td>
 </tbody>
 </table>
 
-*Nota*. Elaboración propia
+*Nota.* Elaboración propia.
 
-**Tabla 7**
+**Tabla 6**
 
 *Análisis SWOT de SmartStock y de sus competidores*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
-<tr class="header">
+<tr>
 <th></th>
 <th><strong>SmartStock</strong></th>
 <th><strong>FacilVenta</strong></th>
 <th><strong>Adiasoft</strong></th>
 <th><strong>PACAY</strong></th>
 </tr>
-<tr class="odd">
-<td>Fortalezas</td>
+<tr>
+<td><b>Fortalezas</b></td>
 <td><p>• Sensores IoT para monitorear directamente cambios en el
 inventario físico.</p>
 <p>• Enfoque específico en bodegas y minimarkets.</p>
 <p>• Alertas automáticas de stock bajo.</p>
-<p>• Integración entre inventario físico y digital. • Coordinación con
-proveedores durante el proceso de reposición.</p>
+<p>• Integración entre inventario físico y digital.</p>
+<p>• Coordinación con proveedores durante el proceso de reposición.</p>
 <p>• Plataforma web sencilla y accesible</p></td>
-<td><p>•Especialización en bodegas y minimarkets.</p>
+<td><p>• Especialización en bodegas y minimarkets.</p>
 <p>• Compras, ventas e inventario integrados.</p>
 <p>• Modo offline.</p>
 <p>• Alertas de stock mínimo y vencimientos.</p>
@@ -315,8 +339,8 @@ proveedores durante el proceso de reposición.</p>
 <p>• Alertas de reorden.</p>
 <p>• Orientación específica al mercado peruano.</p></td>
 </tr>
-<tr class="header">
-<td>Debilidades</td>
+<tr>
+<td><b>Debilidades</b></td>
 <td><p>• Dependencia de sensores físicos.</p>
 <p>• Necesidad de instalación y calibración adecuada.</p>
 <p>• No todos los tipos de productos pueden monitorearse fácilmente
@@ -343,8 +367,8 @@ monitoreo físico mediante sensores.</p>
 <p>• No se identifica una funcionalidad propia equivalente al monitoreo
 de peso IoT de SmartStock.</p></td>
 </tr>
-<tr class="odd">
-<td>Oportunidades</td>
+<tr>
+<td><b>Oportunidades</b></td>
 <td><p>• Crecimiento de la digitalización de bodegas y minimarkets.</p>
 <p>• Mayor disponibilidad y reducción de costos de dispositivos IoT.</p>
 <p>• Necesidad de mejorar el control de inventarios en pequeños
@@ -367,8 +391,8 @@ inventario.</p></td>
 <p>• Expansión de módulos especializados.</p>
 <p>• Mayor adopción de soluciones de gestión en la nube.</p></td>
 </tr>
-<tr class="header">
-<td>Amenazas</td>
+<tr>
+<td><b>Amenazas</b></td>
 <td><p>• Aparición de nuevas soluciones de inventario IoT a bajo
 costo.</p>
 <p>• Competidores consolidados con mayor capacidad tecnológica y
@@ -394,15 +418,19 @@ servicios.</p></td>
 </tbody>
 </table>
 
-*Nota*. Elaboración propia
+*Nota.* Elaboración propia.
+
+<div style="height:16px"></div>
 
 ### 2.1.2. Estrategias y tácticas frente a competidores 
 
-1.  **Gestión integrada de compras, ventas e inventario como núcleo de la solución:** Smartstock tendrá como núcleo la gestión de las operaciones que generan el movimiento del stock: compras y ventas. Las compras permitirán incrementar las existencias registradas, mientras las ventas disminuirán el stock disponible. De esta manera, el sistema mantendrá un sistema actualizado.
+<div style="height:8px"></div>
 
-Esta información se puede observar en soluciones como FácilVenta, Adiasoft Y PACAY, que integran módulos de ventas, compras e inventario dentro de sus plataformas.
+1.  **Gestión integrada de compras, ventas e inventario como núcleo de la solución:** SmartStock tendrá como núcleo la gestión de las operaciones que generan el movimiento del stock: compras y ventas. Las compras permitirán incrementar las existencias registradas, mientras las ventas disminuirán el stock disponible. De esta manera, el sistema mantendrá un sistema actualizado.
 
-SmartStock completará este núcleo con las siguientes caracteristicas:
+Esta información se puede observar en soluciones como FacilVenta, Adiasoft y PACAY, que integran módulos de ventas, compras e inventario dentro de sus plataformas.
+
+SmartStock completará este núcleo con las siguientes características:
 
 - Registro y seguimiento de compras.
 
@@ -432,7 +460,7 @@ SmartStock permitirá:
 
 Así, el IoT funcionará como una capa complementaria al sistema de compras, ventas e inventario, permitiendo contrastar lo que el sistema registra con lo que realmente existe físicamente en el negocio.
 
-3.  **Solución accesible y escalable para pequeños comercios:** Smartstock estará orientado principalmente a bodegas y minimarkets, considerando que estos negocios requieren controlar sus compras ventas e inventario sin incorporar procesos tecnológicos excesivamente complejos.
+3.  **Solución accesible y escalable para pequeños comercios:** SmartStock estará orientado principalmente a bodegas y minimarkets, considerando que estos negocios requieren controlar sus compras ventas e inventario sin incorporar procesos tecnológicos excesivamente complejos.
 
 La estrategia consiste en permitir una implementación progresiva de la
 solución:
@@ -447,7 +475,7 @@ solución:
 
 - Crecimiento progresivo de las funcionalidades utilizadas.
 
-Este enfoque busca facilitar la adopción de SmartStock por pequeños comercios, manteniendo como base las operaciones de compras, ventas e inventario y permitiendo incorporar capacidades IoT conforme me aumenten las necesidades del negocio.
+Este enfoque busca facilitar la adopción de SmartStock por pequeños comercios, manteniendo como base las operaciones de compras, ventas e inventario y permitiendo incorporar capacidades IoT conforme aumenten las necesidades del negocio.
 
 4.  **Experiencia de usuario centrada en información inmediata:** La plataforma busca facilitar la toma de decisiones mediante una interfaz web sencilla e intuitiva que permita consultar rápidamente:
 
@@ -503,13 +531,17 @@ que requieren alertas por WhatsApp y comparación de inventario físico
 contra registrado, a un precio menor que los planes intermedios de los
 competidores (S/ 210 y S/ 350).
 
-## 
+<div style="height:16px"></div>
 
 ## 2.2. Entrevistas 
 
-### 
+<div style="height:8px"></div>
+
+<div style="height:16px"></div>
 
 ### 2.2.1. Diseño de entrevistas 
+
+<div style="height:8px"></div>
 
 Las guías de entrevista para ambos segmentos combinan preguntas
 demográficas con preguntas sobre gestión del inventario y comportamiento
@@ -621,7 +653,11 @@ de barrio)**
 
 23. ¿Qué haría que usted decida invertir en una nueva herramienta para gestionar su negocio?
 
+<div style="height:16px"></div>
+
 ### 2.2.2. Registro de entrevistas
+
+<div style="height:8px"></div>
 
 **Needfinding Interviews Link:**
 <a href="https://upcedupe-my.sharepoint.com/%3Av%3A/g/personal/u20241f205_upc_edu_pe/IQA4IrqakYdsTrXGXwgxBfpMAeXZO4Qjy8iYst_cz5SgEwQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=WkYEGd" style="color:#2563eb">https://upcedupe-my.sharepoint.com/%3Av%3A/g/personal/u20241f205_upc_edu_pe/IQA4IrqakYdsTrXGXwgxBfpMAeXZO4Qjy8iYst_cz5SgEwQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=WkYEGd</a>
@@ -642,133 +678,135 @@ Entrevista 06: 43:10 - 51:37
 
 *Video de las entrevistas de Needfinding del Sprint 1*
 
-![Figura 7](../assets/chapter-2/figura_007.png)
+<img src="../assets/chapter-2/figura_007.png" style="max-height:6.6cm">
 
-*Nota.* Elaboración propia
+*Nota.* Elaboración propia.
 
 **Primer Segmento Objetivo (Propietarios y administradores de
 minimarkets)**
 
-**Tabla 8**
+**Tabla 7**
 
 *Registro de la entrevista 1 a propietarios y administradores de
 minimarkets*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
-<tr><td>Screenshot:</td><td><img src="../assets/chapter-2/entrevista_01.png" style="max-width:100%"></td></tr>
-<tr><td>Inicia:</td><td>00:00</td></tr>
-<tr><td>Duración:</td><td>17:10</td></tr>
-<tr><td>Nombre completo:</td><td>José Martín Montañez</td></tr>
-<tr><td>Edad:</td><td>52 años</td></tr>
-<tr><td>Distrito:</td><td>Pueblo Libre</td></tr>
-<tr><td>Resumen:</td><td>José nos indica que está a cargo de la administración de un mini market desde hace aproximadamente 1 año. Utiliza principalmente el celular y la laptop, y actualmente cuenta con un sistema de inventario adaptado a las necesidades de su negocio. Realiza revisiones físicas del stock semanalmente y también de manera aleatoria durante la semana para mantener un mayor control. Entre las principales dificultades menciona posibles fallas de hardware o software, problemas logísticos y diferencias entre el stock registrado y el stock físico, las cuales dependen de la rotación de los productos y del manejo del personal. Cuando se agota un producto de alta rotación, puede afectar las ventas y generar molestias en los clientes, especialmente cuando se trata de productos que generan venta cruzada. Para decidir las reposiciones utiliza reportes del sistema sobre consumos diarios, semanales y productos de alta rotación, contrastándolos con el stock físico. Los pedidos a proveedores se realizan principalmente mediante WhatsApp y llamadas. Los productos más difíciles de controlar son los pequeños, como caramelos y chocolates, debido a que están al alcance de los clientes. Considera importante visualizar el stock y los productos de alta rotación, además de contar con alertas de bajo stock y reportes de consumos máximos y mínimos. También considera muy importante detectar diferencias entre el stock registrado y el físico para evitar compras innecesarias. Finalmente, señala que una nueva herramienta debería ser amigable, eficiente, accesible desde diferentes plataformas, permitir consultar información y reportes en cualquier momento, facilitar la comunicación con proveedores y ayudar a controlar el stock de manera eficiente.</td></tr>
+<tr><td style="width:18%"><b>Screenshot:</b></td><td><img src="../assets/chapter-2/entrevista_01.png" style="max-width:100%"></td></tr>
+<tr><td style="width:18%"><b>Inicia:</b></td><td>00:00</td></tr>
+<tr><td style="width:18%"><b>Duración:</b></td><td>17:10</td></tr>
+<tr><td style="width:18%"><b>Nombre completo:</b></td><td>José Martín Montañez</td></tr>
+<tr><td style="width:18%"><b>Edad:</b></td><td>52 años</td></tr>
+<tr><td style="width:18%"><b>Distrito:</b></td><td>Pueblo Libre</td></tr>
+<tr><td style="width:18%"><b>Resumen:</b></td><td>José nos indica que está a cargo de la administración de un mini market desde hace aproximadamente 1 año. Utiliza principalmente el celular y la laptop, y actualmente cuenta con un sistema de inventario adaptado a las necesidades de su negocio. Realiza revisiones físicas del stock semanalmente y también de manera aleatoria durante la semana para mantener un mayor control. Entre las principales dificultades menciona posibles fallas de hardware o software, problemas logísticos y diferencias entre el stock registrado y el stock físico, las cuales dependen de la rotación de los productos y del manejo del personal. Cuando se agota un producto de alta rotación, puede afectar las ventas y generar molestias en los clientes, especialmente cuando se trata de productos que generan venta cruzada. Para decidir las reposiciones utiliza reportes del sistema sobre consumos diarios, semanales y productos de alta rotación, contrastándolos con el stock físico. Los pedidos a proveedores se realizan principalmente mediante WhatsApp y llamadas. Los productos más difíciles de controlar son los pequeños, como caramelos y chocolates, debido a que están al alcance de los clientes. Considera importante visualizar el stock y los productos de alta rotación, además de contar con alertas de bajo stock y reportes de consumos máximos y mínimos. También considera muy importante detectar diferencias entre el stock registrado y el físico para evitar compras innecesarias. Finalmente, señala que una nueva herramienta debería ser amigable, eficiente, accesible desde diferentes plataformas, permitir consultar información y reportes en cualquier momento, facilitar la comunicación con proveedores y ayudar a controlar el stock de manera eficiente.</td></tr>
 </tbody>
 </table>
 
-*Nota*. Elaboración propia
+*Nota.* Elaboración propia.
 
-**Tabla 9**
+**Tabla 8**
 
 *Registro de la entrevista 2 a propietarios y administradores de
 minimarkets*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
-<tr><td>Screenshot:</td><td><img src="../assets/chapter-2/entrevista_02.png" style="max-width:100%"></td></tr>
-<tr><td>Inicia:</td><td>17:16</td></tr>
-<tr><td>Duración:</td><td>06:25</td></tr>
-<tr><td>Nombre completo:</td><td>Cristopher Benavides</td></tr>
-<tr><td>Edad:</td><td>23 años</td></tr>
-<tr><td>Distrito:</td><td>Jesus Maria</td></tr>
-<tr><td>Resumen:</td><td>Cristopher nos indica que la gestión del inventario se realiza principalmente de manera manual, mediante revisiones físicas y anotaciones, complementandose con Excel, aunque este no siempre se encuentra actualizado. Señala que las principales dificultades aparecen cuando las ventas no se registran inmediatamente o se cometen errores al anotar las cantidades, generando diferencias entre el stock registrado y el físico, especialmente en productos de alta rotación. Las bebidas, snacks y productos de consumo son los más difíciles de controlar debido a su rápida salida. Para realizar reposiciones, se comunica con sus proveedores mediante WhatsApp y llamadas, enviándoles la lista de productos necesarios. Considera útil contar con alertas cuando un producto llegue a una cantidad mínima de stock y poder detectar diferencias entre el inventario registrado y el real. Finalmente, considera importante que una nueva herramienta sea fácil de usar, ahorre tiempo, tenga un precio accesible y ayude a evitar el agotamiento de productos.</td></tr>
+<tr><td style="width:18%"><b>Screenshot:</b></td><td><img src="../assets/chapter-2/entrevista_02.png" style="max-width:100%"></td></tr>
+<tr><td style="width:18%"><b>Inicia:</b></td><td>17:16</td></tr>
+<tr><td style="width:18%"><b>Duración:</b></td><td>06:25</td></tr>
+<tr><td style="width:18%"><b>Nombre completo:</b></td><td>Cristopher Benavides</td></tr>
+<tr><td style="width:18%"><b>Edad:</b></td><td>23 años</td></tr>
+<tr><td style="width:18%"><b>Distrito:</b></td><td>Jesús María</td></tr>
+<tr><td style="width:18%"><b>Resumen:</b></td><td>Cristopher nos indica que la gestión del inventario se realiza principalmente de manera manual, mediante revisiones físicas y anotaciones, complementandose con Excel, aunque este no siempre se encuentra actualizado. Señala que las principales dificultades aparecen cuando las ventas no se registran inmediatamente o se cometen errores al anotar las cantidades, generando diferencias entre el stock registrado y el físico, especialmente en productos de alta rotación. Las bebidas, snacks y productos de consumo son los más difíciles de controlar debido a su rápida salida. Para realizar reposiciones, se comunica con sus proveedores mediante WhatsApp y llamadas, enviándoles la lista de productos necesarios. Considera útil contar con alertas cuando un producto llegue a una cantidad mínima de stock y poder detectar diferencias entre el inventario registrado y el real. Finalmente, considera importante que una nueva herramienta sea fácil de usar, ahorre tiempo, tenga un precio accesible y ayude a evitar el agotamiento de productos.</td></tr>
 </tbody>
 </table>
 
-*Nota*. Elaboración propia
+*Nota.* Elaboración propia.
 
-**Tabla 10**
+**Tabla 9**
 
 *Registro de la entrevista 3 a propietarios y administradores de
 minimarkets*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
-<tr><td>Screenshot:</td><td><img src="../assets/chapter-2/entrevista_03.png" style="max-width:100%"></td></tr>
-<tr><td>Inicia:</td><td>23:46</td></tr>
-<tr><td>Duración:</td><td>07:16</td></tr>
-<tr><td>Nombre completo:</td><td>Yngrid Ruiz</td></tr>
-<tr><td>Edad:</td><td>23 años</td></tr>
-<tr><td>Distrito:</td><td>Pueblo Libre</td></tr>
-<tr><td>Resumen:</td><td>Yngrid nos indica que es administradora de un minimarket y cuenta con aproximadamente 2 años de experiencia en el negocio. Actualmente controla el inventario comparando los productos disponibles en tienda con las ventas registradas en el sistema y realizando conteos manuales. Revisa físicamente el inventario una o dos veces por semana, dando mayor atención a los productos de mayor venta. Señala que la gran cantidad de productos y el movimiento diario pueden generar diferencias entre el inventario registrado y el físico, especialmente en productos de alta rotación. Las bebidas, snacks, productos de limpieza y alimentos básicos son los más difíciles de controlar. Para comunicarse con los proveedores utiliza principalmente WhatsApp y llamadas, mediante las cuales consulta precios, disponibilidad y realiza pedidos. Considera importante visualizar las unidades disponibles y los productos próximos a agotarse, además de recibir alertas cuando lleguen a una cantidad mínima. Finalmente, considera que una herramienta de inventario debería ayudar a ahorrar tiempo, reducir errores, detectar productos que necesitan reposición y mostrar información clara y ordenada. Estaría dispuesta a invertir si la herramienta permite reducir pérdidas, ahorrar tiempo y evitar quiebres de stock, siempre que tenga un precio razonable.</td></tr>
+<tr><td style="width:18%"><b>Screenshot:</b></td><td><img src="../assets/chapter-2/entrevista_03.png" style="max-width:100%"></td></tr>
+<tr><td style="width:18%"><b>Inicia:</b></td><td>23:46</td></tr>
+<tr><td style="width:18%"><b>Duración:</b></td><td>07:16</td></tr>
+<tr><td style="width:18%"><b>Nombre completo:</b></td><td>Yngrid Ruiz</td></tr>
+<tr><td style="width:18%"><b>Edad:</b></td><td>23 años</td></tr>
+<tr><td style="width:18%"><b>Distrito:</b></td><td>Pueblo Libre</td></tr>
+<tr><td style="width:18%"><b>Resumen:</b></td><td>Yngrid nos indica que es administradora de un minimarket y cuenta con aproximadamente 2 años de experiencia en el negocio. Actualmente controla el inventario comparando los productos disponibles en tienda con las ventas registradas en el sistema y realizando conteos manuales. Revisa físicamente el inventario una o dos veces por semana, dando mayor atención a los productos de mayor venta. Señala que la gran cantidad de productos y el movimiento diario pueden generar diferencias entre el inventario registrado y el físico, especialmente en productos de alta rotación. Las bebidas, snacks, productos de limpieza y alimentos básicos son los más difíciles de controlar. Para comunicarse con los proveedores utiliza principalmente WhatsApp y llamadas, mediante las cuales consulta precios, disponibilidad y realiza pedidos. Considera importante visualizar las unidades disponibles y los productos próximos a agotarse, además de recibir alertas cuando lleguen a una cantidad mínima. Finalmente, considera que una herramienta de inventario debería ayudar a ahorrar tiempo, reducir errores, detectar productos que necesitan reposición y mostrar información clara y ordenada. Estaría dispuesta a invertir si la herramienta permite reducir pérdidas, ahorrar tiempo y evitar quiebres de stock, siempre que tenga un precio razonable.</td></tr>
 </tbody>
 </table>
 
-*Nota*. Elaboración propia
+*Nota.* Elaboración propia.
 
 **Segundo Segmento Objetivo (Propietarios y administradores de bodegas
 de barrio)**
 
-**Tabla 11**
+**Tabla 10**
 
 *Registro de la entrevista 1 a propietarios y administradores de bodegas
 de barrio*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
-<tr><td>Screenshot:</td><td><img src="../assets/chapter-2/entrevista_04.png" style="max-width:100%"></td></tr>
-<tr><td>Inicia:</td><td>31:08</td></tr>
-<tr><td>Duración:</td><td>06:39</td></tr>
-<tr><td>Nombre completo:</td><td>Lincoln Bruno</td></tr>
-<tr><td>Edad:</td><td>49 años</td></tr>
-<tr><td>Distrito:</td><td>Comas</td></tr>
-<tr><td>Resumen:</td><td>Lincoln nos indica que es dueño de una bodega y cuenta con 10 años de experiencia en el negocio. Actualmente utiliza un sistema de caja, pero mantiene gran parte del control del inventario de manera manual. Los productos de mayor venta son revisados casi todos los días, mientras que los demás se revisan durante la semana. Señala que pueden existir diferencias entre el stock registrado y la cantidad real debido a errores durante las ventas o al registrar los productos. Cuando un producto de alta demanda se agota, se pueden perder ventas y afectar la atención al cliente. Los pedidos a proveedores se realizan mediante WhatsApp o llamadas. Considera que lo que más tiempo requiere es contar y verificar los productos con lo registrado, especialmente cuando existe bastante movimiento. Le gustaría visualizar el stock disponible, los productos con bajo stock y aquellos que necesitan reposición, además de recibir alertas cuando un producto esté por agotarse. Finalmente, considera importante que una nueva herramienta sea fácil de usar, tenga un precio accesible, permita ahorrar tiempo, reducir pérdidas y muestre la información de manera clara y sencilla.</td></tr>
+<tr><td style="width:18%"><b>Screenshot:</b></td><td><img src="../assets/chapter-2/entrevista_04.png" style="max-width:100%"></td></tr>
+<tr><td style="width:18%"><b>Inicia:</b></td><td>31:08</td></tr>
+<tr><td style="width:18%"><b>Duración:</b></td><td>06:39</td></tr>
+<tr><td style="width:18%"><b>Nombre completo:</b></td><td>Lincoln Bruno</td></tr>
+<tr><td style="width:18%"><b>Edad:</b></td><td>49 años</td></tr>
+<tr><td style="width:18%"><b>Distrito:</b></td><td>Comas</td></tr>
+<tr><td style="width:18%"><b>Resumen:</b></td><td>Lincoln nos indica que es dueño de una bodega y cuenta con 10 años de experiencia en el negocio. Actualmente utiliza un sistema de caja, pero mantiene gran parte del control del inventario de manera manual. Los productos de mayor venta son revisados casi todos los días, mientras que los demás se revisan durante la semana. Señala que pueden existir diferencias entre el stock registrado y la cantidad real debido a errores durante las ventas o al registrar los productos. Cuando un producto de alta demanda se agota, se pueden perder ventas y afectar la atención al cliente. Los pedidos a proveedores se realizan mediante WhatsApp o llamadas. Considera que lo que más tiempo requiere es contar y verificar los productos con lo registrado, especialmente cuando existe bastante movimiento. Le gustaría visualizar el stock disponible, los productos con bajo stock y aquellos que necesitan reposición, además de recibir alertas cuando un producto esté por agotarse. Finalmente, considera importante que una nueva herramienta sea fácil de usar, tenga un precio accesible, permita ahorrar tiempo, reducir pérdidas y muestre la información de manera clara y sencilla.</td></tr>
 </tbody>
 </table>
 
-*Nota*. Elaboración propia
+*Nota.* Elaboración propia.
 
-**Tabla 12**
+**Tabla 11**
 
 *Registro de la entrevista 2 a propietarios y administradores de bodegas
 de barrio*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
-<tr><td>Screenshot:</td><td><img src="../assets/chapter-2/entrevista_05.png" style="max-width:100%"></td></tr>
-<tr><td>Inicia:</td><td>37:52</td></tr>
-<tr><td>Duración:</td><td>05:07</td></tr>
-<tr><td>Nombre completo:</td><td>Marleny Araujo</td></tr>
-<tr><td>Edad:</td><td>42 años</td></tr>
-<tr><td>Distrito:</td><td>San Juan de Lurigancho</td></tr>
-<tr><td>Resumen:</td><td>Marleny nos indica que es técnica en enfermería y dueña de una bodega, la cual administra desde hace 2 años. Actualmente utiliza principalmente su celular para temas del negocio y controla el inventario de manera manual mediante un cuaderno. Realiza revisiones mensualmente, lo que le toma bastante tiempo debido a que debe revisar los productos uno por uno. También señala que en ocasiones existen diferencias entre el stock registrado y la cantidad real, además de tener productos próximos a vencer. Para decidir qué productos reponer, considera principalmente aquellos que tienen mayor demanda. Los pedidos a proveedores los realiza mediante el celular, de manera manual o con apoyo del personal que visita el negocio. Considera que una aplicación facilitaría y haría más efectivo el control del inventario, siempre que sea didáctica, sencilla y fácil de utilizar. Le gustaría recibir alertas notorias, incluso con sonido, que indiquen cuándo un producto está por agotarse o próximo a vencer. Finalmente, considera importante que la herramienta sea automática debido a la gran cantidad de productos que maneja y que cumpla con sus expectativas.</td></tr>
+<tr><td style="width:18%"><b>Screenshot:</b></td><td><img src="../assets/chapter-2/entrevista_05.png" style="max-width:100%"></td></tr>
+<tr><td style="width:18%"><b>Inicia:</b></td><td>37:52</td></tr>
+<tr><td style="width:18%"><b>Duración:</b></td><td>05:07</td></tr>
+<tr><td style="width:18%"><b>Nombre completo:</b></td><td>Marleny Araujo</td></tr>
+<tr><td style="width:18%"><b>Edad:</b></td><td>42 años</td></tr>
+<tr><td style="width:18%"><b>Distrito:</b></td><td>San Juan de Lurigancho</td></tr>
+<tr><td style="width:18%"><b>Resumen:</b></td><td>Marleny nos indica que es técnica en enfermería y dueña de una bodega, la cual administra desde hace 2 años. Actualmente utiliza principalmente su celular para temas del negocio y controla el inventario de manera manual mediante un cuaderno. Realiza revisiones mensualmente, lo que le toma bastante tiempo debido a que debe revisar los productos uno por uno. También señala que en ocasiones existen diferencias entre el stock registrado y la cantidad real, además de tener productos próximos a vencer. Para decidir qué productos reponer, considera principalmente aquellos que tienen mayor demanda. Los pedidos a proveedores los realiza mediante el celular, de manera manual o con apoyo del personal que visita el negocio. Considera que una aplicación facilitaría y haría más efectivo el control del inventario, siempre que sea didáctica, sencilla y fácil de utilizar. Le gustaría recibir alertas notorias, incluso con sonido, que indiquen cuándo un producto está por agotarse o próximo a vencer. Finalmente, considera importante que la herramienta sea automática debido a la gran cantidad de productos que maneja y que cumpla con sus expectativas.</td></tr>
 </tbody>
 </table>
 
-*Nota*. Elaboración propia
+*Nota.* Elaboración propia.
 
-**Tabla 13**
+**Tabla 12**
 
 *Registro de la entrevista 3 a propietarios y administradores de bodegas
 de barrio*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
-<tr><td>Screenshot:</td><td><img src="../assets/chapter-2/entrevista_06.png" style="max-width:100%"></td></tr>
-<tr><td>Inicia:</td><td>43:05</td></tr>
-<tr><td>Duración:</td><td>08:27</td></tr>
-<tr><td>Nombre completo:</td><td>Ruth Osorio</td></tr>
-<tr><td>Edad:</td><td>42 años</td></tr>
-<tr><td>Distrito:</td><td>San Juan de Lurigancho</td></tr>
-<tr><td>Resumen:</td><td>Ruth nos indica que es dueña de una bodega y se encarga de atender a los clientes, revisar productos y realizar pedidos a proveedores. Utiliza principalmente el celular y WhatsApp para sus actividades del negocio. Actualmente controla el inventario de manera visual y mediante un cuaderno, registrando productos faltantes, pedidos, entradas y productos fiados. Realiza revisiones prácticamente todos los días, aunque de manera gradual, y señala que a veces no detecta a tiempo cuando un producto está por agotarse. También ha tenido diferencias entre el stock registrado y la cantidad real disponible. Cuando un producto de alta demanda se agota, existe el riesgo de perder clientes, ya que pueden acudir a otra tienda. Los pedidos a proveedores los realiza mediante WhatsApp, indicando la marca y cantidad que necesita. Considera que lo más complicado es tener un registro del inventario en tiempo real. Estaría dispuesta a utilizar una aplicación siempre que sea sencilla y fácil de aprender. Le gustaría visualizar rápidamente los productos disponibles, los que tienen bajo stock, los agotados y los de mayor venta. También considera útil recibir alertas cuando queden pocas unidades para poder realizar nuevos pedidos antes de quedarse sin productos. Finalmente, considera que una herramienta de inventario debería ahorrarle tiempo, mostrar rápidamente qué productos debe reponer, ser fácil de usar y tener un precio accesible para una bodega pequeña.</td></tr>
+<tr><td style="width:18%"><b>Screenshot:</b></td><td><img src="../assets/chapter-2/entrevista_06.png" style="max-width:100%"></td></tr>
+<tr><td style="width:18%"><b>Inicia:</b></td><td>43:05</td></tr>
+<tr><td style="width:18%"><b>Duración:</b></td><td>08:27</td></tr>
+<tr><td style="width:18%"><b>Nombre completo:</b></td><td>Ruth Osorio</td></tr>
+<tr><td style="width:18%"><b>Edad:</b></td><td>42 años</td></tr>
+<tr><td style="width:18%"><b>Distrito:</b></td><td>San Juan de Lurigancho</td></tr>
+<tr><td style="width:18%"><b>Resumen:</b></td><td>Ruth nos indica que es dueña de una bodega y se encarga de atender a los clientes, revisar productos y realizar pedidos a proveedores. Utiliza principalmente el celular y WhatsApp para sus actividades del negocio. Actualmente controla el inventario de manera visual y mediante un cuaderno, registrando productos faltantes, pedidos, entradas y productos fiados. Realiza revisiones prácticamente todos los días, aunque de manera gradual, y señala que a veces no detecta a tiempo cuando un producto está por agotarse. También ha tenido diferencias entre el stock registrado y la cantidad real disponible. Cuando un producto de alta demanda se agota, existe el riesgo de perder clientes, ya que pueden acudir a otra tienda. Los pedidos a proveedores los realiza mediante WhatsApp, indicando la marca y cantidad que necesita. Considera que lo más complicado es tener un registro del inventario en tiempo real. Estaría dispuesta a utilizar una aplicación siempre que sea sencilla y fácil de aprender. Le gustaría visualizar rápidamente los productos disponibles, los que tienen bajo stock, los agotados y los de mayor venta. También considera útil recibir alertas cuando queden pocas unidades para poder realizar nuevos pedidos antes de quedarse sin productos. Finalmente, considera que una herramienta de inventario debería ahorrarle tiempo, mostrar rápidamente qué productos debe reponer, ser fácil de usar y tener un precio accesible para una bodega pequeña.</td></tr>
 </tbody>
 </table>
 
-*Nota*. Elaboración propia
+*Nota.* Elaboración propia.
 
-### 
+<div style="height:16px"></div>
 
 ### 2.2.3. Análisis de entrevistas
+
+<div style="height:8px"></div>
 
 **Primer Segmento Objetivo (Propietarios y administradores de
 minimarkets)**
@@ -776,7 +814,7 @@ minimarkets)**
 En este segmento se entrevistó a José Martín Montañez, Cristopher
 Benavides y Yngrid Ruiz, con edades de 52, 23 y 23 años,
 respectivamente. Los entrevistados pertenecen a los distritos de Pueblo
-Libre u Jesús Maria. En la muestra, el 66.7% tiene 23 años y el 66,7%
+Libre y Jesús María. En la muestra, el 66.7% tiene 23 años y el 66.7%
 reside en Pueblo Libre. Asimismo, el segmento está conformado por
 personas que participan directamente en la administración y control del
 minimarket.
@@ -784,7 +822,7 @@ minimarket.
 Respecto a las herramientas utilizadas, se identificó una combinación de
 medios digitales y métodos manuales. Los entrevistados utilizan
 principalmente celular, y también recurren a laptop, sistema de
-inventario o ventas, excel y registros manuales, dependiendo de las
+inventario o ventas, Excel y registros manuales, dependiendo de las
 características de cada negocio. Para comunicarse con los proveedores
 utilizan principalmente WhatsApp y llamadas telefónicas.
 
@@ -807,13 +845,13 @@ administradores de minimarkets fueron las siguientes:
 
 - **Percepción del precio:** Existe disposición a invertir en una herramienta si genera beneficios para el negocio y mantiene un precio razonable.
 
-En conclusión los resultados muestran que las principales
+En conclusión, los resultados muestran que las principales
 características subjetivas de los propietarios y administradores de
 minimarkets están relacionadas con la preocupación por las diferencias
 de inventario y los quiebres de stock, así como con la necesidad de
-ahorrar tiempo, reducir errores y facilitar la renovación de los
+ahorrar tiempo, reducir errores y facilitar la reposición de los
 productos. El 100% de los entrevistados manifestaron necesidades
-relacionadas con estos aspectos. Por ello, Smartstock debe proporcionar
+relacionadas con estos aspectos. Por ello, SmartStock debe proporcionar
 información clara y actualizada, acompañada de alertas que permitan el
 reabastecimiento y disminuir las pérdidas ocasionadas por productos
 agotados.
@@ -839,7 +877,7 @@ administradores de bodegas de barrio fueron las siguientes:
 
 - **Frustraciones:** El control manual y la revisión de los productos uno por uno pueden consumir una cantidad considerable de tiempo.
 
-- **Necesidades:** Necesitan conocer rápidamente qué productos están disponibles, cuáles tienen bajo stock y cuales requieren reabastecimiento.
+- **Necesidades:** Necesitan conocer rápidamente qué productos están disponibles, cuáles tienen bajo stock y cuáles requieren reabastecimiento.
 
 - **Preferencias:** Prefieren una herramienta sencilla, didáctica, rápida y fácil de aprender.
 
@@ -859,21 +897,28 @@ el control del inventario. Además, el 66.7% manifestó preocupación por
 las pérdidas ocasionadas por productos agotados o de alta demanda y
 consideró importante que la solución tenga un precio accesible.
 
+<div style="height:16px"></div>
+
 ## 2.3. Needfinding 
 
-### 
+<div style="height:8px"></div>
+
+<div style="height:16px"></div>
 
 ### 2.3.1. User Personas
+
+<div style="height:8px"></div>
 
 **Primer Segmento Objetivo (Propietarios y administradores de
 minimarkets)**
 
 **Figura 8**
 
-*User Persona 1 (propietarios y administradores de minimarkets)  
-*![Figura 8](../assets/chapter-2/figura_008.png)
+*User Persona 1 (propietarios y administradores de minimarkets)*
 
-*Nota*. Elaboración propia
+<img src="../assets/chapter-2/figura_008.png" style="max-height:12.9cm">
+
+*Nota.* Elaboración propia.
 
 **Segundo Segmento Objetivo (Propietarios y administradores de bodegas
 de barrio)**
@@ -882,25 +927,26 @@ de barrio)**
 
 *User Persona 2 (propietarios y administradores de bodegas de barrio)*
 
-![Figura 9](../assets/chapter-2/figura_009.png)
+<img src="../assets/chapter-2/figura_009.png" style="max-height:12.9cm">
 
-*Nota*. Elaboración propia
+*Nota.* Elaboración propia.
+
+<div style="height:16px"></div>
 
 ### 2.3.2. User Task Matrix 
 
-**Primer Segmento Objetivo (Propietarios y administradores de
-minimarkets)**
+<div style="height:8px"></div>
 
 **Primer Segmento Objetivo (Propietarios y administradores de
 minimarkets)**
 
-**Tabla 14**
+**Tabla 13**
 
 *User Task Matrix 1 (propietarios y administradores de minimarkets)*
 
-![Tabla 14](../assets/chapter-2/tabla_014.png)
+<img src="../assets/chapter-2/tabla_014.png" style="max-height:9cm">
 
-*Nota*. Elaboración propia
+*Nota.* Elaboración propia.
 
 En este segmento las tareas más frecuentes e importantes son revisar
 existencias, registrar movimientos e identificar productos con bajo
@@ -910,16 +956,20 @@ manualmente lo registrado con lo físico.
 **Segundo Segmento Objetivo (Propietarios y administradores de bodegas
 de barrio)**
 
-**Tabla 15**
+**Tabla 14**
 
 *User Task Matrix 2 (propietarios y administradores de bodegas de
 barrio)*
 
-![Tabla 15](../assets/chapter-2/tabla_015.png)
+<img src="../assets/chapter-2/tabla_015.png" style="max-height:9cm">
 
-*Nota*. Elaboración propia
+*Nota.* Elaboración propia.
+
+<div style="height:16px"></div>
 
 ### 2.3.3. User Journey Mapping 
+
+<div style="height:8px"></div>
 
 **Primer Segmento Objetivo (Propietarios y administradores de
 minimarkets)**
@@ -928,9 +978,9 @@ minimarkets)**
 
 *User Journey Map 1 (propietarios y administradores de minimarkets)*
 
-![Figura 10](../assets/chapter-2/figura_010.png)
+<img src="../assets/chapter-2/figura_010.png" style="max-height:6.6cm">
 
-*Nota*. Elaboración propia
+*Nota.* Elaboración propia.
 
 **Segundo Segmento Objetivo (Propietarios y administradores de bodegas
 de barrio)**
@@ -940,29 +990,37 @@ de barrio)**
 *User Journey Map 2 (propietarios y administradores de bodegas de
 barrio)*
 
-![Figura 11](../assets/chapter-2/figura_011.png)
+<img src="../assets/chapter-2/figura_011.png" style="max-height:6.6cm">
 
-*Nota*. Elaboración propia
+*Nota.* Elaboración propia.
+
+<div style="height:16px"></div>
 
 ### 2.3.4. Empathy Mapping 
+
+<div style="height:8px"></div>
 
 **Figura 12**
 
 *Empathy Map 1 (propietarios y administradores de minimarkets)*
 
-![Figura 12](../assets/chapter-2/figura_012.png)
+<img src="../assets/chapter-2/figura_012.png" style="max-height:12.9cm">
 
-*Nota*. Elaboración propia
+*Nota.* Elaboración propia.
 
 **Figura 13**
 
 *Empathy Map 2 (propietarios y administradores de bodegas de barrio)*
 
-![Figura 13](../assets/chapter-2/figura_013.png)
+<img src="../assets/chapter-2/figura_013.png" style="max-height:12.9cm">
 
-*Nota*. Elaboración propia
+*Nota.* Elaboración propia.
+
+<div style="height:16px"></div>
 
 ## 2.4. Big Picture Event Storming 
+
+<div style="height:8px"></div>
 
 Para el desarrollo del Big Picture Event Storming se aplicó la guía
 *Step-by-Step Guide* de Philippe Bourgault, indicada en la rúbrica del
@@ -981,13 +1039,15 @@ Final Problem Statement, siguiendo sus tres etapas:
 
 *Big Picture Event Storming de SmartStock*
 
-![Figura 14](../assets/chapter-2/figura_014.png)
+<img src="../assets/chapter-2/figura_014.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia.
 
-## 
+<div style="height:16px"></div>
 
 ## 2.5. Ubiquitous Language
+
+<div style="height:8px"></div>
 
 - **IoT Weight Sensor (Sensor de peso IoT):** Dispositivo físico instalado bajo un producto en el punto de venta que mide su peso de forma continua y envía esa lectura a la plataforma SmartStock para inferir el nivel de existencias disponibles.
 
@@ -1014,3 +1074,5 @@ Nota. Elaboración propia
 - **Supplier (Proveedor):** Actor externo a la plataforma con quien el Store Owner coordina manualmente el reabastecimiento de productos una vez identificada una Restocking Need; esta coordinación ocurre fuera de SmartStock.
 
 - **Third-Party Notification Service (Servicio de notificaciones de terceros):** Sistema externo (correo electrónico o WhatsApp) mediante el cual SmartStock envía las Low-Stock Alerts al Store Owner fuera de la propia plataforma web.
+
+</div>
