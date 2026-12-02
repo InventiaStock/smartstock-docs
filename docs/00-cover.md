@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 <br>
 
@@ -37,6 +37,6 @@ Nombre del producto: SmartStock</p>
 <br>
 <br>
 
-<p style="font-size:14pt;text-align:center;">Noviembre, 2026</p>
+<p style="font-size:14pt;text-align:center;">Diciembre, 2026</p>
 
 </div>

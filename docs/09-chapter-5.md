@@ -7682,6 +7682,8 @@ lectura distinta o ninguna, lo que muestra que los términos no se
 corresponden con el lenguaje del usuario. Además, al cierre de su
 entrevista Lincoln pidió que se explique cómo funciona el sensor.
 
+Asimismo, Marleny Araujo, propietaria de una bodega, consideró que la pantalla de Sensores fue la menos clara y pidió más información sobre qué hacer cuando un sensor no funciona, aunque atribuyó su duda a que es algo nuevo para ella.
+
 **Figura 317**
 
 *Pantalla de Sensores con la columna de estado (En línea, Desconectado*
@@ -7690,7 +7692,7 @@ y Disponible)
 
 <img src="../assets/chapter-5/figura_289.png" style="max-height:6.6cm">
 
-*Nota.* Captura de la entrevista a José Martín Montañez (inicio 00:05). Elaboración propia.
+*Nota.* Captura de la entrevista a José Martín Montañez (inicio 00:00). Elaboración propia.
 
 **Recomendación:**
 
@@ -7722,7 +7724,7 @@ de registrar y la de consultar una venta no se diferencian con claridad.
 
 <img src="../assets/chapter-5/figura_290.png" style="max-height:6.6cm">
 
-*Nota.* Captura de la entrevista a Cristopher Benavides (inicio 07:47). Elaboración propia.
+*Nota.* Captura de la entrevista a Cristopher Benavides (inicio 07:42). Elaboración propia.
 
 **Recomendación:**
 
@@ -7752,7 +7754,7 @@ encontrar para el usuario.
 
 <img src="../assets/chapter-5/figura_291.png" style="max-height:6.6cm">
 
-*Nota.* Captura de la entrevista a Ruth Osorio (inicio 27:13). Elaboración propia.
+*Nota.* Captura de la entrevista a Ruth Osorio (inicio 27:08). Elaboración propia.
 
 **Recomendación:**
 
@@ -7780,7 +7782,7 @@ participante, pero afecta a una tarea que el negocio repite a diario.
 
 <img src="../assets/chapter-5/figura_292.png" style="max-height:6.6cm">
 
-*Nota.* Captura de la entrevista a José Martín Montañez (inicio 00:05). Elaboración propia.
+*Nota.* Captura de la entrevista a José Martín Montañez (inicio 00:00). Elaboración propia.
 
 **Recomendación:**
 
@@ -7803,13 +7805,15 @@ Los participantes entendieron bien qué hacer ante la alerta (contactar
 al proveedor o hacer el pedido), por lo que el problema es leve: el
 atajo hacia la compra no fue evidente durante la demostración.
 
+Por su parte, Marleny Araujo valoró que la alerta incluya el botón para registrar la compra, una opinión favorable a mantener visible este acceso.
+
 **Figura 321**
 
 *Pantalla de Alertas de stock bajo*
 
 <img src="../assets/chapter-5/figura_293.png" style="max-height:6.6cm">
 
-*Nota.* Captura de la entrevista a Lincoln Bruno (inicio 20:41). Elaboración propia.
+*Nota.* Captura de la entrevista a Lincoln Bruno (inicio 20:37). Elaboración propia.
 
 **Recomendación:**
 
