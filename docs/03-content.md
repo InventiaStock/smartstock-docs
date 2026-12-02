@@ -2,115 +2,114 @@
 
 # Tabla de contenidos
 
-- [Capítulo I: Introducción](../README.md#capítulo-i-introducción)
-  - [1.1. Startup Profile](../README.md#11-startup-profile)
-    - [1.1.1. Descripción de la Startup](../README.md#111-descripción-de-la-startup)
-  - [1.2. Solution Profile](../README.md#12-solution-profile)
-    - [1.2.1 Antecedentes y problemática](../README.md#121-antecedentes-y-problemática)
-    - [1.2.2 Lean UX Process](../README.md#122-lean-ux-process)
-      - [1.2.2.1. Lean UX Problem Statements](../README.md#1221-lean-ux-problem-statements)
-      - [1.2.2.2. Lean UX Assumptions](../README.md#1222-lean-ux-assumptions)
-      - [1.2.2.3. Lean UX Hypothesis Statements](../README.md#1223-lean-ux-hypothesis-statements)
-      - [1.2.2.4. Lean UX Canvas](../README.md#1224-lean-ux-canvas)
-  - [1.3. Segmentos objetivo](../README.md#13-segmentos-objetivo)
-- [Capítulo II: Requirements Elicitation & Analysis](../README.md#capítulo-ii-requirements-elicitation-analysis)
-  - [2.1. Competidores](../README.md#21-competidores)
-    - [2.1.1. Análisis competitivo](../README.md#211-análisis-competitivo)
-    - [2.1.2. Estrategias y tácticas frente a competidores](../README.md#212-estrategias-y-tácticas-frente-a-competidores)
-  - [2.2. Entrevistas](../README.md#22-entrevistas)
-    - [2.2.1. Diseño de entrevistas](../README.md#221-diseño-de-entrevistas)
-    - [2.2.2. Registro de entrevistas](../README.md#222-registro-de-entrevistas)
-    - [2.2.3. Análisis de entrevistas](../README.md#223-análisis-de-entrevistas)
-  - [2.3. Needfinding](../README.md#23-needfinding)
-    - [2.3.1. User Personas](../README.md#231-user-personas)
-    - [2.3.2. User Task Matrix](../README.md#232-user-task-matrix)
-    - [2.3.3. User Journey Mapping](../README.md#233-user-journey-mapping)
-    - [2.3.4. Empathy Mapping](../README.md#234-empathy-mapping)
-  - [2.4. Big Picture Event Storming](../README.md#24-big-picture-event-storming)
-  - [2.5. Ubiquitous Language](../README.md#25-ubiquitous-language)
-- [Capítulo III: Requirements Specification](../README.md#capítulo-iii-requirements-specification)
-  - [3.1. User Stories](../README.md#31-user-stories)
-  - [3.2. Impact Mapping](../README.md#32-impact-mapping)
-  - [3.3. Product Backlog](../README.md#33-product-backlog)
-- [Capítulo IV: Product Design](../README.md#capítulo-iv-product-design)
-  - [4.1. Style Guidelines](../README.md#41-style-guidelines)
-    - [4.1.1. General Style Guidelines](../README.md#411-general-style-guidelines)
-    - [4.1.2. Web Style Guidelines](../README.md#412-web-style-guidelines)
-  - [4.2. Information Architecture](../README.md#42-information-architecture)
-    - [4.2.1. Organization Systems](../README.md#421-organization-systems)
-    - [4.2.2. Labeling Systems](../README.md#422-labeling-systems)
-    - [4.2.3. SEO Tags and Meta Tags](../README.md#423-seo-tags-and-meta-tags)
-    - [4.2.4. Searching Systems](../README.md#424-searching-systems)
-    - [4.2.5. Navigation Systems](../README.md#425-navigation-systems)
-  - [4.3. Landing Page UI Design](../README.md#43-landing-page-ui-design)
-    - [4.3.1. Landing Page Wireframe](../README.md#431-landing-page-wireframe)
-    - [4.3.2. Landing Page Mock-up](../README.md#432-landing-page-mock-up)
-  - [4.4. Web Applications UX/UI Design](../README.md#44-web-applications-uxui-design)
-    - [4.4.1. Web Applications Wireframes](../README.md#441-web-applications-wireframes)
-    - [4.4.2. Web Applications Wireflow Diagrams](../README.md#442-web-applications-wireflow-diagrams)
-    - [4.4.3. Web Applications Mock-ups](../README.md#443-web-applications-mock-ups)
-    - [4.4.4. Web Applications User Flow Diagrams](../README.md#444-web-applications-user-flow-diagrams)
-  - [4.5. Web Applications Prototyping](../README.md#45-web-applications-prototyping)
-  - [4.6. Domain-Driven Software Architecture](../README.md#46-domain-driven-software-architecture)
-    - [4.6.1. Design-Level Event Storming](../README.md#461-design-level-event-storming)
-    - [4.6.2. Software Architecture Context Diagram](../README.md#462-software-architecture-context-diagram)
-    - [4.6.3. Software Architecture Container Diagrams](../README.md#463-software-architecture-container-diagrams)
-    - [4.6.4. Software Architecture Components Diagrams](../README.md#464-software-architecture-components-diagrams)
-  - [4.7. Software Object-Oriented Design](../README.md#47-software-object-oriented-design)
-    - [4.7.1. Class Diagrams](../README.md#471-class-diagrams)
-  - [4.8. Database Design](../README.md#48-database-design)
-    - [4.8.1. Database Diagrams](../README.md#481-database-diagrams)
-- [Capítulo V: Product Implementation, Validation & Deployment](../README.md#capítulo-v-product-implementation-validation-deployment)
-  - [5.1. Software Configuration Management](../README.md#51-software-configuration-management)
-    - [5.1.1. Software Development Environment Configuration](../README.md#511-software-development-environment-configuration)
-    - [5.1.2. Source Code Management](../README.md#512-source-code-management)
-    - [5.1.3. Source Code Style Guide & Conventions](../README.md#513-source-code-style-guide-conventions)
-    - [5.1.4. Software Deployment Configuration](../README.md#514-software-deployment-configuration)
-  - [5.2. Landing Page, Services & Applications Implementation](../README.md#52-landing-page-services-applications-implementation)
-    - [5.2.1. Sprint 1](../README.md#521-sprint-1)
-      - [5.2.1.1. Sprint Planning 1](../README.md#5211-sprint-planning-1)
-      - [5.2.1.2. Aspect Leaders and Collaborators](../README.md#5212-aspect-leaders-and-collaborators)
-      - [5.2.1.3. Sprint Backlog 1](../README.md#5213-sprint-backlog-1)
-      - [5.2.1.4. Development Evidence for Sprint Review](../README.md#5214-development-evidence-for-sprint-review)
-      - [5.2.1.5. Execution Evidence for Sprint Review](../README.md#5215-execution-evidence-for-sprint-review)
-      - [5.2.1.6. Services Documentation Evidence for Sprint Review](../README.md#5216-services-documentation-evidence-for-sprint-review)
-      - [5.2.1.7. Software Deployment Evidence for Sprint Review](../README.md#5217-software-deployment-evidence-for-sprint-review)
-      - [5.2.1.8. Team Collaboration Insights during Sprint](../README.md#5218-team-collaboration-insights-during-sprint)
-    - [5.2.2. Sprint 2](../README.md#522-sprint-2)
-      - [5.2.2.1. Sprint Planning 2](../README.md#5221-sprint-planning-2)
-      - [5.2.2.2. Aspect Leaders and Collaborators](../README.md#5222-aspect-leaders-and-collaborators)
-      - [5.2.2.3. Sprint Backlog 2](../README.md#5223-sprint-backlog-2)
-      - [5.2.2.4. Development Evidence for Sprint Review](../README.md#5224-development-evidence-for-sprint-review)
-      - [5.2.2.5. Execution Evidence for Sprint Review](../README.md#5225-execution-evidence-for-sprint-review)
-      - [5.2.2.6. Services Documentation Evidence for Sprint Review](../README.md#5226-services-documentation-evidence-for-sprint-review)
-      - [5.2.2.7. Software Deployment Evidence for Sprint Review](../README.md#5227-software-deployment-evidence-for-sprint-review)
-      - [5.2.2.8. Team Collaboration Insights during Sprint](../README.md#5228-team-collaboration-insights-during-sprint)
-    - [5.2.3. Sprint 3](../README.md#523-sprint-3)
-      - [5.2.3.1.Sprint Planning 3](../README.md#5231sprint-planning-3)
-      - [5.2.3.2. Aspect Leaders and Collaborators](../README.md#5232-aspect-leaders-and-collaborators)
-      - [5.2.3.3.Sprint Backlog 3](../README.md#5233sprint-backlog-3)
-      - [5.2.3.4.Development Evidence for Sprint Review](../README.md#5234development-evidence-for-sprint-review)
-      - [5.2.3.5.Execution Evidence for Sprint Review](../README.md#5235execution-evidence-for-sprint-review)
-      - [5.2.3.6.Services Documentation Evidence for Sprint Review](../README.md#5236services-documentation-evidence-for-sprint-review)
-      - [5.2.3.7.Software Deployment Evidence for Sprint Review](../README.md#5237software-deployment-evidence-for-sprint-review)
-      - [5.2.3.8.Team Collaboration Insights during Sprint](../README.md#5238team-collaboration-insights-during-sprint)
-    - [5.2.4. Sprint 4](../README.md#524-sprint-4)
-      - [5.2.4.1. Sprint Planning 4](../README.md#5241-sprint-planning-4)
-      - [5.2.4.2. Aspect Leaders and Collaborators](../README.md#5242-aspect-leaders-and-collaborators)
-      - [5.2.4.3. Sprint Backlog 4](../README.md#5243-sprint-backlog-4)
-      - [5.2.4.4. Development Evidence for Sprint Review](../README.md#5244-development-evidence-for-sprint-review)
-      - [5.2.4.5. Execution Evidence for Sprint Review](../README.md#5245-execution-evidence-for-sprint-review)
-      - [5.2.4.6. Services Documentation Evidence for Sprint Review](../README.md#5246-services-documentation-evidence-for-sprint-review)
-      - [5.2.4.7. Software Deployment Evidence for Sprint Review](../README.md#5247-software-deployment-evidence-for-sprint-review)
-      - [5.2.4.8. Team Collaboration Insights during Sprint](../README.md#5248-team-collaboration-insights-during-sprint)
-  - [5.3. Validation Interviews](../README.md#53-validation-interviews)
-    - [5.3.1. Diseño de Entrevistas](../README.md#531-diseño-de-entrevistas)
-    - [5.3.2. Registro de Entrevistas.](../README.md#532-registro-de-entrevistas)
-    - [5.3.3. Evaluaciones según heurísticas](../README.md#533-evaluaciones-según-heurísticas)
-  - [5.4. Video About-the-Product](../README.md#54-video-about-the-product)
-- [Conclusiones](../README.md#conclusiones)
-- [Video About-the-Team](../README.md#video-about-the-team)
-- [Bibliografía](../README.md#bibliografía)
-- [Anexos](../README.md#anexos)
-
+- <a href="../README.md#capítulo-i-introducción" style="color:inherit;text-decoration:none">Capítulo I: Introducción</a>
+  - <a href="../README.md#11-startup-profile" style="color:inherit;text-decoration:none">1.1. Startup Profile</a>
+    - <a href="../README.md#111-descripción-de-la-startup" style="color:inherit;text-decoration:none">1.1.1. Descripción de la Startup</a>
+  - <a href="../README.md#12-solution-profile" style="color:inherit;text-decoration:none">1.2. Solution Profile</a>
+    - <a href="../README.md#121-antecedentes-y-problemática" style="color:inherit;text-decoration:none">1.2.1 Antecedentes y problemática</a>
+    - <a href="../README.md#122-lean-ux-process" style="color:inherit;text-decoration:none">1.2.2 Lean UX Process</a>
+      - <a href="../README.md#1221-lean-ux-problem-statements" style="color:inherit;text-decoration:none">1.2.2.1. Lean UX Problem Statements</a>
+      - <a href="../README.md#1222-lean-ux-assumptions" style="color:inherit;text-decoration:none">1.2.2.2. Lean UX Assumptions</a>
+      - <a href="../README.md#1223-lean-ux-hypothesis-statements" style="color:inherit;text-decoration:none">1.2.2.3. Lean UX Hypothesis Statements</a>
+      - <a href="../README.md#1224-lean-ux-canvas" style="color:inherit;text-decoration:none">1.2.2.4. Lean UX Canvas</a>
+  - <a href="../README.md#13-segmentos-objetivo" style="color:inherit;text-decoration:none">1.3. Segmentos objetivo</a>
+- <a href="../README.md#capítulo-ii-requirements-elicitation-analysis" style="color:inherit;text-decoration:none">Capítulo II: Requirements Elicitation & Analysis</a>
+  - <a href="../README.md#21-competidores" style="color:inherit;text-decoration:none">2.1. Competidores</a>
+    - <a href="../README.md#211-análisis-competitivo" style="color:inherit;text-decoration:none">2.1.1. Análisis competitivo</a>
+    - <a href="../README.md#212-estrategias-y-tácticas-frente-a-competidores" style="color:inherit;text-decoration:none">2.1.2. Estrategias y tácticas frente a competidores</a>
+  - <a href="../README.md#22-entrevistas" style="color:inherit;text-decoration:none">2.2. Entrevistas</a>
+    - <a href="../README.md#221-diseño-de-entrevistas" style="color:inherit;text-decoration:none">2.2.1. Diseño de entrevistas</a>
+    - <a href="../README.md#222-registro-de-entrevistas" style="color:inherit;text-decoration:none">2.2.2. Registro de entrevistas</a>
+    - <a href="../README.md#223-análisis-de-entrevistas" style="color:inherit;text-decoration:none">2.2.3. Análisis de entrevistas</a>
+  - <a href="../README.md#23-needfinding" style="color:inherit;text-decoration:none">2.3. Needfinding</a>
+    - <a href="../README.md#231-user-personas" style="color:inherit;text-decoration:none">2.3.1. User Personas</a>
+    - <a href="../README.md#232-user-task-matrix" style="color:inherit;text-decoration:none">2.3.2. User Task Matrix</a>
+    - <a href="../README.md#233-user-journey-mapping" style="color:inherit;text-decoration:none">2.3.3. User Journey Mapping</a>
+    - <a href="../README.md#234-empathy-mapping" style="color:inherit;text-decoration:none">2.3.4. Empathy Mapping</a>
+  - <a href="../README.md#24-big-picture-event-storming" style="color:inherit;text-decoration:none">2.4. Big Picture Event Storming</a>
+  - <a href="../README.md#25-ubiquitous-language" style="color:inherit;text-decoration:none">2.5. Ubiquitous Language</a>
+- <a href="../README.md#capítulo-iii-requirements-specification" style="color:inherit;text-decoration:none">Capítulo III: Requirements Specification</a>
+  - <a href="../README.md#31-user-stories" style="color:inherit;text-decoration:none">3.1. User Stories</a>
+  - <a href="../README.md#32-impact-mapping" style="color:inherit;text-decoration:none">3.2. Impact Mapping</a>
+  - <a href="../README.md#33-product-backlog" style="color:inherit;text-decoration:none">3.3. Product Backlog</a>
+- <a href="../README.md#capítulo-iv-product-design" style="color:inherit;text-decoration:none">Capítulo IV: Product Design</a>
+  - <a href="../README.md#41-style-guidelines" style="color:inherit;text-decoration:none">4.1. Style Guidelines</a>
+    - <a href="../README.md#411-general-style-guidelines" style="color:inherit;text-decoration:none">4.1.1. General Style Guidelines</a>
+    - <a href="../README.md#412-web-style-guidelines" style="color:inherit;text-decoration:none">4.1.2. Web Style Guidelines</a>
+  - <a href="../README.md#42-information-architecture" style="color:inherit;text-decoration:none">4.2. Information Architecture</a>
+    - <a href="../README.md#421-organization-systems" style="color:inherit;text-decoration:none">4.2.1. Organization Systems</a>
+    - <a href="../README.md#422-labeling-systems" style="color:inherit;text-decoration:none">4.2.2. Labeling Systems</a>
+    - <a href="../README.md#423-seo-tags-and-meta-tags" style="color:inherit;text-decoration:none">4.2.3. SEO Tags and Meta Tags</a>
+    - <a href="../README.md#424-searching-systems" style="color:inherit;text-decoration:none">4.2.4. Searching Systems</a>
+    - <a href="../README.md#425-navigation-systems" style="color:inherit;text-decoration:none">4.2.5. Navigation Systems</a>
+  - <a href="../README.md#43-landing-page-ui-design" style="color:inherit;text-decoration:none">4.3. Landing Page UI Design</a>
+    - <a href="../README.md#431-landing-page-wireframe" style="color:inherit;text-decoration:none">4.3.1. Landing Page Wireframe</a>
+    - <a href="../README.md#432-landing-page-mock-up" style="color:inherit;text-decoration:none">4.3.2. Landing Page Mock-up</a>
+  - <a href="../README.md#44-web-applications-uxui-design" style="color:inherit;text-decoration:none">4.4. Web Applications UX/UI Design</a>
+    - <a href="../README.md#441-web-applications-wireframes" style="color:inherit;text-decoration:none">4.4.1. Web Applications Wireframes</a>
+    - <a href="../README.md#442-web-applications-wireflow-diagrams" style="color:inherit;text-decoration:none">4.4.2. Web Applications Wireflow Diagrams</a>
+    - <a href="../README.md#443-web-applications-mock-ups" style="color:inherit;text-decoration:none">4.4.3. Web Applications Mock-ups</a>
+    - <a href="../README.md#444-web-applications-user-flow-diagrams" style="color:inherit;text-decoration:none">4.4.4. Web Applications User Flow Diagrams</a>
+  - <a href="../README.md#45-web-applications-prototyping" style="color:inherit;text-decoration:none">4.5. Web Applications Prototyping</a>
+  - <a href="../README.md#46-domain-driven-software-architecture" style="color:inherit;text-decoration:none">4.6. Domain-Driven Software Architecture</a>
+    - <a href="../README.md#461-design-level-event-storming" style="color:inherit;text-decoration:none">4.6.1. Design-Level Event Storming</a>
+    - <a href="../README.md#462-software-architecture-context-diagram" style="color:inherit;text-decoration:none">4.6.2. Software Architecture Context Diagram</a>
+    - <a href="../README.md#463-software-architecture-container-diagrams" style="color:inherit;text-decoration:none">4.6.3. Software Architecture Container Diagrams</a>
+    - <a href="../README.md#464-software-architecture-components-diagrams" style="color:inherit;text-decoration:none">4.6.4. Software Architecture Components Diagrams</a>
+  - <a href="../README.md#47-software-object-oriented-design" style="color:inherit;text-decoration:none">4.7. Software Object-Oriented Design</a>
+    - <a href="../README.md#471-class-diagrams" style="color:inherit;text-decoration:none">4.7.1. Class Diagrams</a>
+  - <a href="../README.md#48-database-design" style="color:inherit;text-decoration:none">4.8. Database Design</a>
+    - <a href="../README.md#481-database-diagrams" style="color:inherit;text-decoration:none">4.8.1. Database Diagrams</a>
+- <a href="../README.md#capítulo-v-product-implementation-validation-deployment" style="color:inherit;text-decoration:none">Capítulo V: Product Implementation, Validation & Deployment</a>
+  - <a href="../README.md#51-software-configuration-management" style="color:inherit;text-decoration:none">5.1. Software Configuration Management</a>
+    - <a href="../README.md#511-software-development-environment-configuration" style="color:inherit;text-decoration:none">5.1.1. Software Development Environment Configuration</a>
+    - <a href="../README.md#512-source-code-management" style="color:inherit;text-decoration:none">5.1.2. Source Code Management</a>
+    - <a href="../README.md#513-source-code-style-guide-conventions" style="color:inherit;text-decoration:none">5.1.3. Source Code Style Guide & Conventions</a>
+    - <a href="../README.md#514-software-deployment-configuration" style="color:inherit;text-decoration:none">5.1.4. Software Deployment Configuration</a>
+  - <a href="../README.md#52-landing-page-services-applications-implementation" style="color:inherit;text-decoration:none">5.2. Landing Page, Services & Applications Implementation</a>
+    - <a href="../README.md#521-sprint-1" style="color:inherit;text-decoration:none">5.2.1. Sprint 1</a>
+      - <a href="../README.md#5211-sprint-planning-1" style="color:inherit;text-decoration:none">5.2.1.1. Sprint Planning 1</a>
+      - <a href="../README.md#5212-aspect-leaders-and-collaborators" style="color:inherit;text-decoration:none">5.2.1.2. Aspect Leaders and Collaborators</a>
+      - <a href="../README.md#5213-sprint-backlog-1" style="color:inherit;text-decoration:none">5.2.1.3. Sprint Backlog 1</a>
+      - <a href="../README.md#5214-development-evidence-for-sprint-review" style="color:inherit;text-decoration:none">5.2.1.4. Development Evidence for Sprint Review</a>
+      - <a href="../README.md#5215-execution-evidence-for-sprint-review" style="color:inherit;text-decoration:none">5.2.1.5. Execution Evidence for Sprint Review</a>
+      - <a href="../README.md#5216-services-documentation-evidence-for-sprint-review" style="color:inherit;text-decoration:none">5.2.1.6. Services Documentation Evidence for Sprint Review</a>
+      - <a href="../README.md#5217-software-deployment-evidence-for-sprint-review" style="color:inherit;text-decoration:none">5.2.1.7. Software Deployment Evidence for Sprint Review</a>
+      - <a href="../README.md#5218-team-collaboration-insights-during-sprint" style="color:inherit;text-decoration:none">5.2.1.8. Team Collaboration Insights during Sprint</a>
+    - <a href="../README.md#522-sprint-2" style="color:inherit;text-decoration:none">5.2.2. Sprint 2</a>
+      - <a href="../README.md#5221-sprint-planning-2" style="color:inherit;text-decoration:none">5.2.2.1. Sprint Planning 2</a>
+      - <a href="../README.md#5222-aspect-leaders-and-collaborators" style="color:inherit;text-decoration:none">5.2.2.2. Aspect Leaders and Collaborators</a>
+      - <a href="../README.md#5223-sprint-backlog-2" style="color:inherit;text-decoration:none">5.2.2.3. Sprint Backlog 2</a>
+      - <a href="../README.md#5224-development-evidence-for-sprint-review" style="color:inherit;text-decoration:none">5.2.2.4. Development Evidence for Sprint Review</a>
+      - <a href="../README.md#5225-execution-evidence-for-sprint-review" style="color:inherit;text-decoration:none">5.2.2.5. Execution Evidence for Sprint Review</a>
+      - <a href="../README.md#5226-services-documentation-evidence-for-sprint-review" style="color:inherit;text-decoration:none">5.2.2.6. Services Documentation Evidence for Sprint Review</a>
+      - <a href="../README.md#5227-software-deployment-evidence-for-sprint-review" style="color:inherit;text-decoration:none">5.2.2.7. Software Deployment Evidence for Sprint Review</a>
+      - <a href="../README.md#5228-team-collaboration-insights-during-sprint" style="color:inherit;text-decoration:none">5.2.2.8. Team Collaboration Insights during Sprint</a>
+    - <a href="../README.md#523-sprint-3" style="color:inherit;text-decoration:none">5.2.3. Sprint 3</a>
+      - <a href="../README.md#5231sprint-planning-3" style="color:inherit;text-decoration:none">5.2.3.1.Sprint Planning 3</a>
+      - <a href="../README.md#5232-aspect-leaders-and-collaborators" style="color:inherit;text-decoration:none">5.2.3.2. Aspect Leaders and Collaborators</a>
+      - <a href="../README.md#5233sprint-backlog-3" style="color:inherit;text-decoration:none">5.2.3.3.Sprint Backlog 3</a>
+      - <a href="../README.md#5234development-evidence-for-sprint-review" style="color:inherit;text-decoration:none">5.2.3.4.Development Evidence for Sprint Review</a>
+      - <a href="../README.md#5235execution-evidence-for-sprint-review" style="color:inherit;text-decoration:none">5.2.3.5.Execution Evidence for Sprint Review</a>
+      - <a href="../README.md#5236services-documentation-evidence-for-sprint-review" style="color:inherit;text-decoration:none">5.2.3.6.Services Documentation Evidence for Sprint Review</a>
+      - <a href="../README.md#5237software-deployment-evidence-for-sprint-review" style="color:inherit;text-decoration:none">5.2.3.7.Software Deployment Evidence for Sprint Review</a>
+      - <a href="../README.md#5238team-collaboration-insights-during-sprint" style="color:inherit;text-decoration:none">5.2.3.8.Team Collaboration Insights during Sprint</a>
+    - <a href="../README.md#524-sprint-4" style="color:inherit;text-decoration:none">5.2.4. Sprint 4</a>
+      - <a href="../README.md#5241-sprint-planning-4" style="color:inherit;text-decoration:none">5.2.4.1. Sprint Planning 4</a>
+      - <a href="../README.md#5242-aspect-leaders-and-collaborators" style="color:inherit;text-decoration:none">5.2.4.2. Aspect Leaders and Collaborators</a>
+      - <a href="../README.md#5243-sprint-backlog-4" style="color:inherit;text-decoration:none">5.2.4.3. Sprint Backlog 4</a>
+      - <a href="../README.md#5244-development-evidence-for-sprint-review" style="color:inherit;text-decoration:none">5.2.4.4. Development Evidence for Sprint Review</a>
+      - <a href="../README.md#5245-execution-evidence-for-sprint-review" style="color:inherit;text-decoration:none">5.2.4.5. Execution Evidence for Sprint Review</a>
+      - <a href="../README.md#5246-services-documentation-evidence-for-sprint-review" style="color:inherit;text-decoration:none">5.2.4.6. Services Documentation Evidence for Sprint Review</a>
+      - <a href="../README.md#5247-software-deployment-evidence-for-sprint-review" style="color:inherit;text-decoration:none">5.2.4.7. Software Deployment Evidence for Sprint Review</a>
+      - <a href="../README.md#5248-team-collaboration-insights-during-sprint" style="color:inherit;text-decoration:none">5.2.4.8. Team Collaboration Insights during Sprint</a>
+  - <a href="../README.md#53-validation-interviews" style="color:inherit;text-decoration:none">5.3. Validation Interviews</a>
+    - <a href="../README.md#531-diseño-de-entrevistas" style="color:inherit;text-decoration:none">5.3.1. Diseño de Entrevistas</a>
+    - <a href="../README.md#532-registro-de-entrevistas" style="color:inherit;text-decoration:none">5.3.2. Registro de Entrevistas.</a>
+    - <a href="../README.md#533-evaluaciones-según-heurísticas" style="color:inherit;text-decoration:none">5.3.3. Evaluaciones según heurísticas</a>
+  - <a href="../README.md#54-video-about-the-product" style="color:inherit;text-decoration:none">5.4. Video About-the-Product</a>
+- <a href="../README.md#conclusiones" style="color:inherit;text-decoration:none">Conclusiones</a>
+- <a href="../README.md#video-about-the-team" style="color:inherit;text-decoration:none">Video About-the-Team</a>
+- <a href="../README.md#bibliografía" style="color:inherit;text-decoration:none">Bibliografía</a>
+- <a href="../README.md#anexos" style="color:inherit;text-decoration:none">Anexos</a>
 </div>
