@@ -1,3 +1,5 @@
+<div style="zoom:0.6;">
+
 # Tabla de contenidos
 
 - [Capítulo I: Introducción](../README.md#capítulo-i-introducción)
@@ -26,7 +28,7 @@
     - [2.3.4. Empathy Mapping](../README.md#234-empathy-mapping)
   - [2.4. Big Picture Event Storming](../README.md#24-big-picture-event-storming)
   - [2.5. Ubiquitous Language](../README.md#25-ubiquitous-language)
-  - [Capítulo III: Requirements Specification](../README.md#capítulo-iii-requirements-specification)
+- [Capítulo III: Requirements Specification](../README.md#capítulo-iii-requirements-specification)
   - [3.1. User Stories](../README.md#31-user-stories)
   - [3.2. Impact Mapping](../README.md#32-impact-mapping)
   - [3.3. Product Backlog](../README.md#33-product-backlog)
@@ -35,7 +37,6 @@
     - [4.1.1. General Style Guidelines](../README.md#411-general-style-guidelines)
     - [4.1.2. Web Style Guidelines](../README.md#412-web-style-guidelines)
   - [4.2. Information Architecture](../README.md#42-information-architecture)
-    - [![Figura 23](assets/chapter-4/figura_023.png)](../README.md#figura-23assetschapter-4figura_023png)
     - [4.2.1. Organization Systems](../README.md#421-organization-systems)
     - [4.2.2. Labeling Systems](../README.md#422-labeling-systems)
     - [4.2.3. SEO Tags and Meta Tags](../README.md#423-seo-tags-and-meta-tags)
@@ -93,11 +94,23 @@
       - [5.2.3.6.Services Documentation Evidence for Sprint Review](../README.md#5236services-documentation-evidence-for-sprint-review)
       - [5.2.3.7.Software Deployment Evidence for Sprint Review](../README.md#5237software-deployment-evidence-for-sprint-review)
       - [5.2.3.8.Team Collaboration Insights during Sprint](../README.md#5238team-collaboration-insights-during-sprint)
+    - [5.2.4. Sprint 4](../README.md#524-sprint-4)
+      - [5.2.4.1. Sprint Planning 4](../README.md#5241-sprint-planning-4)
+      - [5.2.4.2. Aspect Leaders and Collaborators](../README.md#5242-aspect-leaders-and-collaborators)
+      - [5.2.4.3. Sprint Backlog 4](../README.md#5243-sprint-backlog-4)
+      - [5.2.4.4. Development Evidence for Sprint Review](../README.md#5244-development-evidence-for-sprint-review)
+      - [5.2.4.5. Execution Evidence for Sprint Review](../README.md#5245-execution-evidence-for-sprint-review)
+      - [5.2.4.6. Services Documentation Evidence for Sprint Review](../README.md#5246-services-documentation-evidence-for-sprint-review)
+      - [5.2.4.7. Software Deployment Evidence for Sprint Review](../README.md#5247-software-deployment-evidence-for-sprint-review)
+      - [5.2.4.8. Team Collaboration Insights during Sprint](../README.md#5248-team-collaboration-insights-during-sprint)
   - [5.3. Validation Interviews](../README.md#53-validation-interviews)
     - [5.3.1. Diseño de Entrevistas](../README.md#531-diseño-de-entrevistas)
     - [5.3.2. Registro de Entrevistas.](../README.md#532-registro-de-entrevistas)
     - [5.3.3. Evaluaciones según heurísticas](../README.md#533-evaluaciones-según-heurísticas)
   - [5.4. Video About-the-Product](../README.md#54-video-about-the-product)
 - [Conclusiones](../README.md#conclusiones)
+- [Video About-the-Team](../README.md#video-about-the-team)
 - [Bibliografía](../README.md#bibliografía)
 - [Anexos](../README.md#anexos)
+
+</div>
