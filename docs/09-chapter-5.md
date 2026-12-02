@@ -626,18 +626,18 @@ Landing Page (Ruth Sánchez y Geraldine Suárez) según su rol de diseño y
 desarrollo dentro del proyecto."
 
 Trello link:
-<a href="https://trello.com/invite/b/6aa988a0941a5fb8c814af43/ATTI5eecabb28fdc9c85d7ba8336b688a97353B8B08C/trello-web" style="color:#2563eb">https://trello.com/invite/b/6aa988a0941a5fb8c814af43/ATTI5eecabb28fdc9c85d7ba8336b688a97353B8B08C/trello-web</a>
+<a href="https://trello.com/b/mIlztF2E/sprint-backlog-1-web" style="color:#2563eb">https://trello.com/b/mIlztF2E/sprint-backlog-1-web</a>
 
 **Figura 202**
 
 *Tablero de Trello del Sprint Backlog 1*
 
-<img src="../assets/chapter-5/figura_202.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/Figura_202.png" style="max-height:6.6cm">
 
 Nota. Elaboración propia
 
 
-**Tabla 32**
+**Tabla 31**
 
 *Sprint Backlog 1*
 
@@ -6378,21 +6378,23 @@ evaluación según heurísticas (5.3.3).
 
 ### 5.3.2. Registro de Entrevistas.
 
-**Needfinding Interviews Link:**
+Video de entrevistas de validación del Sprint 4:
 
-<a href="https://upcedupe-my.sharepoint.com/%3Av%3A/g/personal/u20241f205_upc_edu_pe/IQCD31owQgSgTZFdrCyY4KOZAU7JcAG4oKshYrSLWzAkljE?e=TSODlh&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D" style="color:#2563eb">https://upcedupe-my.sharepoint.com/&#58;v&#58;/g/personal/u20241f205_upc_edu_pe/IQCD31owQgSgTZFdrCyY4KOZAU7JcAG4oKshYrSLWzAkljE?e=TSODlh&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D</a>
+[Ver video de entrevistas en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQCgg2G2sb-MQozROaTomVT9AXoo4tV9hiD4p7T092DwV8w?e=XVVBI1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
-Entrevista 01: 00:05 - 07:42
+Entrevista 01: 00:00 - 07:41
 
-Entrevista 02: 07:47 - 14:23
+Entrevista 02: 07:42 - 14:21
 
-Entrevista 03: 14:28 - 20:36
+Entrevista 03: 14:22 - 20:36
 
-Entrevista 04: 20:41 - 27:08
+Entrevista 04: 20:37 - 27:07
 
-Entrevista 05: 27:13 - 39:48
+Entrevista 05: 27:08 - 39:47
 
-**Figura 288**
+Entrevista 06: 39:48 - 47:20
+
+**Figura 316**
 
 *Video de entrevistas de validación a propietarios y administradores de minimarkets y bodegas de barrio*
 <img src="../assets/chapter-5/figura_288.png" style="max-height:6.6cm">
@@ -6403,7 +6405,7 @@ Nota. Elaboración propia
 
 minimarkets)
 
-**Tabla 55**
+**Tabla 64**
 
 *Registro de la entrevista 1 a propietarios y administradores de*
 
@@ -6416,11 +6418,11 @@ minimarkets
 </tr>
 <tr>
 <td>Inicia:</td>
-<td>00:05</td>
+<td>00:00</td>
 </tr>
 <tr>
 <td>Duración:</td>
-<td>07:37</td>
+<td>07:41</td>
 </tr>
 <tr>
 <td>Nombre completo:</td>
@@ -6432,7 +6434,7 @@ minimarkets
 </tr>
 <tr>
 <td>Distrito:</td>
-<td>Pueblo Libre</td>
+<td>Jesús María</td>
 </tr>
 <tr>
 <td>Resumen:</td>
@@ -6443,7 +6445,7 @@ minimarkets
 
 Nota. Elaboración propia
 
-**Tabla 56**
+**Tabla 65**
 
 *Registro de la entrevista 2 a propietarios y administradores de*
 
@@ -6456,11 +6458,11 @@ minimarkets
 </tr>
 <tr>
 <td>Inicia:</td>
-<td>07:47</td>
+<td>07:42</td>
 </tr>
 <tr>
 <td>Duración:</td>
-<td>06:36</td>
+<td>06:39</td>
 </tr>
 <tr>
 <td>Nombre completo:</td>
@@ -6483,7 +6485,7 @@ minimarkets
 
 Nota. Elaboración propia
 
-**Tabla 57**
+**Tabla 66**
 
 *Registro de la entrevista 3 a propietarios y administradores de*
 
@@ -6496,11 +6498,11 @@ minimarkets
 </tr>
 <tr>
 <td>Inicia:</td>
-<td>14:28</td>
+<td>14:22</td>
 </tr>
 <tr>
 <td>Duración:</td>
-<td>06:08</td>
+<td>06:14</td>
 </tr>
 <tr>
 <td>Nombre completo:</td>
@@ -6527,7 +6529,7 @@ Nota. Elaboración propia
 
 de barrio)
 
-**Tabla 58**
+**Tabla 67**
 
 *Registro de la entrevista 1 a propietarios y administradores de bodegas*
 
@@ -6540,11 +6542,11 @@ de barrio
 </tr>
 <tr>
 <td>Inicia:</td>
-<td>20:41</td>
+<td>20:37</td>
 </tr>
 <tr>
 <td>Duración:</td>
-<td>06:27</td>
+<td>06:30</td>
 </tr>
 <tr>
 <td>Nombre completo:</td>
@@ -6567,7 +6569,7 @@ de barrio
 
 Nota. Elaboración propia
 
-**Tabla 59**
+**Tabla 68**
 
 *Registro de la entrevista 2 a propietarios y administradores de bodegas*
 
@@ -6580,11 +6582,11 @@ de barrio
 </tr>
 <tr>
 <td>Inicia:</td>
-<td>27:13</td>
+<td>27:08</td>
 </tr>
 <tr>
 <td>Duración:</td>
-<td>12:35</td>
+<td>12:39</td>
 </tr>
 <tr>
 <td>Nombre completo:</td>
@@ -6607,344 +6609,186 @@ de barrio
 
 Nota. Elaboración propia
 
+**Tabla 69**
+
+*Registro de la entrevista 3 a propietarios y administradores de bodegas de barrio*
+
+<table>
+<tbody>
+<tr>
+<th>Screenshot:</th>
+<th><img src="../assets/chapter-5/figura_288_f.png" style="max-height:6.6cm"></th>
+</tr>
+<tr>
+<td>Inicia:</td>
+<td>39:48</td>
+</tr>
+<tr>
+<td>Duración:</td>
+<td>07:32</td>
+</tr>
+<tr>
+<td>Nombre completo:</td>
+<td>Marleny Araujo</td>
+</tr>
+<tr>
+<td>Edad:</td>
+<td>42 años</td>
+</tr>
+<tr>
+<td>Distrito:</td>
+<td>San Juan de Lurigancho</td>
+</tr>
+<tr>
+<td>Resumen:</td>
+<td>Marleny Araujo, de 42 años y dueña de una bodega en San Juan de Lurigancho, ya conocía el prototipo y probó SmartStock ya funcionando. Consideró que la herramienta le serviría para controlar su mercadería y evitar perder ventas cuando se le acaba un producto sin darse cuenta. Entendió con facilidad los apartados de Productos, Ventas, Alertas y Compras, y valoró que el stock se descuente solo y que la alerta incluya el botón para registrar la compra. La pantalla de Sensores fue la menos clara; pidió más información sobre qué hacer cuando un sensor no funciona, aunque lo atribuyó a que es algo nuevo para ella. Respecto al precio, su referencia fue de unos S/ 30 mensuales, pero indicó que no tendría problema en pagar los S/ 49 del plan Inicial si le ayuda a ordenarse y a no perder ventas. En general, le pareció una buena herramienta para una bodega como la suya, donde todo se lleva en cuaderno.</td>
+</tr>
+</tbody>
+</table>
+
+Nota. Elaboración propia
+
 **Análisis de entrevistas de validación**
 
-Se analizaron las respuestas de cinco participantes: tres del segmento
-de propietarios y administradores de minimarkets y dos del segmento de
-propietarios y administradores de bodegas de barrio. Las sesiones
-permitieron recoger opiniones sobre la comprensión de SmartStock, la
-navegación de la aplicación, las alertas y las mejoras esperadas.
+El análisis reúne los registros de seis participantes: tres propietarios o administradores de minimarkets y tres de bodegas de barrio. Las sesiones permitieron recoger opiniones sobre la comprensión de SmartStock, la navegación, las alertas y las mejoras esperadas.
 
-Se dispone de la transcripción completa de cuatro entrevistas y de una
-transcripción parcial de la entrevista de Ruth Osorio. Por ello, los
-resultados de esta última se limitan a las respuestas disponibles. Los
-porcentajes describen únicamente a los participantes analizados y no
-representan a la totalidad de negocios de cada segmento.
+El análisis se basa en los registros de las seis entrevistas. Para Ruth Osorio se consideran las respuestas disponibles en su transcripción parcial y en su ficha. Los porcentajes describen las menciones documentadas dentro de cada segmento.
 
-**Primer segmento objetivo: propietarios y administradores de**
+**Primer segmento objetivo: propietarios y administradores de minimarkets**
 
-minimarkets
-Participaron José Montañez, Cristopher Benavides y Yngrid Ruiz, con
-edades declaradas de 51, 23 y 23 años, respectivamente. El 66,7 % de los
-participantes tiene 23 años. José y Cristopher señalaron residir en
-Jesús María, mientras que el distrito de Yngrid no se especificó en la
-entrevista disponible.
+Participaron José Montañez, Cristopher Benavides y Yngrid Ruiz, de 51, 23 y 23 años, respectivamente. Dos de tres participantes (66,7 %) tienen 23 años. José indicó en la grabación de validación que es de Jesús María. La ficha de Cristopher registra Jesús María. Para Yngrid se consigna Pueblo Libre, según el registro de la entrevista inicial (Tabla 10).
 
-Los tres participantes relacionaron SmartStock con el control del
-inventario. José destacó su utilidad para gestionar las existencias, las
-reposiciones y las alertas; Cristopher reconoció el registro de entradas
-y salidas de productos; y Yngrid identificó la solución como una
-herramienta para registrar y administrar el inventario. Asimismo, los
-tres expresaron confianza en las alertas para decidir cuándo reponer
-productos.
+Los tres participantes relacionaron SmartStock con el control del inventario. José destacó su utilidad para gestionar las existencias, las reposiciones y las alertas; Cristopher reconoció el registro de entradas y salidas de productos; y Yngrid identificó la solución como una herramienta para registrar y administrar el inventario. Asimismo, los tres expresaron confianza en las alertas para decidir cuándo reponer productos.
 
-Se identificaron dificultades específicas durante la demostración. José
-manifestó que no comprendía el significado de los estados de los
-sensores y propuso incorporar la lectura de códigos de barras para
-agilizar las ventas y compras. Cristopher indicó que necesitaba mayor
-claridad en el recorrido de compras porque no había observado con
-precisión dónde se hacía clic. Además, al preguntarle cómo registrar una
-venta, señaló la opción «Comprobante», lo que sugiere revisar la
-claridad de esa acción. Yngrid consideró claro el registro de inventario
-y no manifestó dudas al finalizar la sesión.
+Se identificaron dificultades específicas durante la demostración. José manifestó que no comprendía el significado de los estados de los sensores y propuso incorporar la lectura de códigos de barras para agilizar las ventas y compras. Cristopher indicó que necesitaba mayor claridad en el recorrido de compras porque no había observado con precisión dónde se hacía clic. Además, al preguntarle cómo registrar una venta, señaló la opción «Comprobante», lo que sugiere revisar la claridad de esa acción. Yngrid consideró claro el registro de inventario y no manifestó dudas al finalizar la sesión.
 
-**Hallazgos identificados en las entrevistas de validación de**
+**Hallazgos identificados en las entrevistas de validación de minimarkets**
 
-minimarkets
+**Tabla 70**
 
-**Tabla 60**
+*Hallazgos de las entrevistas de validación a propietarios y administradores de minimarkets*
 
-*Hallazgos de las entrevistas de validación a propietarios y*
-
-administradores de minimarkets
 <table>
-
 <tbody>
 <tr>
-<th>
-<p><strong>Aspecto evaluado</strong></p>
-</th>
-<th>
-<p><strong>Hallazgo identificado</strong></p>
-</th>
-<th>
-<p><strong>Frecuencia</strong></p>
-</th>
+<th>Aspecto evaluado</th>
+<th>Hallazgo identificado</th>
+<th>Frecuencia</th>
 </tr>
 <tr>
-<td>
-<p>Comprensión de la propuesta</p>
-</td>
-<td>
-<p>Relacionaron SmartStock con el registro o control del inventario.</p>
-</td>
-<td>
-<p>3 de 3 (100 %)</p>
-</td>
+<td>Comprensión de la propuesta</td>
+<td>Relacionaron SmartStock con el registro o control del inventario.</td>
+<td>3 de 3 (100 %)</td>
 </tr>
 <tr>
-<td>
-<p>Confianza en las alertas</p>
-</td>
-<td>
-<p>Expresaron que confiarían en las alertas para decidir cuándo reponer
-productos.</p>
-</td>
-<td>
-<p>3 de 3 (100 %)</p>
-</td>
+<td>Confianza en las alertas</td>
+<td>Expresaron que confiarían en las alertas para decidir cuándo reponer productos.</td>
+<td>3 de 3 (100 %)</td>
 </tr>
 <tr>
-<td>
-<p>Comprensión de los sensores</p>
-</td>
-<td>
-<p>José manifestó explícitamente que no comprendía los estados
-mostrados.</p>
-</td>
-<td>
-<p>1 de 3 (33,3 %)</p>
-</td>
+<td>Comprensión de los sensores</td>
+<td>José manifestó explícitamente que no comprendía los estados mostrados.</td>
+<td>1 de 3 (33,3 %)</td>
 </tr>
 <tr>
-<td>
-<p>Claridad del recorrido de compras</p>
-</td>
-<td>
-<p>Cristopher solicitó mayor claridad sobre los pasos mostrados durante
-la demostración.</p>
-</td>
-<td>
-<p>1 de 3 (33,3 %)</p>
-</td>
+<td>Claridad del recorrido de compras</td>
+<td>Cristopher solicitó mayor claridad sobre los pasos mostrados durante la demostración.</td>
+<td>1 de 3 (33,3 %)</td>
 </tr>
 <tr>
-<td>
-<p>Agilidad del registro</p>
-</td>
-<td>
-<p>José propuso incorporar códigos de barras para reducir la digitación
-de productos.</p>
-</td>
-<td>
-<p>1 de 3 (33,3 %)</p>
-</td>
+<td>Agilidad del registro</td>
+<td>José propuso incorporar códigos de barras para reducir la digitación de productos.</td>
+<td>1 de 3 (33,3 %)</td>
 </tr>
 <tr>
-<td>
-<p>Ausencia de dudas declaradas</p>
-</td>
-<td>
-<p>Yngrid manifestó que no tenía dudas al finalizar la sesión.</p>
-</td>
-<td>
-<p>1 de 3 (33,3 %)</p>
-</td>
+<td>Ausencia de dudas declaradas</td>
+<td>Yngrid manifestó que no tenía dudas al finalizar la sesión.</td>
+<td>1 de 3 (33,3 %)</td>
 </tr>
 <tr>
-<td>
-<p>Referencia de precio mensual</p>
-</td>
-<td>
-<p>Cristopher propuso aproximadamente S/ 100 y Yngrid, S/ 50.</p>
-</td>
-<td>
-<p>2 de 3 (66,7 %)</p>
-</td>
+<td>Referencia de precio mensual</td>
+<td>Cristopher propuso aproximadamente S/ 100 y Yngrid, S/ 50.</td>
+<td>2 de 3 (66,7 %)</td>
 </tr>
 </tbody>
 </table>
 
-Nota. Elaboración propia a partir de las respuestas de validación. Las
+Nota. Elaboración propia a partir de las respuestas de validación. Las frecuencias registran menciones explícitas; la ausencia de una mención no implica una opinión contraria. La respuesta de José sobre el precio no permitió identificar con claridad una tarifa mensual comparable.
 
-frecuencias registran menciones explícitas; la ausencia de una mención
-no implica una opinión contraria. La respuesta de José sobre el precio
-no permitió identificar con claridad una tarifa mensual comparable.
+En conclusión, los resultados de este segmento muestran una comprensión compartida de la finalidad de SmartStock y una valoración favorable de las alertas de reposición. No obstante, la aceptación general no elimina las dificultades específicas encontradas. Se recomienda explicar los estados de los sensores con lenguaje sencillo, mostrar de forma más clara la secuencia de compras y evaluar la incorporación de códigos de barras. Las referencias de precio presentan diferencias, por lo que no permiten establecer una tarifa única aceptada por el segmento.
 
-En conclusión, los resultados de este segmento muestran una comprensión
-compartida de la finalidad de SmartStock y una valoración favorable de
-las alertas de reposición. No obstante, la aceptación general no elimina
-las dificultades específicas encontradas. Se recomienda explicar los
-estados de los sensores con lenguaje sencillo, mostrar de forma más
-clara la secuencia de compras y evaluar la incorporación de códigos de
-barras. Las referencias de precio presentan diferencias, por lo que no
-permiten establecer una tarifa única aceptada por el segmento.
+**Segundo segmento objetivo: propietarios y administradores de bodegas de barrio**
 
-**Segundo segmento objetivo: propietarios y administradores de bodegas**
+Se analizaron los registros de Lincoln Bruno, de 49 años, Ruth Osorio y Marleny Araujo, ambas de 42 años. Según sus fichas, Lincoln figura en Comas y Ruth y Marleny en San Juan de Lurigancho.
 
-de barrio
-Se analizaron las entrevistas de Lincoln Bruno, de 49 años y residente
-en Comas, e Ian Kimi San Martin Cauti, de 20 años y residente en
-Santiago de Surco. La entrevista de Lincoln cuenta con transcripción
-completa y la de Ian dispone de una transcripción parcial.
+Los tres participantes relacionaron SmartStock con el control de inventario. Lincoln destacó el control del stock de su tienda y almacén. Ruth valoró identificar productos próximos a agotarse sin revisarlos manualmente. Marleny señaló que la aplicación le ayudaría a controlar su mercadería y evitar ventas perdidas por falta de stock.
 
-Ambos participantes identificaron beneficios relacionados con el control
-de productos y la reposición. Lincoln vinculó la solución con la gestión
-del almacén y del stock de su tienda. Ian destacó la posibilidad de
-organizar el inventario, reconocer qué productos se están agotando y
-saber cuándo reponer mercadería. Explicó que, durante los periodos de
-numerosas ventas, resulta difícil revisar manualmente las existencias.
+Los tres solicitaron más información sobre los sensores. Lincoln pidió una explicación de su funcionamiento. Ruth preguntó cómo se instalan y cuánto costaría implementarlos. Marleny quiso saber qué hacer cuando un sensor deja de funcionar.
 
-Los dos participantes solicitaron información adicional sobre los
-sensores. Lincoln expresó que necesitaba comprender mejor su
-funcionamiento y cómo apoyarían el control de estantes con numerosos
-productos. Ian planteó dudas sobre su funcionamiento, los posibles
-costos adicionales y los requisitos necesarios para implementarlos.
-Estas respuestas muestran la necesidad de explicar tanto el uso de los
-dispositivos como las condiciones para incorporarlos al negocio.
+Lincoln eligió el plan Inicial para aprender a usar la herramienta. Ruth describió las funciones de entradas, salidas y alertas incluidas en ese plan. Marleny señaló S/ 30 como referencia mensual y consideró aceptable pagar S/ 49 si la aplicación le ayudaba a controlar su stock. Lincoln esperaba acceder al registro de compras desde la alerta y Marleny valoró que ese acceso estuviera disponible.
 
-Respecto a la adopción, Lincoln prefirió comenzar con el plan Inicial
-para aprender a utilizar la herramienta y evaluar posteriormente otros
-planes. Ian también consideró que el plan Inicial podía ser adecuado
-para una bodega pequeña. Lincoln, además, manifestó que esperaba pasar
-desde las alertas hacia la compra de los productos faltantes.
+**Hallazgos identificados en las entrevistas de validación de bodegas de barrio**
 
-Hallazgos identificados en las entrevistas de validación de bodegas de
-barrio
+**Tabla 71**
 
-**Tabla 61**
+*Hallazgos de las entrevistas de validación a propietarios y administradores de bodegas de barrio*
 
-*Hallazgos de las entrevistas de validación a propietarios y*
-
-administradores de bodegas de barrio
 <table>
-
 <tbody>
 <tr>
-<th>
-<p>Aspecto evaluado</p>
-</th>
-<th>
-<p>Hallazgo identificado</p>
-</th>
-<th>
-<p>Alcance de la evidencia</p>
-</th>
+<th>Aspecto evaluado</th>
+<th>Hallazgo identificado</th>
+<th>Alcance de la evidencia</th>
 </tr>
 <tr>
-<td>
-<p>Comprensión de la propuesta</p>
-</td>
-<td>
-<p>Ambos relacionaron SmartStock con el control de productos, almacén o
-stock.</p>
-</td>
-<td>
-<p>2 de 2 (100 %)</p>
-</td>
+<td>Comprensión de la propuesta</td>
+<td>Los tres relacionaron SmartStock con el control del inventario de su bodega.</td>
+<td>3 de 3 (100 %)</td>
 </tr>
 <tr>
-<td>
-<p>Comprensión de los sensores</p>
-</td>
-<td>
-<p>Ambos solicitaron explicaciones adicionales sobre su funcionamiento o
-implementación.</p>
-</td>
-<td>
-<p>2 de 2 (100 %)</p>
-</td>
+<td>Comprensión de los sensores</td>
+<td>Lincoln, Ruth y Marleny solicitaron información adicional sobre el funcionamiento, la instalación o el uso de los sensores.</td>
+<td>3 de 3 (100 %)</td>
 </tr>
 <tr>
-<td>
-<p>Reposición de productos</p>
-</td>
-<td>
-<p>Lincoln indicó que realizaría pedidos al recibir una alerta de stock
-bajo.</p>
-</td>
-<td>
-<p>Respuesta verificada en Lincoln; sin respuesta disponible de Ruth a
-esa pregunta.</p>
-</td>
+<td>Reposición de productos</td>
+<td>Lincoln indicó que realizaría pedidos al recibir una alerta de stock bajo.</td>
+<td>Respuesta verificada en Lincoln; sin respuesta disponible de Ruth a esa pregunta.</td>
 </tr>
 <tr>
-<td>
-<p>Continuidad entre alertas y compras</p>
-</td>
-<td>
-<p>Lincoln manifestó que esperaba pasar desde las alertas hacia la
-compra de los productos faltantes.</p>
-</td>
-<td>
-<p>Hallazgo individual de Lincoln.</p>
-</td>
+<td>Continuidad entre alertas y compras</td>
+<td>Lincoln esperaba acceder al registro de compras desde una alerta. Marleny valoró que la alerta incluyera ese acceso.</td>
+<td>2 de 3 (66,7 %)</td>
 </tr>
 <tr>
-<td>
-<p>Adopción gradual</p>
-</td>
-<td>
-<p>Lincoln prefirió comenzar con el plan inicial para aprender y evaluar
-posteriormente otros planes.</p>
-</td>
-<td>
-<p>Hallazgo individual de Lincoln.</p>
-</td>
+<td>Adopción gradual</td>
+<td>Lincoln prefirió comenzar con el plan inicial para aprender y evaluar posteriormente otros planes.</td>
+<td>Hallazgo individual de Lincoln.</td>
 </tr>
 <tr>
-<td>
-<p>Reducción del trabajo manual</p>
-</td>
-<td>
-<p>Ruth destacó el beneficio de controlar productos sin revisar todo
-manualmente.</p>
-</td>
-<td>
-<p>Hallazgo individual de Ruth.</p>
-</td>
+<td>Reducción del trabajo manual</td>
+<td>Ruth destacó el beneficio de controlar productos sin revisar todo manualmente.</td>
+<td>Hallazgo individual de Ruth.</td>
 </tr>
 <tr>
-<td>
-<p>Instalación y costo de sensores</p>
-</td>
-<td>
-<p>Ruth solicitó información sobre su colocación y costo de
-implementación.</p>
-</td>
-<td>
-<p>Hallazgo individual de Ruth.</p>
-</td>
+<td>Instalación y costo de sensores</td>
+<td>Ruth solicitó información sobre su colocación y costo de implementación.</td>
+<td>Hallazgo individual de Ruth.</td>
 </tr>
 </tbody>
 </table>
 
-Nota. Elaboración propia. Los porcentajes se utilizan únicamente en
+Nota. Elaboración propia a partir de los registros del segmento. Las frecuencias contabilizan las menciones explícitas documentadas.
 
-aspectos con respuestas disponibles de ambos participantes. No se
-atribuyen a Ruth opiniones sobre pantallas o preguntas que no aparecen
-en su transcripción parcial.
-
-En conclusión, los participantes de este segmento reconocieron la
-utilidad de SmartStock para controlar existencias y apoyar la
-reposición. La principal necesidad compartida fue comprender el
-funcionamiento de los sensores, mencionada por el 100 % de los
-participantes analizados. Se recomienda incorporar explicaciones
-visuales sobre su instalación, ejemplos de uso y una presentación clara
-de sus costos. Asimismo, conviene facilitar el paso desde una alerta
-hacia el registro de una compra y acompañar a los usuarios durante su
-aprendizaje inicial.
+Los tres participantes reconocieron la utilidad de SmartStock para controlar sus existencias y pidieron más información sobre los sensores. Se recomienda explicar con ejemplos cómo instalarlos, cuánto cuestan y qué hacer si dejan de funcionar. También conviene mantener visible el acceso al registro de compras desde las alertas.
 
 **Conclusión general**
 
-Las entrevistas muestran que los cinco participantes comprendieron la
-finalidad de SmartStock como herramienta para controlar el inventario.
-En los minimarkets destacó la confianza declarada en las alertas de
-reposición, mientras que en las bodegas se identificó una necesidad
-compartida de información adicional sobre los sensores y su
-implementación.
+En los seis registros, los participantes relacionaron SmartStock con el control de inventario. Los tres participantes de minimarkets indicaron que confiarían en las alertas para decidir la reposición. Los tres de bodegas solicitaron más información sobre los sensores y dos mencionaron el acceso a compras desde las alertas.
 
-Las mejoras prioritarias son explicar los estados y el funcionamiento de
-los dispositivos, hacer más comprensible el recorrido de compras y
-facilitar la identificación del registro de ventas. La propuesta de
-incorporar códigos de barras constituye una oportunidad adicional para
-reducir la digitación de productos.
+Las mejoras prioritarias son explicar los estados y el funcionamiento de los dispositivos, hacer más comprensible el recorrido de compras y facilitar la identificación del registro de ventas. La propuesta de incorporar códigos de barras constituye una oportunidad adicional para reducir la digitación de productos.
 
-Estos hallazgos sirven como insumo para la evaluación de usabilidad y
-las propuestas de mejora de la interfaz. Las opiniones favorables
-expresadas durante una demostración guiada no permiten afirmar, por sí
-solas, que todos los participantes puedan completar las tareas sin
-ayuda.
+Estos hallazgos sirven como insumo para la evaluación de usabilidad y las propuestas de mejora de la interfaz. Las opiniones favorables expresadas durante una demostración guiada no permiten afirmar, por sí solas, que todos los participantes puedan completar las tareas sin ayuda.
 
 ### 5.3.3. Evaluaciones según heurísticas
 
