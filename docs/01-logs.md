@@ -1,16 +1,16 @@
+<div style="zoom:0.6;">
 
 **Registro de Versiones del Informe**
 
-<table>
-
+<table style="width:100%; word-break:break-word;">
 <tbody>
-<tr class="header">
-<th><strong>Versión</strong></th>
-<th><strong>Fecha</strong></th>
-<th><strong>Autor</strong></th>
-<th><strong>Descripción de modificación</strong></th>
+<tr>
+<th style="width:11%"><strong>Versión</strong></th>
+<th style="width:15%"><strong>Fecha</strong></th>
+<th style="width:25%"><strong>Autor</strong></th>
+<th style="width:49%"><strong>Descripción de modificación</strong></th>
 </tr>
-<tr class="odd">
+<tr>
 <td>1</td>
 <td>06/09/2026</td>
 <td><ul>
@@ -82,8 +82,8 @@ Analysis</strong></p>
 <p>4.4. Web Applications UX/UI Design</p>
 <p>4.4.1. Web Applications Wireframes</p>
 <p>4.4.2. Web Applications Wireflow Diagrams</p>
-<p>4.4.2. Web Applications Mock-ups</p>
-<p>4.4.3. Web Applications User Flow Diagrams</p>
+<p>4.4.3. Web Applications Mock-ups</p>
+<p>4.4.4. Web Applications User Flow Diagrams</p>
 <p>4.5. Web Applications Prototyping</p>
 <p>4.6. Domain-Driven Software Architecture</p>
 <p>4.6.1. Design-Level Event Storming</p>
@@ -115,7 +115,7 @@ Deployment</strong></p>
 <p>Bibliografía</p>
 <p>Anexos</p></td>
 </tr>
-<tr class="header">
+<tr>
 <td>2</td>
 <td>06/10/2026</td>
 <td><ul>
@@ -153,7 +153,7 @@ Conclusiones<br />
 Bibliografía<br />
 Anexos</td>
 </tr>
-<tr class="odd">
+<tr>
 <td>3</td>
 <td>11/11/2026</td>
 <td><ul>
@@ -209,5 +209,54 @@ Code Management y 5.1.4. Software Deployment Configuration (M04 a
 M06)</p>
 <p>README del repositorio de documentación (M01)</p></td>
 </tr>
+<tr>
+<td>4</td>
+<td>01/12/2026</td>
+<td><ul>
+<li>
+<p>Lopez Rimachi, Sebastian Leonardo</p>
+</li>
+<li>
+<p>Montañez Salinas, Lorena Ariana</p>
+</li>
+<li>
+<p>Sanchez Osorio, Ruth Yanira</p>
+</li>
+<li>
+<p>Suarez Chinga, Geraldine</p>
+</li>
+<li>
+<p>Vizcarra Mamani, Candy Milagros</p>
+</li>
+</ul></td>
+<td><p><strong>Adición de secciones:<br />
+<br />
+Capítulo V: Product Implementation, Validation &amp; Deployment</strong><br />
+5.2.4. Sprint 4</p>
+<p>5.2.4.1. Sprint Planning 4.</p>
+<p>5.2.4.2. Aspect Leaders and Collaborators.</p>
+<p>5.2.4.3. Sprint Backlog 4.</p>
+<p>5.2.4.4. Development Evidence for Sprint Review.</p>
+<p>5.2.4.5. Execution Evidence for Sprint Review.</p>
+<p>5.2.4.6. Services Documentation Evidence for Sprint Review.</p>
+<p>5.2.4.7. Software Deployment Evidence for Sprint Review.</p>
+<p>5.2.4.8. Team Collaboration Insights during Sprint.</p>
+<p><strong>Conclusiones</strong><br />
+Video About-the-Team</p>
+<p><strong>Corrección y actualización de secciones:</strong></p>
+<p>Carátula con el nuevo formato</p>
+<p>Project Report Collaboration Insights, Contenido y Student Outcome</p>
+<p>Capítulo 3: escenarios de autenticación</p>
+<p>4.6.4. y 4.7.1. Textos de IAM</p>
+<p>5.2.1.3. Sprint Backlog 1 y Anexo B</p>
+<p>5.3.2. Registro de entrevistas y análisis</p>
+<p>5.3.3. Evaluaciones según heurísticas</p>
+<p>5.4. Video About-the-Product</p>
+<p>Conclusiones y recomendaciones</p>
+<p>Bibliografía y anexos</p>
+<p>README del repositorio de documentación</p></td>
+</tr>
 </tbody>
 </table>
+
+</div>

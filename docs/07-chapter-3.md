@@ -1,7 +1,17 @@
+<div style="zoom:0.6;">
+
 
 ## Capítulo III: Requirements Specification 
 
+<div style="height:8px"></div>
+
+
+<div style="height:16px"></div>
+
 ## 3.1. User Stories
+
+<div style="height:8px"></div>
+
 
 Nota sobre roles: SmartStock cuenta con un único actor real, el Store
 Owner/Manager (Propietario/Administrador del negocio). Por ello, las
@@ -16,32 +26,36 @@ que sostiene a las User Stories.
 
 - **Epics:**
 
-**Tabla 16**
+**Tabla 15**
 
 *Epics de SmartStock*
 
-| **Epic ID** | **Título**                                      | **Descripción**                                                                                                                                                                                                                                                                                                                                                             |
-|-------------|-------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| **EP01**    | Gestión de cuenta y autenticación de usuarios   | **Como** administrador de mi negocio, **quiero** registrarme, iniciar sesión y recuperar el acceso a mi cuenta de forma segura, **para** gestionar mi inventario en SmartStock en cualquier momento.                                                                                                                                                                        |
-| **EP02**    | Configuración y vinculación de sensores IoT     | **Como** administrador de mi negocio, **quiero** vincular y configurar mis sensores de peso IoT sobre cada producto, **para** que el sistema monitoree automáticamente mi inventario físico.                                                                                                                                                                                |
-| **EP03**    | Monitoreo de inventario en tiempo real          | **Como** administrador de mi negocio, **quiero** visualizar el nivel de stock de mis productos en tiempo real a partir de las lecturas de los sensores, **para** tomar decisiones oportunas de reposición.                                                                                                                                                                  |
-| **EP04**    | Alertas y notificaciones de stock bajo          | **Como** administrador de mi negocio, **quiero** recibir notificaciones automáticas por correo electrónico o WhatsApp cuando el stock de un producto llegue al umbral mínimo, **para** coordinar su reposición a tiempo.                                                                                                                                                    |
-| **EP05**    | Comparación de inventario físico vs. registrado | **Como** administrador de minimarket, **quiero** comparar el peso físico detectado por los sensores con la cantidad registrada en el sistema, **para** detectar mermas o errores de conteo a tiempo. Para bodegas de barrio, esta detección se resuelve de forma automática mediante alertas de discrepancia (EP04), sin necesidad de una pantalla de comparación dedicada. |
-| **EP06**    | Gestión de catálogo de productos                | **Como** administrador de mi negocio, **quiero** registrar y editar los productos de mi catálogo, **para** mantener actualizada la información monitoreada por SmartStock.                                                                                                                                                                                                  |
-| **EP07**    | Reportes y dashboard de inventario              | **Como** administrador de mi negocio, **quiero** visualizar un dashboard con el resumen general del estado de mi inventario y, en el caso de minimarkets, generar reportes de consumo, ventas, compras y movimientos de inventario, **para** tener una vista rápida de mi negocio y tomar mejores decisiones de reposición y compra.                                        |
-| **EP08**    | Sitio web estático (Landing Page)               | **Como** visitante del sitio web de SmartStock, general o de un segmento específico (bodegas de barrio o minimarkets), **quiero** conocer la propuesta de valor, casos de uso, planes y evidencia social del producto, **para** decidir si me registro o solicito una demostración.                                                                                         |
-| **EP09**    | Servicios RESTful de la API                     | **Como** developer, **quiero** exponer los servicios RESTful necesarios para la recepción de lecturas de sensores, autenticación, consulta de stock, estado de sensores, notificaciones, comparación de inventario, ventas, compras, proveedores y movimientos de stock, **para** soportar el funcionamiento de las aplicaciones web y de los dispositivos IoT.             |
-| **EP10**    | Gestión de ventas                               | **Como** administrador de mi negocio, **quiero** registrar y consultar mis ventas, **para** controlar lo que sale de mi inventario y mantener mi stock registrado actualizado.                                                                                                                                                                                              |
-| **EP11**    | Gestión de compras y proveedores                | **Como** administrador de mi negocio, **quiero** registrar a mis proveedores y las compras que les hago, **para** controlar lo que entra a mi inventario y reponer a tiempo los productos con stock bajo.                                                                                                                                                                   |
+<table style="font-size:10pt; word-break:break-word; table-layout:fixed; width:100%;">
+<colgroup><col style="width:10%"><col style="width:22%"><col style="width:68%"></colgroup>
+<tbody>
+<tr><th>Epic ID</th><th>Título</th><th>Descripción</th></tr>
+<tr><td><b>EP01</b></td><td>Gestión de cuenta y autenticación de usuarios</td><td><b>Como</b> administrador de mi negocio, <b>quiero</b> registrarme, iniciar sesión y recuperar el acceso a mi cuenta de forma segura, <b>para</b> gestionar mi inventario en SmartStock en cualquier momento.</td></tr>
+<tr><td><b>EP02</b></td><td>Configuración y vinculación de sensores IoT</td><td><b>Como</b> administrador de mi negocio, <b>quiero</b> vincular y configurar mis sensores de peso IoT sobre cada producto, <b>para</b> que el sistema monitoree automáticamente mi inventario físico.</td></tr>
+<tr><td><b>EP03</b></td><td>Monitoreo de inventario en tiempo real</td><td><b>Como</b> administrador de mi negocio, <b>quiero</b> visualizar el nivel de stock de mis productos en tiempo real a partir de las lecturas de los sensores, <b>para</b> tomar decisiones oportunas de reposición.</td></tr>
+<tr><td><b>EP04</b></td><td>Alertas y notificaciones de stock bajo</td><td><b>Como</b> administrador de mi negocio, <b>quiero</b> recibir notificaciones automáticas por correo electrónico o WhatsApp cuando el stock de un producto llegue al umbral mínimo, <b>para</b> coordinar su reposición a tiempo.</td></tr>
+<tr><td><b>EP05</b></td><td>Comparación de inventario físico vs. registrado</td><td><b>Como</b> administrador de minimarket, <b>quiero</b> comparar el peso físico detectado por los sensores con la cantidad registrada en el sistema, <b>para</b> detectar mermas o errores de conteo a tiempo. Para bodegas de barrio, esta detección se resuelve de forma automática mediante alertas de discrepancia (EP04), sin necesidad de una pantalla de comparación dedicada.</td></tr>
+<tr><td><b>EP06</b></td><td>Gestión de catálogo de productos</td><td><b>Como</b> administrador de mi negocio, <b>quiero</b> registrar y editar los productos de mi catálogo, <b>para</b> mantener actualizada la información monitoreada por SmartStock.</td></tr>
+<tr><td><b>EP07</b></td><td>Reportes y dashboard de inventario</td><td><b>Como</b> administrador de mi negocio, <b>quiero</b> visualizar un dashboard con el resumen general del estado de mi inventario y, en el caso de minimarkets, generar reportes de consumo, ventas, compras y movimientos de inventario, <b>para</b> tener una vista rápida de mi negocio y tomar mejores decisiones de reposición y compra.</td></tr>
+<tr><td><b>EP08</b></td><td>Sitio web estático (Landing Page)</td><td><b>Como</b> visitante del sitio web de SmartStock, general o de un segmento específico (bodegas de barrio o minimarkets), <b>quiero</b> conocer la propuesta de valor, casos de uso, planes y evidencia social del producto, <b>para</b> decidir si me registro o solicito una demostración.</td></tr>
+<tr><td><b>EP09</b></td><td>Servicios RESTful de la API</td><td><b>Como</b> developer, <b>quiero</b> exponer los servicios RESTful necesarios para la recepción de lecturas de sensores, autenticación, consulta de stock, estado de sensores, notificaciones, comparación de inventario, ventas, compras, proveedores y movimientos de stock, <b>para</b> soportar el funcionamiento de las aplicaciones web y de los dispositivos IoT.</td></tr>
+<tr><td><b>EP10</b></td><td>Gestión de ventas</td><td><b>Como</b> administrador de mi negocio, <b>quiero</b> registrar y consultar mis ventas, <b>para</b> controlar lo que sale de mi inventario y mantener mi stock registrado actualizado.</td></tr>
+<tr><td><b>EP11</b></td><td>Gestión de compras y proveedores</td><td><b>Como</b> administrador de mi negocio, <b>quiero</b> registrar a mis proveedores y las compras que les hago, <b>para</b> controlar lo que entra a mi inventario y reponer a tiempo los productos con stock bajo.</td></tr>
+</tbody>
+</table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
-**Tabla 17**
+**Tabla 16**
 
 *User Stories y Technical Stories de SmartStock*
 
-<table>
-
+<table style="font-size:10pt; word-break:break-word; table-layout:fixed; width:100%;">
+<colgroup><col style="width:9%"><col style="width:16%"><col style="width:26%"><col style="width:38%"><col style="width:11%"></colgroup>
 <tbody>
 <tr class="header">
 <th><strong>Story ID</strong></th>
@@ -64,7 +78,7 @@ válido, una contraseña y los datos de su negocio,</p>
 <p><strong>When</strong> el usuario confirma el registro,</p>
 <p><strong>Then</strong> el sistema crea la cuenta y la asocia al
 negocio registrado,</p>
-<p><strong>And</strong> envía un correo de confirmación de registro.</p>
+<p><strong>And</strong> inicia la sesión del usuario.</p>
 <p><strong>Scenario 2: Correo ya registrado</strong></p>
 <p><strong>Given</strong> el correo electrónico ingresado ya está
 registrado en el sistema,</p>
@@ -75,9 +89,14 @@ correo ya se encuentra en uso.</p>
 <p><strong>Given</strong> el usuario selecciona el tipo de negocio
 (bodega de barrio o minimarket) durante el registro,</p>
 <p><strong>When</strong> el usuario confirma el registro,</p>
-<p><strong>Then</strong> el sistema asocia el tipo de negocio a la
-cuenta y habilita el conjunto de funcionalidades correspondiente a dicho
-tipo de negocio.</p></td>
+<p><strong>Then</strong> el sistema guarda el tipo de negocio junto
+con los datos de la cuenta.</p>
+<p><strong>Scenario 4: Datos incompletos</strong></p>
+<p><strong>Given</strong> el usuario deja vacío un campo obligatorio
+del formulario,</p>
+<p><strong>When</strong> el usuario intenta completar el registro,</p>
+<p><strong>Then</strong> el sistema rechaza el registro e indica los
+datos que faltan.</p></td>
 <td><strong>EP01</strong></td>
 </tr>
 <tr class="header">
@@ -116,20 +135,19 @@ asociado a su cuenta,</p>
 contraseña,</p>
 <p><strong>Then</strong> el sistema envía un enlace de restablecimiento
 al correo registrado, el cual expira transcurridas 24 horas desde su
-generación.<br />
-<br />
-<strong>Escenario 2: Restablecimiento con enlace vigente<br />
-Given</strong> el usuario abre el enlace de restablecimiento antes de
-que transcurran 24 horas desde su generación,<br />
-<strong>When</strong> ingresa una nueva contraseña válida y la
-confirma,<br />
-<strong>Then</strong> el sistema actualiza la contraseña y permite
+generación.</p>
+<p><strong>Scenario 2: Restablecimiento con enlace vigente</strong></p>
+<p><strong>Given</strong> el usuario abre el enlace de restablecimiento antes de
+que transcurran 24 horas desde su generación,</p>
+<p><strong>When</strong> ingresa una nueva contraseña válida y la
+confirma,</p>
+<p><strong>Then</strong> el sistema actualiza la contraseña y permite
 iniciar sesión con ella.</p>
-<p><strong>Scenario 3: Enlace vencido<br />
-Given</strong> el enlace de restablecimiento fue generado hace más de 24
-horas,<br />
-<strong>When</strong> el usuario intenta usarlo,<br />
-<strong>Then</strong> el sistema rechaza el restablecimiento e indica
+<p><strong>Scenario 3: Enlace vencido</strong></p>
+<p><strong>Given</strong> el enlace de restablecimiento fue generado hace más de 24
+horas,</p>
+<p><strong>When</strong> el usuario intenta usarlo,</p>
+<p><strong>Then</strong> el sistema rechaza el restablecimiento e indica
 que el enlace expiró.</p></td>
 <td><strong>EP01</strong></td>
 </tr>
@@ -807,12 +825,12 @@ condición de alerta.</p></td>
 </tr>
 <tr class="header">
 <td><strong>TS04</strong></td>
-<td>Endpoint de autenticación de usuarios <strong>(Sprint
-4)</strong></td>
-<td><strong>Como</strong> developer, <strong>quiero</strong> exponer un
-endpoint POST /api/auth/login que valide las credenciales del usuario y
-retorne un token de autenticación, <strong>para</strong> proteger el
-acceso a los servicios de la API.</td>
+<td>Endpoint de autenticación de usuarios</td>
+<td><strong>Como</strong> developer, <strong>quiero</strong> exponer los
+endpoints de registro, inicio de sesión y recuperación de contraseña que
+validen los datos del usuario y retornen un token firmado,
+<strong>para</strong> identificar al usuario y su negocio en las
+solicitudes a la API.</td>
 <td><p><strong>Scenario 1: Credenciales válidas</strong></p>
 <p><strong>Given</strong> el cliente envía una solicitud POST a
 /api/auth/login con un correo electrónico y una contraseña que coinciden
@@ -826,7 +844,30 @@ y un token de autenticación.</p>
 registrada,</p>
 <p><strong>When</strong> el sistema valida las credenciales,</p>
 <p><strong>Then</strong> el sistema responde con el código de estado 401
-y no genera ningún token.</p></td>
+y no genera ningún token.</p>
+<p><strong>Scenario 3: Registro de cuenta</strong></p>
+<p><strong>Given</strong> el cliente tiene los datos completos de un
+negocio y un correo no registrado,</p>
+<p><strong>When</strong> envía una solicitud POST a /api/auth/register,</p>
+<p><strong>Then</strong> el sistema responde con el código de estado 201
+y un token de autenticación.</p>
+<p><strong>Scenario 4: Correo ya registrado</strong></p>
+<p><strong>Given</strong> existe una cuenta con el correo enviado,</p>
+<p><strong>When</strong> el cliente envía una solicitud POST a
+/api/auth/register,</p>
+<p><strong>Then</strong> el sistema responde con el código de estado 409.</p>
+<p><strong>Scenario 5: Solicitud de recuperación</strong></p>
+<p><strong>Given</strong> el cliente envía un correo con formato válido,</p>
+<p><strong>When</strong> envía una solicitud POST a
+/api/auth/forgot-password,</p>
+<p><strong>Then</strong> el sistema responde con el código de estado 200
+sin revelar si la cuenta existe.</p>
+<p><strong>Scenario 6: Enlace vencido</strong></p>
+<p><strong>Given</strong> el enlace de restablecimiento se generó hace 24
+horas o más,</p>
+<p><strong>When</strong> el cliente envía una solicitud POST a
+/api/auth/reset-password,</p>
+<p><strong>Then</strong> el sistema responde con el código de estado 400.</p></td>
 <td><strong>EP09</strong></td>
 </tr>
 <tr class="odd">
@@ -1084,9 +1125,14 @@ y una lista vacía.</p></td>
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
+
+<div style="height:16px"></div>
 
 ## 3.2. Impact Mapping
+
+<div style="height:8px"></div>
+
 
 El Impact Mapping de SmartStock relaciona las metas del negocio con las
 personas, los cambios esperados en su comportamiento, los entregables y
@@ -1132,7 +1178,8 @@ aumentan al confirmar su recepción.
 <img src="../assets/chapter-3/figura_015_07.png" style="width:11cm;max-height:none;display:block;margin:0 auto;break-before:auto">
 <img src="../assets/chapter-3/figura_015_08.png" style="width:11cm;max-height:none;display:block;margin:0 auto;break-before:auto">
 <img src="../assets/chapter-3/figura_015_09.png" style="width:11cm;max-height:none;display:block;margin:0 auto;break-before:auto">
-Nota. Impact mapping de SmartStock elaboración propia
+
+*Nota.* Impact mapping de SmartStock elaboración propia
 
 **Medición de las metas**
 
@@ -1181,7 +1228,12 @@ Se priorizan Compras y Ventas porque permiten registrar las entradas y salidas d
 
 SmartStock plantea un modelo de suscripción cuyo precio dependerá de las funcionalidades y la cantidad de sensores contratados. Para evaluar su viabilidad económica se deberán considerar los costos de alojamiento, mantenimiento, soporte, notificaciones y adquisición e instalación de dispositivos IoT. El uso del inventario registrado permite comenzar sin sensores e incorporarlos posteriormente, reduciendo la inversión inicial del negocio. El beneficio esperado es disminuir faltantes y tiempo de control manual. La rentabilidad deberá validarse comparando los ingresos por suscripción con los costos operativos y la disposición a pagar de los usuarios; todavía no se cuenta con cifras suficientes para afirmarla.
 
+<div style="height:16px"></div>
+
 ## 3.3. Product Backlog
+
+<div style="height:8px"></div>
+
 
 El Product Backlog de SmartStock se estructuró a partir de las User
 Stories y las Technical Stories definidas para el proyecto,
@@ -1208,7 +1260,7 @@ presenta a continuación la captura del tablero utilizado en Trello y el
 enlace de acceso correspondiente.
 
 **Enlace del Product Backlog en Trello:**
-<a href="https://trello.com/invite/b/6aa988a0941a5fb8c814af43/ATTI5eecabb28fdc9c85d7ba8336b688a97353B8B08C/trello-web" style="color:#2563eb">https://trello.com/invite/b/6aa988a0941a5fb8c814af43/ATTI5eecabb28fdc9c85d7ba8336b688a97353B8B08C/trello-web</a>
+<a href="https://trello.com/b/YTTFR1Pe/enlace-del-product-backlog-en-trello" style="color:#2563eb">https://trello.com/b/YTTFR1Pe/enlace-del-product-backlog-en-trello</a>
 
 **Figura 16**
 
@@ -1216,63 +1268,67 @@ enlace de acceso correspondiente.
 
 ![Figura 16](../assets/chapter-3/figura_016.png)
 
-*Nota*. Elaboración propia
+*Nota.* Elaboración propia
 
-**Tabla 18**
+**Tabla 17**
 
 *Product Backlog de SmartStock*
 
-| **\#** | **User Story ID** | **Título**                                        | **Descripción**                                                                                                                                                       | **Story Points** |
-|--------|-------------------|---------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|
-| **1**  | US16              | Información general de SmartStock                 | Como visitante, deseo conocer qué es SmartStock y qué problema resuelve, para evaluar si es útil para mi negocio.                                                     | **2**            |
-| **2**  | US17              | Casos de uso – bodegas de barrio                  | Como visitante del segmento bodegas, deseo ver casos de uso enfocados en negocios pequeños.                                                                           | **2**            |
-| **3**  | US18              | Casos de uso – minimarkets                        | Como visitante del segmento minimarkets, deseo ver casos de uso de mayor volumen.                                                                                     | **2**            |
-| **4**  | US19              | Planes y precios                                  | Como visitante, deseo ver los planes y precios, para decidir cuál se ajusta a mi presupuesto.                                                                         | **3**            |
-| **5**  | US20              | Formulario de contacto                            | Como visitante, deseo completar un formulario para solicitar una demostración.                                                                                        | **3**            |
-| **6**  | US21              | FAQ instalación de sensores                       | Como visitante, deseo ver preguntas frecuentes sobre instalación de sensores.                                                                                         | **2**            |
-| **7**  | US22              | Testimonios de dueños de bodega                   | Como visitante del segmento bodegas, deseo ver testimonios de otros clientes.                                                                                         | **2**            |
-| **8**  | US23              | Comparación frente a otras soluciones             | Como visitante del segmento minimarkets, deseo ver una comparación frente a otras soluciones.                                                                         | **3**            |
-| **9**  | US24              | Acceso a registro desde el sitio web              | Como visitante, deseo acceder a la opción de registro desde cualquier sección.                                                                                        | **1**            |
-| **10** | US01              | Registro de cuenta                                | Como administrador de mi negocio, deseo registrarme con mi correo y datos de mi negocio.                                                                              | **5**            |
-| **11** | US02              | Inicio de sesión                                  | Como administrador de mi negocio, deseo iniciar sesión para acceder al panel.                                                                                         | **3**            |
-| **12** | US03              | Recuperación de contraseña                        | Como administrador de mi negocio, deseo recuperar mi contraseña vía correo.                                                                                           | **3**            |
-| **13** | TS04              | Endpoint de autenticación (API)                   | Como developer, deseo exponer POST /api/auth/login para validar credenciales.                                                                                         | **3**            |
-| **14** | US13              | Registro de nuevo producto                        | Como administrador de mi negocio, deseo registrar un producto con nombre, categoría y peso.                                                                           | **3**            |
-| **15** | US14              | Edición de producto del catálogo                  | Como administrador de mi negocio, deseo editar la información de un producto existente, incluido su precio de venta, costo y proveedor habitual.                      | **2**            |
-| **16** | US29              | Registro de proveedor                             | Como administrador de mi negocio, deseo registrar a mis proveedores con su nombre, teléfono y correo opcional.                                                        | **2**            |
-| **17** | US30              | Registro y recepción de compra                    | Como administrador de mi negocio, deseo registrar una compra a un proveedor y marcarla como recibida para aumentar mi stock.                                          | **5**            |
-| **18** | US26              | Registro de venta                                 | Como administrador de mi negocio, deseo registrar una venta con productos y cantidades para mantener mi stock actualizado.                                            | **5**            |
-| **19** | TS13              | Modelo de datos y migraciones de ventas y compras | Como developer, deseo crear las tablas de ventas, compras, proveedores y movimientos de stock mediante migraciones.                                                   | **5**            |
-| **20** | TS14              | Registro automático de movimientos de stock       | Como developer, deseo que cada venta, compra recibida o ajuste genere un movimiento de stock.                                                                         | **5**            |
-| **21** | TS09              | Endpoints de proveedores                          | Como developer, deseo exponer POST y GET /api/proveedores.                                                                                                            | **2**            |
-| **22** | TS10              | Endpoint de registro de compras                   | Como developer, deseo exponer POST /api/compras.                                                                                                                      | **3**            |
-| **23** | TS11              | Endpoint de recepción de compras                  | Como developer, deseo exponer PATCH /api/compras/{id}/recepcion.                                                                                                      | **3**            |
-| **24** | TS07              | Endpoint de registro de ventas                    | Como developer, deseo exponer POST /api/ventas.                                                                                                                       | **3**            |
-| **25** | US32              | Registro de compra desde una alerta de stock bajo | Como administrador de mi negocio, deseo registrar una compra desde una alerta de stock bajo, con el producto y proveedor precargados.                                 | **3**            |
-| **26** | US27              | Historial de ventas                               | Como administrador de mi negocio, deseo consultar el historial de mis ventas por rango de fechas.                                                                     | **3**            |
-| **27** | US28              | Detalle de una venta                              | Como administrador de mi negocio, deseo ver el detalle de una venta.                                                                                                  | **2**            |
-| **28** | US31              | Historial de compras                              | Como administrador de mi negocio, deseo consultar el historial de mis compras por rango de fechas.                                                                    | **3**            |
-| **29** | TS08              | Endpoints de consulta de ventas                   | Como developer, deseo exponer GET /api/ventas y GET /api/ventas/{id}.                                                                                                 | **3**            |
-| **30** | TS12              | Endpoints de consulta de compras                  | Como developer, deseo exponer GET /api/compras y GET /api/compras/{id}.                                                                                               | **2**            |
-| **31** | US04              | Vinculación de sensor IoT a un producto           | Como administrador de mi negocio, deseo vincular un sensor de peso a un producto.                                                                                     | **5**            |
-| **32** | US05              | Configuración de umbral mínimo de stock           | Como administrador de mi negocio, deseo configurar el umbral mínimo por producto.                                                                                     | **3**            |
-| **33** | US06              | Estado de conexión de sensores                    | Como administrador de mi negocio, deseo ver el estado de conexión de cada sensor.                                                                                     | **3**            |
-| **34** | TS01              | Endpoint de recepción de lecturas (API)           | Como developer, deseo exponer POST /api/sensores/{id}/lecturas.                                                                                                       | **3**            |
-| **35** | TS05              | Endpoint de estado de sensor (API)                | Como developer, deseo exponer GET /api/sensores/{id}/estado.                                                                                                          | **2**            |
-| **36** | US07              | Visualización del peso actual                     | Como administrador de mi negocio, deseo ver el peso actual registrado por el sensor.                                                                                  | **3**            |
-| **37** | US08              | Listado de productos por nivel de stock           | Como administrador de mi negocio, deseo ver un listado con el nivel de stock de mis productos.                                                                        | **3**            |
-| **38** | TS02              | Endpoint de consulta de stock (API)               | Como developer, deseo exponer GET /api/productos/{id}/stock.                                                                                                          | **2**            |
-| **39** | US09              | Notificación por correo de stock bajo             | Como administrador de mi negocio, deseo recibir un correo cuando el stock llegue al umbral.                                                                           | **5**            |
-| **40** | US10              | Notificación por WhatsApp de stock bajo           | Como administrador de mi negocio, deseo recibir WhatsApp cuando el stock llegue al umbral.                                                                            | **5**            |
-| **41** | TS03              | Endpoint de notificación de stock bajo (API)      | Como developer, deseo exponer POST /api/notificaciones/stock-bajo.                                                                                                    | **3**            |
-| **42** | US11              | Comparación inventario físico vs. registrado      | Como administrador de minimarket, deseo comparar el peso físico con lo registrado.                                                                                    | **5**            |
-| **43** | US12              | Alerta por discrepancia de inventario             | Como administrador de mi negocio, deseo recibir alerta si la discrepancia supera 10%.                                                                                 | **3**            |
-| **44** | TS06              | Endpoint de comparación de inventario (API)       | Como developer, deseo exponer GET /api/inventario/comparacion/{productoId}.                                                                                           | **3**            |
-| **45** | US15              | Dashboard resumen de inventario                   | Como administrador de mi negocio, deseo ver un dashboard resumen del inventario, con las ventas y compras del día.                                                    | **5**            |
-| **46** | US25              | Reportes de consumo y movimientos de inventario   | Como administrador de minimarket, deseo generar reportes de consumo, ventas, compras y movimientos por periodo, para tomar mejores decisiones de reposición y compra. | **5**            |
-| **47** | TS15              | Endpoint de movimientos de stock                  | Como developer, deseo exponer GET /api/movimientos-stock con filtro por periodo.                                                                                      | **3**            |
+<table style="font-size:10pt; word-break:break-word; table-layout:fixed; width:100%;">
+<colgroup><col style="width:5%"><col style="width:10%"><col style="width:22%"><col style="width:53%"><col style="width:10%"></colgroup>
+<tbody>
+<tr><th>#</th><th>User Story ID</th><th>Título</th><th>Descripción</th><th>Story Points</th></tr>
+<tr><td><b>1</b></td><td>US16</td><td>Información general de SmartStock</td><td>Como visitante, deseo conocer qué es SmartStock y qué problema resuelve, para evaluar si es útil para mi negocio.</td><td><b>2</b></td></tr>
+<tr><td><b>2</b></td><td>US17</td><td>Casos de uso – bodegas de barrio</td><td>Como visitante del segmento bodegas, deseo ver casos de uso enfocados en negocios pequeños.</td><td><b>2</b></td></tr>
+<tr><td><b>3</b></td><td>US18</td><td>Casos de uso – minimarkets</td><td>Como visitante del segmento minimarkets, deseo ver casos de uso de mayor volumen.</td><td><b>2</b></td></tr>
+<tr><td><b>4</b></td><td>US19</td><td>Planes y precios</td><td>Como visitante, deseo ver los planes y precios, para decidir cuál se ajusta a mi presupuesto.</td><td><b>3</b></td></tr>
+<tr><td><b>5</b></td><td>US20</td><td>Formulario de contacto</td><td>Como visitante, deseo completar un formulario para solicitar una demostración.</td><td><b>3</b></td></tr>
+<tr><td><b>6</b></td><td>US21</td><td>FAQ instalación de sensores</td><td>Como visitante, deseo ver preguntas frecuentes sobre instalación de sensores.</td><td><b>2</b></td></tr>
+<tr><td><b>7</b></td><td>US22</td><td>Testimonios de dueños de bodega</td><td>Como visitante del segmento bodegas, deseo ver testimonios de otros clientes.</td><td><b>2</b></td></tr>
+<tr><td><b>8</b></td><td>US23</td><td>Comparación frente a otras soluciones</td><td>Como visitante del segmento minimarkets, deseo ver una comparación frente a otras soluciones.</td><td><b>3</b></td></tr>
+<tr><td><b>9</b></td><td>US24</td><td>Acceso a registro desde el sitio web</td><td>Como visitante, deseo acceder a la opción de registro desde cualquier sección.</td><td><b>1</b></td></tr>
+<tr><td><b>10</b></td><td>US01</td><td>Registro de cuenta</td><td>Como administrador de mi negocio, deseo registrarme con mi correo y datos de mi negocio.</td><td><b>5</b></td></tr>
+<tr><td><b>11</b></td><td>US02</td><td>Inicio de sesión</td><td>Como administrador de mi negocio, deseo iniciar sesión para acceder al panel.</td><td><b>3</b></td></tr>
+<tr><td><b>12</b></td><td>US03</td><td>Recuperación de contraseña</td><td>Como administrador de mi negocio, deseo recuperar mi contraseña vía correo.</td><td><b>3</b></td></tr>
+<tr><td><b>13</b></td><td>TS04</td><td>Endpoint de autenticación (API)</td><td>Como developer, deseo exponer POST /api/auth/login para validar credenciales.</td><td><b>3</b></td></tr>
+<tr><td><b>14</b></td><td>US13</td><td>Registro de nuevo producto</td><td>Como administrador de mi negocio, deseo registrar un producto con nombre, categoría y peso.</td><td><b>3</b></td></tr>
+<tr><td><b>15</b></td><td>US14</td><td>Edición de producto del catálogo</td><td>Como administrador de mi negocio, deseo editar la información de un producto existente, incluido su precio de venta, costo y proveedor habitual.</td><td><b>2</b></td></tr>
+<tr><td><b>16</b></td><td>US29</td><td>Registro de proveedor</td><td>Como administrador de mi negocio, deseo registrar a mis proveedores con su nombre, teléfono y correo opcional.</td><td><b>2</b></td></tr>
+<tr><td><b>17</b></td><td>US30</td><td>Registro y recepción de compra</td><td>Como administrador de mi negocio, deseo registrar una compra a un proveedor y marcarla como recibida para aumentar mi stock.</td><td><b>5</b></td></tr>
+<tr><td><b>18</b></td><td>US26</td><td>Registro de venta</td><td>Como administrador de mi negocio, deseo registrar una venta con productos y cantidades para mantener mi stock actualizado.</td><td><b>5</b></td></tr>
+<tr><td><b>19</b></td><td>TS13</td><td>Modelo de datos y migraciones de ventas y compras</td><td>Como developer, deseo crear las tablas de ventas, compras, proveedores y movimientos de stock mediante migraciones.</td><td><b>5</b></td></tr>
+<tr><td><b>20</b></td><td>TS14</td><td>Registro automático de movimientos de stock</td><td>Como developer, deseo que cada venta, compra recibida o ajuste genere un movimiento de stock.</td><td><b>5</b></td></tr>
+<tr><td><b>21</b></td><td>TS09</td><td>Endpoints de proveedores</td><td>Como developer, deseo exponer POST y GET /api/proveedores.</td><td><b>2</b></td></tr>
+<tr><td><b>22</b></td><td>TS10</td><td>Endpoint de registro de compras</td><td>Como developer, deseo exponer POST /api/compras.</td><td><b>3</b></td></tr>
+<tr><td><b>23</b></td><td>TS11</td><td>Endpoint de recepción de compras</td><td>Como developer, deseo exponer PATCH /api/compras/{id}/recepcion.</td><td><b>3</b></td></tr>
+<tr><td><b>24</b></td><td>TS07</td><td>Endpoint de registro de ventas</td><td>Como developer, deseo exponer POST /api/ventas.</td><td><b>3</b></td></tr>
+<tr><td><b>25</b></td><td>US32</td><td>Registro de compra desde una alerta de stock bajo</td><td>Como administrador de mi negocio, deseo registrar una compra desde una alerta de stock bajo, con el producto y proveedor precargados.</td><td><b>3</b></td></tr>
+<tr><td><b>26</b></td><td>US27</td><td>Historial de ventas</td><td>Como administrador de mi negocio, deseo consultar el historial de mis ventas por rango de fechas.</td><td><b>3</b></td></tr>
+<tr><td><b>27</b></td><td>US28</td><td>Detalle de una venta</td><td>Como administrador de mi negocio, deseo ver el detalle de una venta.</td><td><b>2</b></td></tr>
+<tr><td><b>28</b></td><td>US31</td><td>Historial de compras</td><td>Como administrador de mi negocio, deseo consultar el historial de mis compras por rango de fechas.</td><td><b>3</b></td></tr>
+<tr><td><b>29</b></td><td>TS08</td><td>Endpoints de consulta de ventas</td><td>Como developer, deseo exponer GET /api/ventas y GET /api/ventas/{id}.</td><td><b>3</b></td></tr>
+<tr><td><b>30</b></td><td>TS12</td><td>Endpoints de consulta de compras</td><td>Como developer, deseo exponer GET /api/compras y GET /api/compras/{id}.</td><td><b>2</b></td></tr>
+<tr><td><b>31</b></td><td>US04</td><td>Vinculación de sensor IoT a un producto</td><td>Como administrador de mi negocio, deseo vincular un sensor de peso a un producto.</td><td><b>5</b></td></tr>
+<tr><td><b>32</b></td><td>US05</td><td>Configuración de umbral mínimo de stock</td><td>Como administrador de mi negocio, deseo configurar el umbral mínimo por producto.</td><td><b>3</b></td></tr>
+<tr><td><b>33</b></td><td>US06</td><td>Estado de conexión de sensores</td><td>Como administrador de mi negocio, deseo ver el estado de conexión de cada sensor.</td><td><b>3</b></td></tr>
+<tr><td><b>34</b></td><td>TS01</td><td>Endpoint de recepción de lecturas (API)</td><td>Como developer, deseo exponer POST /api/sensores/{id}/lecturas.</td><td><b>3</b></td></tr>
+<tr><td><b>35</b></td><td>TS05</td><td>Endpoint de estado de sensor (API)</td><td>Como developer, deseo exponer GET /api/sensores/{id}/estado.</td><td><b>2</b></td></tr>
+<tr><td><b>36</b></td><td>US07</td><td>Visualización del peso actual</td><td>Como administrador de mi negocio, deseo ver el peso actual registrado por el sensor.</td><td><b>3</b></td></tr>
+<tr><td><b>37</b></td><td>US08</td><td>Listado de productos por nivel de stock</td><td>Como administrador de mi negocio, deseo ver un listado con el nivel de stock de mis productos.</td><td><b>3</b></td></tr>
+<tr><td><b>38</b></td><td>TS02</td><td>Endpoint de consulta de stock (API)</td><td>Como developer, deseo exponer GET /api/productos/{id}/stock.</td><td><b>2</b></td></tr>
+<tr><td><b>39</b></td><td>US09</td><td>Notificación por correo de stock bajo</td><td>Como administrador de mi negocio, deseo recibir un correo cuando el stock llegue al umbral.</td><td><b>5</b></td></tr>
+<tr><td><b>40</b></td><td>US10</td><td>Notificación por WhatsApp de stock bajo</td><td>Como administrador de mi negocio, deseo recibir WhatsApp cuando el stock llegue al umbral.</td><td><b>5</b></td></tr>
+<tr><td><b>41</b></td><td>TS03</td><td>Endpoint de notificación de stock bajo (API)</td><td>Como developer, deseo exponer POST /api/notificaciones/stock-bajo.</td><td><b>3</b></td></tr>
+<tr><td><b>42</b></td><td>US11</td><td>Comparación inventario físico vs. registrado</td><td>Como administrador de minimarket, deseo comparar el peso físico con lo registrado.</td><td><b>5</b></td></tr>
+<tr><td><b>43</b></td><td>US12</td><td>Alerta por discrepancia de inventario</td><td>Como administrador de mi negocio, deseo recibir alerta si la discrepancia supera 10%.</td><td><b>3</b></td></tr>
+<tr><td><b>44</b></td><td>TS06</td><td>Endpoint de comparación de inventario (API)</td><td>Como developer, deseo exponer GET /api/inventario/comparacion/{productoId}.</td><td><b>3</b></td></tr>
+<tr><td><b>45</b></td><td>US15</td><td>Dashboard resumen de inventario</td><td>Como administrador de mi negocio, deseo ver un dashboard resumen del inventario, con las ventas y compras del día.</td><td><b>5</b></td></tr>
+<tr><td><b>46</b></td><td>US25</td><td>Reportes de consumo y movimientos de inventario</td><td>Como administrador de minimarket, deseo generar reportes de consumo, ventas, compras y movimientos por periodo, para tomar mejores decisiones de reposición y compra.</td><td><b>5</b></td></tr>
+<tr><td><b>47</b></td><td>TS15</td><td>Endpoint de movimientos de stock</td><td>Como developer, deseo exponer GET /api/movimientos-stock con filtro por periodo.</td><td><b>3</b></td></tr>
+</tbody>
+</table>
 
-Nota. Corresponde a una tabla a base de la info de US elaboración propia
+*Nota.* Corresponde a una tabla a base de la info de US elaboración propia
 
 - **Evidencia de la técnica de priorización - Método de los 100 puntos**
 
@@ -1285,10 +1341,6 @@ reclasificaron como TS01–TS06). Las historias de Compras y Ventas
 la votación y se ubicaron en la parte alta del backlog por ser el núcleo
 del producto, por lo que no figuran en los gráficos.  
 
-##
-##
-##
-
 **Figura 17**
 
 *Lote 1: Método de los 100 puntos (US01–US011)*
@@ -1296,7 +1348,7 @@ del producto, por lo que no figuran en los gráficos.
 <img src="../assets/chapter-3/figura_017.png" style="max-height:6.6cm; display: block; margin: 0 auto;">
 
 
-Nota. Evidencia de priorización mediante el Método de los 100 puntos -
+*Nota.* Evidencia de priorización mediante el Método de los 100 puntos -
 Lote 1.
 
 **Figura 18**
@@ -1306,7 +1358,7 @@ Lote 1.
 <img src="../assets/chapter-3/figura_018.png" style="max-height:6.6cm; display: block; margin: 0 auto;">
 
 
-Nota. Evidencia de priorización mediante el Método de los 100 puntos -
+*Nota.* Evidencia de priorización mediante el Método de los 100 puntos -
 Lote 2.
 
 **Figura 19**
@@ -1315,5 +1367,7 @@ Lote 2.
 
 <img src="../assets/chapter-3/figura_019.png" style="max-height:6.6cm; display: block; margin: 0 auto;">
 
-Nota. Evidencia de priorización mediante el Método de los 100 puntos -
+*Nota.* Evidencia de priorización mediante el Método de los 100 puntos -
 Lote 3.
+
+</div>
