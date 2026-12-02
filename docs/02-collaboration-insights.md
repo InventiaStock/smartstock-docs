@@ -1,4 +1,4 @@
-<div style="zoom:0.6;">
+﻿<div style="zoom:0.6;">
 
 **Project Report Collaboration Insights**
 
@@ -16,9 +16,9 @@ Durante la primera entrega (AV1), se registran las actividades iniciales de cola
 
 <img src="../assets/cover/collab_img_002.png" style="max-height:16cm">
 
-**TB**
+**TB1**
 
-En esta etapa (TB), se presentan las evidencias del trabajo colaborativo realizado por los integrantes, reflejando la continuidad de las actividades y la coordinación para cumplir con los objetivos
+En esta etapa (TB1), se presentan las evidencias del trabajo colaborativo realizado por los integrantes, reflejando la continuidad de las actividades y la coordinación para cumplir con los objetivos
 establecidos.
 
 <img src="../assets/cover/collab_img_003.png" style="max-height:13cm">
