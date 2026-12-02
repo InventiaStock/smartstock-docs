@@ -1,5 +1,9 @@
+<div style="zoom:0.6;">
 
 # Capítulo V: Product Implementation, Validation & Deployment
+
+<div style="height:8px"></div>
+
 
 En este capítulo se explica y evidencia el proceso de implementar,
 comprobar, desplegar y validar la solución de SmartStock, compuesta por
@@ -10,7 +14,12 @@ negocio digital, tanto los procesos core como los de soporte
 (autenticación y autorización, suscripciones, entre otros), están
 soportados por la Frontend Web Application y los RESTful Web Services.
 
+<div style="height:16px"></div>
+
 ## 5.1. Software Configuration Management
+
+<div style="height:8px"></div>
+
 
 En esta sección se establecen las decisiones y convenciones que permiten
 mantener la consistencia del producto durante todo su ciclo de vida,
@@ -18,7 +27,12 @@ abarcando la configuración del ambiente de desarrollo, la gestión del
 código fuente, las convenciones de estilo de código y la configuración
 del despliegue.
 
+<div style="height:16px"></div>
+
 ### 5.1.1. Software Development Environment Configuration 
+
+<div style="height:8px"></div>
+
 
 A continuación se detallan los productos de software que utilizan los
 miembros del equipo para colaborar en el ciclo de vida del producto
@@ -27,11 +41,11 @@ en el proyecto y la ruta de referencia o de descarga según corresponda.
 
 **Project Management**
 
-**Tabla 20**
+**Tabla 19**
 
 *Herramientas de Project Management*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Producto</th>
@@ -51,15 +65,15 @@ en el proyecto y la ruta de referencia o de descarga según corresponda.
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Requirements Management**
 
-**Tabla 21**
+**Tabla 20**
 
 *Herramientas de Requirements Management*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Producto</th>
@@ -79,15 +93,15 @@ Nota. Elaboración propia
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Product UX/UI Design**
 
-**Tabla 22**
+**Tabla 21**
 
 *Herramientas de Product UX/UI Design*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Producto</th>
@@ -117,15 +131,15 @@ Nota. Elaboración propia
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Software Development**
 
-**Tabla 23**
+**Tabla 22**
 
 *Herramientas de Software Development*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Producto</th>
@@ -190,15 +204,15 @@ Nota. Elaboración propia
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Software Documentation**
 
-**Tabla 24**
+**Tabla 23**
 
 *Herramientas de Software Documentation*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Producto</th>
@@ -218,15 +232,15 @@ Nota. Elaboración propia
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Software Deployment**
 
-**Tabla 25**
+**Tabla 24**
 
 *Herramientas de Software Deployment*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Producto</th>
@@ -261,9 +275,14 @@ Nota. Elaboración propia
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
+
+<div style="height:16px"></div>
 
 ### 5.1.2. Source Code Management 
+
+<div style="height:8px"></div>
+
 
 El equipo utiliza GitHub como plataforma de alojamiento y Git como
 sistema de control de versiones. Los repositorios del proyecto
@@ -271,11 +290,11 @@ pertenecen a la organización pública InventiaStock y se organizan en un
 repositorio por producto, además del repositorio de documentación del
 informe.
 
-**Tabla 26**
+**Tabla 25**
 
 *Repositorios del proyecto por producto*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Producto</th>
@@ -283,11 +302,11 @@ informe.
 </tr>
 <tr>
 <td>Project Report</td>
-<td><a href="https://github.com/InventiaStock/smartstock-docs.git" style="color:#2563eb">https://github.com/InventiaStock/smartstock-docs.git</a></td>
+<td><a href="https://github.com/InventiaStock/smartstock-docs" style="color:#2563eb">https://github.com/InventiaStock/smartstock-docs</a></td>
 </tr>
 <tr>
 <td>Landing Page</td>
-<td><a href="https://github.com/InventiaStock/smartstock-landing-page.git" style="color:#2563eb">https://github.com/InventiaStock/smartstock-landing-page.git</a></td>
+<td><a href="https://github.com/InventiaStock/smartstock-landing-page" style="color:#2563eb">https://github.com/InventiaStock/smartstock-landing-page</a></td>
 </tr>
 <tr>
 <td>Frontend Web Application</td>
@@ -300,18 +319,18 @@ informe.
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **GitFlow como workflow de control de versiones**
 
 El equipo aplica GitFlow, siguiendo el modelo de ramificación descrito
 por Vincent Driessen. Cada repositorio mantiene las siguientes ramas:
 
-**Tabla 27**
+**Tabla 26**
 
 *Ramas de GitFlow y convención de nombres*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Rama</th>
@@ -346,7 +365,7 @@ por Vincent Driessen. Cada repositorio mantiene las siguientes ramas:
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Semantic Versioning**
 
@@ -364,11 +383,11 @@ Los mensajes de commit siguen la especificación de Conventional Commits,
 bajo la estructura \<type\>(\<scope\>): \<description\>. Los tipos
 utilizados por el equipo son los siguientes:
 
-**Tabla 28**
+**Tabla 27**
 
 *Tipos de commit según Conventional Commits*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Tipo</th>
@@ -405,23 +424,28 @@ utilizados por el equipo son los siguientes:
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 La descripción se redacta en inglés, en modo imperativo y en minúsculas,
 sin punto final. El scope identifica la sección del informe o el módulo
 del producto afectado.
 
+<div style="height:16px"></div>
+
 ### 5.1.3. Source Code Style Guide & Conventions 
+
+<div style="height:8px"></div>
+
 
 El equipo adopta la nomenclatura en inglés para todos los lenguajes
 utilizados en la solución, así como las siguientes convenciones estándar
 de codificación:
 
-**Tabla 29**
+**Tabla 28**
 
 *Convenciones de codificación por lenguaje*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Lenguaje</th>
@@ -450,9 +474,14 @@ de codificación:
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
+
+<div style="height:16px"></div>
 
 ### 5.1.4. Software Deployment Configuration 
+
+<div style="height:8px"></div>
+
 
 **Landing Page**
 
@@ -474,7 +503,7 @@ Los pasos de configuración fueron los siguientes:
 
 <img src="../assets/chapter-5/figura_200.png" style="max-height:6.6cm">
 
-Nota. Configuración de GitHub Pages para el repositorio smartstock-landing-page, publicando desde la rama main.
+*Nota.* Configuración de GitHub Pages para el repositorio smartstock-landing-page, publicando desde la rama main.
 
 **Figura 201**
 
@@ -482,25 +511,40 @@ Nota. Configuración de GitHub Pages para el repositorio smartstock-landing-page
 
 <img src="../assets/chapter-5/figura_201.png" style="max-height:6.6cm">
 
-Nota. Landing page de SmartStock desplegada y accesible públicamente
+*Nota.* Landing page de SmartStock desplegada y accesible públicamente
 
 en GitHub Pages.
 
+<div style="height:16px"></div>
+
 ## 5.2. Landing Page, Services & Applications Implementation
+
+<div style="height:8px"></div>
+
 
 En esta sección se explica y evidencia el proceso de implementación,
 pruebas, documentación y despliegue del Landing Page, los Web Services y
 la Frontend Web Application, organizado por sprints.
 
+<div style="height:16px"></div>
+
 ### 5.2.1. Sprint 1 
+
+<div style="height:8px"></div>
+
+
+<div style="height:16px"></div>
 
 #### 5.2.1.1. Sprint Planning 1
 
-**Tabla 30**
+<div style="height:8px"></div>
+
+
+**Tabla 29**
 
 *Sprint Planning 1*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Campo</th>
@@ -553,20 +597,25 @@ la Frontend Web Application, organizado por sprints.
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
+
+<div style="height:16px"></div>
 
 #### 5.2.1.2. Aspect Leaders and Collaborators
+
+<div style="height:8px"></div>
+
 
 A continuación, se presenta la matriz de liderazgo y colaboración
 (LACX), cuyo objetivo es facilitar una comunicación clara y organizada
 entre los integrantes del equipo durante el desarrollo de las tareas
 correspondientes a este Sprint.
 
-**Tabla 31**
+**Tabla 30**
 
 *Matriz de liderazgo y colaboración (LACX) del Sprint 1*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 
 <tbody>
 <tr>
@@ -611,9 +660,14 @@ correspondientes a este Sprint.
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
+
+<div style="height:16px"></div>
 
 #### 5.2.1.3. Sprint Backlog 1
+
+<div style="height:8px"></div>
+
 
 El Sprint Backlog 1 se estructuró en torno a la construcción del sitio
 web estático (Landing Page) de SmartStock, encargado de comunicar la
@@ -634,14 +688,16 @@ Trello link:
 
 <img src="../assets/chapter-5/Figura_202.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 
 **Tabla 31**
 
 *Sprint Backlog 1*
 
-<table style="font-size:10pt;">
+<div style="zoom:0.75;">
+
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Story Id</th>
@@ -886,14 +942,21 @@ Nota. Elaboración propia
 </tbody>
 </table>
 
-Nota. Elaboración propia
+</div>
+
+*Nota.* Elaboración propia
 
 **Resumen de carga por integrante:** Ruth Sanchez Osorio (11 tasks, 34h)
 · Lorena Montañez Salinas (4 tasks, 8h) · Candy Vizcarra Mamani (3
 tasks, 6h) · Geraldine Suarez Chinga (2 tasks, 6h) · Sebastian Lopez
 Rimachi (3 tasks, 6h).
 
+<div style="height:16px"></div>
+
 #### 5.2.1.4. Development Evidence for Sprint Review
+
+<div style="height:8px"></div>
+
 
 Durante el Sprint 1 se implementó la primera versión del sitio web
 estático (Landing Page) de SmartStock, cubriendo las secciones de
@@ -903,11 +966,11 @@ frecuentes y formulario de contacto. A continuación se presenta la tabla
 de commits relacionados con la implementación, organizados por rama
 según GitFlow y redactados bajo la convención de Conventional Commits.
 
-**Tabla 33**
+**Tabla 32**
 
 *Commits relacionados con la implementación del Sprint 1*
 
-<table style="font-size:10pt;">
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Repository</th>
@@ -1056,9 +1119,14 @@ según GitFlow y redactados bajo la convención de Conventional Commits.
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
+
+<div style="height:16px"></div>
 
 #### 5.2.1.5. Execution Evidence for Sprint Review
+
+<div style="height:8px"></div>
+
 
 Durante el Sprint 1 se implementó y desplegó la primera versión del
 Landing Page, que cubre las User Stories del sitio web estático
@@ -1092,7 +1160,7 @@ negocio de la US24.
 US24)
 <img src="../assets/chapter-5/figura_203.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 204**
 
@@ -1100,7 +1168,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_204.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Casos de uso por segmento objetivo (US17, US18)**
 
@@ -1119,7 +1187,7 @@ traducción sobre el contenido de esta sección.
 US18)
 <img src="../assets/chapter-5/figura_205.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 206**
 
@@ -1127,7 +1195,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_206.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Planes y precios (US19)**
 
@@ -1144,7 +1212,7 @@ filete de acento que se revela al pasar el cursor.
 
 <img src="../assets/chapter-5/figura_207.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Testimonios de clientes (US22)**
 
@@ -1160,7 +1228,7 @@ lugar de leer una sucesión de símbolos.
 
 <img src="../assets/chapter-5/figura_208.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Formulario de solicitud de demostración (US20)**
 
@@ -1176,7 +1244,7 @@ emplea el degradado de marca.
 
 <img src="../assets/chapter-5/figura_209.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Internacionalización de la experiencia (en_US / es_419)**
 
@@ -1200,7 +1268,7 @@ la pronunciación correcta.
 
 <img src="../assets/chapter-5/figura_210.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Diseño web adaptable (responsive web design)**
 
@@ -1223,9 +1291,14 @@ estático.
 
 ![Figura 211](../assets/chapter-5/figura_211.png)
 
-Nota. Mockup de la interfaz principal de inicio del landing page de SmartStock adaptada para dispositivos móviles.
+*Nota.* Mockup de la interfaz principal de inicio del landing page de SmartStock adaptada para dispositivos móviles.
+
+<div style="height:16px"></div>
 
 #### 5.2.1.6. Services Documentation Evidence for Sprint Review
+
+<div style="height:8px"></div>
+
 
 N/A. Durante el Sprint 1 el esfuerzo de desarrollo se enfocó
 exclusivamente en la creación del sitio web estático promocional
@@ -1234,7 +1307,12 @@ Endpoints backend que requieran ser documentados a través de
 Swagger/OpenAPI. Esta documentación se estructurará a partir del Sprint
 2.
 
+<div style="height:16px"></div>
+
 #### 5.2.1.7. Software Deployment Evidence for Sprint Review
+
+<div style="height:8px"></div>
+
 
 Durante el Sprint 1, el alcance de despliegue correspondió al Landing
 Page. El equipo creó el repositorio smartstock-landing-page dentro de la
@@ -1243,11 +1321,11 @@ e integró la versión 1.0.0 a la rama main mediante una release branch. A
 continuación, habilitó GitHub Pages tomando como fuente dicha rama y el
 directorio raíz del repositorio.
 
-**Tabla 34**
+**Tabla 33**
 
 *Evidencia de despliegue del Sprint 1*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Producto</th>
@@ -1276,7 +1354,7 @@ directorio raíz del repositorio.
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 La configuración aplicada en el repositorio se muestra a continuación.
 La fuente de publicación es la rama main y el directorio raíz, y GitHub
@@ -1290,7 +1368,7 @@ sobre el repositorio.
 
 <img src="../assets/chapter-5/figura_212.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 213**
 
@@ -1298,7 +1376,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_213.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 Se verificó que el sitio publicado responde correctamente tanto en la
 página de inicio como en la página de términos y condiciones, y que la
@@ -1310,9 +1388,14 @@ hoja de estilos y el archivo de comportamiento se sirven sin errores.
 
 <img src="../assets/chapter-5/figura_214.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
+
+<div style="height:16px"></div>
 
 #### 5.2.1.8. Team Collaboration Insights during Sprint
+
+<div style="height:8px"></div>
+
 
 Durante el Sprint 1, el equipo organizó la implementación del Landing
 Page según los aspectos definidos en la sección 5.2.1.2. Cada integrante
@@ -1339,7 +1422,7 @@ y eliminadas por cada uno.
 
 <img src="../assets/chapter-5/figura_215.png" style="max-height:6.6cm">
 
-Nota. Contribuyentes del repositorio smartstock-landing-page, los cinco integrantes del equipo registran commits propios.
+*Nota.* Contribuyentes del repositorio smartstock-landing-page, los cinco integrantes del equipo registran commits propios.
 
 **Historial de ramas del repositorio**
 
@@ -1353,11 +1436,21 @@ recibe únicamente las versiones publicadas.
 
 <img src="../assets/chapter-5/figura_216.png" style="max-height:6.6cm">
 
-Nota. Comparación de commits entre la primera rama de trabajo y main, mostrando la autoría real de cada commit (autor original y quien lo integró).
+*Nota.* Comparación de commits entre la primera rama de trabajo y main, mostrando la autoría real de cada commit (autor original y quien lo integró).
+
+<div style="height:16px"></div>
 
 ### 5.2.2. Sprint 2 
 
+<div style="height:8px"></div>
+
+
+<div style="height:16px"></div>
+
 #### 5.2.2.1. Sprint Planning 2
+
+<div style="height:8px"></div>
+
 
 En el Sprint Planning 2 el equipo definió como meta entregar la primera
 versión desplegada de la Frontend Web Application de SmartStock, con las
@@ -1367,11 +1460,11 @@ Product Backlog que no son del Landing Page; las 15 Technical Stories
 (endpoints y modelo de datos) pasan al Sprint 3, junto con los Web
 Services reales.
 
-**Tabla 35**
+**Tabla 34**
 
 *Sprint Planning 2*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Campo</th>
@@ -1424,7 +1517,7 @@ Services reales.
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 Durante el Sprint 1 funcionó bien la aplicación de GitFlow, con ramas de
 feature integradas a develop y la versión 1.0.0 publicada desde main
@@ -1444,7 +1537,12 @@ mientras los Web Services estén en desarrollo; y (6) actualizar el
 Landing Page para que el registro redirija a la Frontend Web Application
 desplegada, en lugar de apuntar a una dirección local.
 
+<div style="height:16px"></div>
+
 #### 5.2.2.2. Aspect Leaders and Collaborators
+
+<div style="height:8px"></div>
+
 
 Los aspectos de este sprint son los seis bounded contexts del frontend:
 IAM (registro, inicio de sesión y recuperación de contraseña); IoT
@@ -1461,11 +1559,13 @@ de los commits. Dentro de Inventory Monitoring, Lorena construye Ventas,
 Candy construye Proveedores y Compras, y Leonardo conecta la alerta de
 stock bajo con registrar una compra (US32).
 
-**Tabla 36**
+**Tabla 35**
 
 *Matriz de liderazgo y colaboración (LACX) del Sprint 2*
 
-<table style="font-size:10pt;">
+<div style="zoom:0.75;">
+
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Team Member</th>
@@ -1530,14 +1630,21 @@ stock bajo con registrar una compra (US32).
 </tbody>
 </table>
 
-Nota. Elaboración propia
+</div>
+
+*Nota.* Elaboración propia
 
 Geraldine lidera dos aspectos y el resto uno. Ventas y Compras viven
 dentro de Inventory Monitoring, pero sus pantallas se reparten: Lorena
 construye Ventas, Candy construye Proveedores y Compras, y Leonardo
 conecta la alerta de stock bajo con registrar una compra (US32).
 
+<div style="height:16px"></div>
+
 #### 5.2.2.3. Sprint Backlog 2
+
+<div style="height:8px"></div>
+
 
 El objetivo del Sprint 2 es entregar la primera versión navegable y
 desplegada del frontend de SmartStock, con Compras y Ventas como núcleo.
@@ -1546,18 +1653,18 @@ del Landing Page (84 Story Points); las Technical Stories pasan al
 Sprint 3 con los Web Services reales, y en este sprint solo se incluyen
 sus tareas de simulación (mock), marcadas como "(mock)" y sin Story
 Points propios. El tablero del sprint está en Trello y su URL pública es
-<a href="https://trello.com/invite/b/6ac4b28dd414f036520b5f47/ATTI194967e117cc1b0e83906e9d86df8680619E986C/sprint-backlog-2-web" style="color:#2563eb">https://trello.com/invite/b/6ac4b28dd414f036520b5f47/ATTI194967e117cc1b0e83906e9d86df8680619E986C/sprint-backlog-2-web</a>
+<a href="https://trello.com/b/30GXR4Kg" style="color:#2563eb">https://trello.com/b/30GXR4Kg</a>
 
 La tabla resume la carga por integrante. Las tareas se identifican como
 T-US##.# (historias de usuario), T-TS##.# (contratos simulados, sin
 puntos) y T-SH.# (setup compartido, sin historia). Los 84 Story Points
 corresponden solo a User Stories.
 
-**Tabla 37**
+**Tabla 36**
 
 *Carga de trabajo por integrante en el Sprint 2*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Integrante</th>
@@ -1604,13 +1711,15 @@ corresponden solo a User Stories.
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
-**Tabla 38**
+**Tabla 37**
 
 *Sprint Backlog 2*
 
-<table style="font-size:10pt;">
+<div style="zoom:0.75;">
+
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th><b>Sprint #</b></th>
@@ -2462,9 +2571,16 @@ Nota. Elaboración propia
 </tbody>
 </table>
 
-Nota. Elaboración propia
+</div>
+
+*Nota.* Elaboración propia
+
+<div style="height:16px"></div>
 
 #### 5.2.2.4. Development Evidence for Sprint Review
+
+<div style="height:8px"></div>
+
 
 Durante el Sprint 2 se implementó la Frontend Web Application de
 SmartStock en Vue 3 en el repositorio InventiaStock/smartstock-frontend,
@@ -2480,11 +2596,11 @@ organizados por rama según GitFlow y redactados bajo Conventional
 Commits, en inglés y en minúsculas, con el identificador de la tarea
 (por ejemplo T-US02.1) en el cuerpo del mensaje.  
 
-**Tabla 39**
+**Tabla 38**
 
 *Commits relacionados con la implementación del Sprint 2*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Repository</th>
@@ -3033,7 +3149,7 @@ Commits, en inglés y en minúsculas, con el identificador de la tarea
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 La tabla sigue el orden en que las ramas se integraron a develop:
 primero las dos ramas compartidas y luego los contextos. En el
@@ -3049,7 +3165,12 @@ La rama se integró a develop mediante el PR \#1 y develop se integró a
 main mediante el PR \#2, con lo que el Landing Page actualizado quedó
 publicado como v1.1.0.
 
+<div style="height:16px"></div>
+
 #### 5.2.2.5. Execution Evidence for Sprint Review
+
+<div style="height:8px"></div>
+
 
 En este sprint el frontend alcanzó las vistas de los seis contextos
 funcionando con datos simulados: registro e inicio de sesión, ventas,
@@ -3059,10 +3180,10 @@ muestra la visualización y la navegación logradas en el sprint está en
 <a href="https://upcedupe-my.sharepoint.com/%3Av%3A/g/personal/u202421125_upc_edu_pe/IQA0X9BfccMdRJeE63zaQfNvARW9W4pA0re8x3wlKPuZiqU?e=fPJy8k&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D" style="color:#2563eb">https://upcedupe-my.sharepoint.com/&#58;v&#58;/g/personal/u202421125_upc_edu_pe/IQA0X9BfccMdRJeE63zaQfNvARW9W4pA0re8x3wlKPuZiqU?e=fPJy8k&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D</a>
 
 
-**Tabla 40**
+**Tabla 39**
 *Evidencia de ejecución por contexto e historia de usuario del Sprint 2*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Contexto</th>
@@ -3158,7 +3279,7 @@ muestra la visualización y la navegación logradas en el sprint está en
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 217**
 
@@ -3166,7 +3287,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_217.png" style="max-height:6.6cm">  
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 218**
 
@@ -3174,7 +3295,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_218.png" style="max-height:6.6cm">  
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 219**
 
@@ -3183,7 +3304,7 @@ Nota. Elaboración propia
 envío (US03)
 <img src="../assets/chapter-5/figura_219.png" style="max-height:6.6cm">  
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 220**
 
@@ -3194,7 +3315,7 @@ US27, US28)
 <img src="../assets/chapter-5/figura_220.png" style="max-height:6.6cm">  
   
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 221**
 
@@ -3204,7 +3325,7 @@ Nota. Elaboración propia
 <img src="../assets/chapter-5/figura_221.png" style="max-height:6.6cm">
 
   
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 222**
 
@@ -3212,7 +3333,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_222.png" style="max-height:6.6cm">  
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 223**
 
@@ -3220,7 +3341,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_223.png" style="max-height:6.6cm">  
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 224**
 
@@ -3229,7 +3350,7 @@ Nota. Elaboración propia
 (US12, US32)
 <img src="../assets/chapter-5/figura_224.png" style="max-height:6.6cm">  
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 225**
 
@@ -3239,7 +3360,7 @@ lectura (US13, US14)
 
 <img src="../assets/chapter-5/figura_225.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 226**
 
@@ -3249,7 +3370,7 @@ Nota. Elaboración propia
 <img src="../assets/chapter-5/figura_226.png" style="max-height:6.6cm">
 
   
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 227**
 
@@ -3267,7 +3388,7 @@ US25)
 <img src="../assets/chapter-5/figura_228.png" style="max-height:6.6cm">
 
   
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 229**
 
@@ -3277,9 +3398,14 @@ Nota. Elaboración propia
 <img src="../assets/chapter-5/figura_229.png" style="max-height:6.6cm">
 
   
-Nota. Elaboración propia
+*Nota.* Elaboración propia
+
+<div style="height:16px"></div>
 
 #### 5.2.2.6. Services Documentation Evidence for Sprint Review
+
+<div style="height:8px"></div>
+
 
 En el Sprint 2 el equipo documentó con OpenAPI los contratos de los
 endpoints que las pantallas consumen a través de la Fake API: los de las
@@ -3296,11 +3422,13 @@ backend se realizará en el Sprint 3. . Los contratos se documentan con
 el prefijo /api del backend real; la Fake API desplegada los expone en
 la raíz, sin ese prefijo (por ejemplo, POST /auth/login).
 
-**Tabla 41**
+**Tabla 40**
 
 *Documentación de los endpoints de los Web Services del Sprint 2*
 
-<table style="font-size:8pt; word-break:break-word; table-layout:fixed; width:100%;">
+<div style="zoom:0.75;">
+
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Endpoint</th>
@@ -3503,13 +3631,15 @@ la raíz, sin ese prefijo (por ejemplo, POST /auth/login).
 </tbody>
 </table>
 
-Nota. Elaboración propia
+</div>
 
-**Tabla 42**
+*Nota.* Elaboración propia
+
+**Tabla 41**
 
 *Relación de endpoints*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Contexto</th>
@@ -3592,7 +3722,7 @@ Nota. Elaboración propia
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 230**
 
@@ -3601,7 +3731,7 @@ Nota. Elaboración propia
 Editor
 <img src="../assets/chapter-5/figura_230.png" style="max-height:6.6cm">  
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 231**
 
@@ -3610,9 +3740,14 @@ Nota. Elaboración propia
 respuestas documentadas
 <img src="../assets/chapter-5/figura_231.png" style="max-height:6.6cm">  
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
+
+<div style="height:16px"></div>
 
 #### 5.2.2.7. Software Deployment Evidence for Sprint Review
+
+<div style="height:8px"></div>
+
 
 Durante el Sprint 2 el alcance de despliegue correspondió a la primera
 versión de la Frontend Web Application, publicada en GitHub Pages desde
@@ -3623,11 +3758,11 @@ aplicación desplegada (PR \#1 y PR \#2 del repositorio del Landing Page)
 y quedó etiquetado como v1.1.0. Los Web Services no forman parte de este
 sprint.
 
-**Tabla 43**
+**Tabla 42**
 
 *Evidencia de despliegue del Sprint 2*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Producto</th>
@@ -3645,7 +3780,7 @@ sprint.
 </tr>
 <tr>
 <td>Frontend Web Application</td>
-<td><a href="https://github.com/InventiaStock/smartstock-frontend.git" style="color:#2563eb">https://github.com/InventiaStock/smartstock-frontend.git</a></td>
+<td><a href="https://github.com/InventiaStock/smartstock-frontend" style="color:#2563eb">https://github.com/InventiaStock/smartstock-frontend</a></td>
 <td><a href="https://inventiastock.github.io/smartstock-frontend/" style="color:#2563eb">https://inventiastock.github.io/smartstock-frontend/</a></td>
 <td>v1.0.0</td>
 <td>Primera versión desplegada</td>
@@ -3667,7 +3802,7 @@ sprint.
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 Las actividades de despliegue fueron: (1) habilitar GitHub Pages con
 *Source: GitHub Actions*; (2) crear el workflow deploy.yml («Deploy
@@ -3706,14 +3841,14 @@ peticiones van a la Fake API.
 
 <img src="../assets/chapter-5/figura_232.png" style="max-height:6.6cm">
 
-Nota. Pages del repositorio InventiaStock/smartstock-frontend; la aplicación se publica con el workflow deploy.yml al integrar en main.  
+*Nota.* Pages del repositorio InventiaStock/smartstock-frontend; la aplicación se publica con el workflow deploy.yml al integrar en main.  
 
 Figura 233  
 Ejecución del workflow «Deploy frontend to GitHub Pages» con los jobs
 build y deploy exitosos.
 <img src="../assets/chapter-5/figura_233.png" style="max-height:6.6cm">
 
-Nota. Ejecución disparada por el merge del PR \#20 en main. En la primera corrida, deploy fue rechazado por las reglas del entorno github-pages (no permitían main); tras permitirla, la reejecución terminó con éxito en 19 s.  
+*Nota.* Ejecución disparada por el merge del PR \#20 en main. En la primera corrida, deploy fue rechazado por las reglas del entorno github-pages (no permitían main); tras permitirla, la reejecución terminó con éxito en 19 s.  
 
 **Figura 234**
 
@@ -3721,7 +3856,7 @@ Nota. Ejecución disparada por el merge del PR \#20 en main. En la primera corri
 
 <img src="../assets/chapter-5/figura_234.png" style="max-height:6.6cm">
 
-Nota. Web Service de Node, plan Free, repositorio
+*Nota.* Web Service de Node, plan Free, repositorio
 
 InventiaStock/smartstock-frontend, rama main, URL
 <a href="https://smartstock-fake-api.onrender.com" style="color:#2563eb">https://smartstock-fake-api.onrender.com</a>  
@@ -3732,20 +3867,25 @@ InventiaStock/smartstock-frontend, rama main, URL
 
 <img src="../assets/chapter-5/figura_235.png" style="max-height:6.6cm">
 
-Nota. POST /auth/forgot-password responde sent: True y
+*Nota.* POST /auth/forgot-password responde sent: True y
 
 expiresInHours: 24.
 Figura 236  
 Frontend Web Application funcionando en su URL pública.
 <img src="../assets/chapter-5/figura_236.png" style="max-height:6.6cm">
 
-Nota. (a) Dashboard en
+*Nota.* (a) Dashboard en
 
 inventiastock.github.io/smartstock-frontend/dashboard con datos de la
 Fake API; (b) recarga con F5 en /sales, que funciona gracias a
 404.html.
 
+<div style="height:16px"></div>
+
 #### 5.2.2.8. Team Collaboration Insights during Sprint
+
+<div style="height:8px"></div>
+
 
 Durante el Sprint 2, el equipo organizó la implementación según los
 aspectos definidos en la sección 5.2.2.2. Cada integrante trabajó sobre
@@ -3755,11 +3895,11 @@ Conventional Commits.
 
 El flujo de trabajo seguido se resume en la siguiente tabla:
 
-**Tabla 44**
+**Tabla 43**
 
 *Flujo de ramas de GitFlow seguido en el Sprint 2*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Rama</th>
@@ -3794,7 +3934,7 @@ El flujo de trabajo seguido se resume en la siguiente tabla:
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 Los mensajes de commit siguen Conventional Commits (feat, fix, docs,
 refactor, test, chore), en inglés, con el contexto como alcance, por
@@ -3816,7 +3956,7 @@ para los siguientes sprints.
 
 <img src="../assets/chapter-5/figura_237.png" style="max-height:6.6cm">  
 
-Nota. Elaboración propia  
+*Nota.* Elaboración propia  
 
 **Figura 238**
 
@@ -3826,7 +3966,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_238.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia  
+*Nota.* Elaboración propia  
 
 **Historial de ramas de los repositorios**
 
@@ -3840,11 +3980,21 @@ commits, y la rama main recibe únicamente las versiones publicadas.
 
 <img src="../assets/chapter-5/figura_239.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
+
+<div style="height:16px"></div>
 
 ### 5.2.3. Sprint 3
 
+<div style="height:8px"></div>
+
+
+<div style="height:16px"></div>
+
 #### 5.2.3.1.Sprint Planning 3
+
+<div style="height:8px"></div>
+
 
 En el Sprint Planning 3 el equipo definió como meta entregar la primera
 versión desplegada de los Web Services de SmartStock (ASP.NET Core 9,
@@ -3857,11 +4007,11 @@ van abiertos y trabajan con un negocio fijo (id 1). El documento se
 elaboró el 2026-11-05 y el equipo lo revisó de forma asíncrona, sin
 reunión.
 
-**Tabla 45**
+**Tabla 44**
 
 *Sprint Planning 3*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Campo</th>
@@ -3914,7 +4064,7 @@ reunión.
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 La suma de 45 Story Points incluye los 3 puntos de TS04, aunque en este
 sprint solo se implementan sus tablas de IAM; el inicio de sesión y el
@@ -3925,11 +4075,11 @@ autocrítica, el equipo registra a continuación las observaciones
 recibidas y los hallazgos propios, con la mejora acordada y el lugar del
 informe donde se evidencia.
 
-**Tabla 46**
+**Tabla 45**
 
 *Autocrítica y mejoras acordadas para AV2*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Id</th>
@@ -3983,9 +4133,14 @@ informe donde se evidencia.
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
+
+<div style="height:16px"></div>
 
 #### 5.2.3.2. Aspect Leaders and Collaborators
+
+<div style="height:8px"></div>
+
 
 Los aspectos de este sprint son cinco grupos de trabajo que agrupan los
 seis bounded contexts del backend y el trabajo compartido: Data Model &
@@ -4000,11 +4155,13 @@ demás (L = líder, C = colaborador), revisando pull requests y probando
 sus pantallas contra la API; esta distribución se refleja en la
 selección de tasks de la sección 5.2.3.3 y en la autoría de los commits.
 
-**Tabla 47**
+**Tabla 46**
 
 *Matriz de liderazgo y colaboración (LACX) del Sprint 3*
 
-<table style="font-size:10pt;">
+<div style="zoom:0.75;">
+
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Team Member</th>
@@ -4063,9 +4220,16 @@ selección de tasks de la sección 5.2.3.3 y en la autoría de los commits.
 </tbody>
 </table>
 
-Nota. Elaboración propia
+</div>
+
+*Nota.* Elaboración propia
+
+<div style="height:16px"></div>
 
 #### 5.2.3.3.Sprint Backlog 3
+
+<div style="height:8px"></div>
+
 
 El objetivo del Sprint 3 es entregar la primera versión desplegada de
 los Web Services de SmartStock, para que la aplicación Vue funcione con
@@ -4078,7 +4242,7 @@ solo se implementan las tablas de IAM (T-TS04.1). El tablero del sprint
 está en Trello (figura 194) y su URL pública es:
 
 URL pública del tablero:
-<a href="https://trello.com/b/KSPnNOWF/sprint-backlog-3-web" style="color:#2563eb">https://trello.com/b/KSPnNOWF/sprint-backlog-3-web</a>
+<a href="https://trello.com/b/Q99262yV/sprint-backlog-3-web" style="color:#2563eb">https://trello.com/b/Q99262yV/sprint-backlog-3-web</a>
 
 **Figura 240**
 
@@ -4086,7 +4250,7 @@ URL pública del tablero:
 
 <img src="../assets/chapter-5/figura_240.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 Las tareas se identifican como T-TS##.# (Technical Stories), T-US##.#
 (endpoints de apoyo a pantallas existentes), T-SH3.# (setup compartido),
@@ -4094,11 +4258,13 @@ T-DOC3.# (documentación OpenAPI) y T-QA3.# (pruebas de aceptación).
 Estas dos últimas familias y las de setup no tienen Story Points propios
 y se agrupan como "Soporte técnico del sprint".
 
-**Tabla 48**
+**Tabla 47**
 
-**Sprint Backlog 3**
+*Sprint Backlog 3*
 
-<table style="font-size:10pt;">
+<div style="zoom:0.75;">
+
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th><b>Sprint #</b></th>
@@ -4120,7 +4286,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>Sensor and SensorReading entities, tables sensors and sensor_readings, repository and demo sensors.</td>
 <td>6</td>
 <td>Lorena</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4131,7 +4297,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>Public endpoint for the devices with optional X-Device-Key, 404 and 400 rules, triggers rule R20.</td>
 <td>8</td>
 <td>Ruth</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4142,7 +4308,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>GET /api/productos/{id}/stock with registered stock, reference stock and level.</td>
 <td>4</td>
 <td>Geraldine</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4153,7 +4319,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>GET /api/productos/{id}/detalle with the sensor and its last 5 readings.</td>
 <td>5</td>
 <td>Geraldine</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4164,7 +4330,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>Alert, RestockingNeed, NotificationChannel and SentNotification entities, tables and demo alerts.</td>
 <td>6</td>
 <td>Lorena</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4175,7 +4341,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>AlertsFacade creates and resolves alerts after movements, readings and purchases.</td>
 <td>8</td>
 <td>Leonardo</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4186,7 +4352,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>POST /api/notificaciones/stock-bajo and GET/PUT of channels (at least one active).</td>
 <td>6</td>
 <td>Leonardo</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4197,7 +4363,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>SmtpEmailSender with MailKit; credentials from secrets, never in the repository.</td>
 <td>6</td>
 <td>Leonardo</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4208,7 +4374,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>TwilioWhatsAppSender with the sandbox; credentials from secrets.</td>
 <td>6</td>
 <td>Leonardo</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4219,7 +4385,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>GET /api/alertas with product name, threshold and sensor data.</td>
 <td>4</td>
 <td>Leonardo</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4241,7 +4407,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>GET /api/sensores, /{id} and /{id}/estado with the 5-minute rule (R11).</td>
 <td>6</td>
 <td>Ruth</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4252,7 +4418,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>List and per-product comparison (R20) with 409 NO_REGISTERED_QUANTITY.</td>
 <td>8</td>
 <td>Geraldine</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4263,7 +4429,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>Sale and SaleItem entities, tables sales and sale_items, repository and demo sale R-00041.</td>
 <td>6</td>
 <td>Lorena</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4274,7 +4440,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>Validates items, price and stock (R13, R14) and creates one OUT movement per item (R17).</td>
 <td>8</td>
 <td>Lorena</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4285,7 +4451,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>GET /api/ventas by date range with total, and GET /api/ventas/{code} with its movements.</td>
 <td>6</td>
 <td>Lorena</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4296,7 +4462,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>POST and GET /api/proveedores with duplicate detection (R8).</td>
 <td>6</td>
 <td>Candy</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4307,7 +4473,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>Supplier, Purchase and PurchaseItem entities, tables suppliers, purchases and purchase_items, demo purchase PO-00031.</td>
 <td>6</td>
 <td>Lorena</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4318,7 +4484,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>PENDING purchase that does not change the stock (R15); it can come from an alert (R21).</td>
 <td>6</td>
 <td>Candy</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4329,7 +4495,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>PATCH /api/compras/{code}/recepcion adds stock with IN movements (R16); 409 if repeated.</td>
 <td>6</td>
 <td>Candy</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4340,7 +4506,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>GET /api/compras by date range with total, and GET /api/compras/{code}.</td>
 <td>6</td>
 <td>Candy</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4351,7 +4517,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>Product entity with sale_price and purchase_cost, EF configuration, repository and 5 demo products.</td>
 <td>6</td>
 <td>Lorena</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4362,7 +4528,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>Create and edit product with rules R5 and R7, INVALID_PRODUCT errors by field, initial stock as movement.</td>
 <td>8</td>
 <td>Candy</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4373,7 +4539,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>GET, POST and PUT /api/productos and PUT /api/sensores/{id}/umbral (US05).</td>
 <td>6</td>
 <td>Candy</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4384,7 +4550,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>dotnet ef migration, schema.sql and the ERD exported from MySQL Workbench; shown to the professor on Wed 4 (Leonardo reuses the ERD image for section 4.8.1).</td>
 <td>6</td>
 <td>Lorena</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4395,7 +4561,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>StockMovement entity, table stock_movements, repository and demo movements.</td>
 <td>6</td>
 <td>Lorena</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4406,7 +4572,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>IStockMovementFacade changes the stock through the catalog, saves the movement and asks Alerts to evaluate R19 (R17).</td>
 <td>8</td>
 <td>Geraldine</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4417,7 +4583,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>GET /api/movimientos-stock with date filter; empty list when there are no movements.</td>
 <td>4</td>
 <td>Geraldine</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4428,7 +4594,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>Scalar screenshots and endpoint table for sales (section 5.2.3.6).</td>
 <td>4</td>
 <td>Lorena</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4439,7 +4605,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>Scalar screenshots and endpoint table (section 5.2.3.6).</td>
 <td>4</td>
 <td>Candy</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4450,7 +4616,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>Scalar screenshots of Stock and the endpoint table of Stock (Lorena compiles the whole section 5.2.3.6).</td>
 <td>6</td>
 <td>Geraldine</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4461,7 +4627,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>Scalar screenshots and endpoint table (section 5.2.3.6).</td>
 <td>4</td>
 <td>Ruth</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4472,7 +4638,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>Scalar screenshots and endpoint table (section 5.2.3.6).</td>
 <td>4</td>
 <td>Leonardo</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4483,7 +4649,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>Task table of the report, public Trello board and final states (section 5.2.3.3).</td>
 <td>4</td>
 <td>Leonardo</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4494,7 +4660,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>Run the Vue screens against the real API and register defects.</td>
 <td>4</td>
 <td>Lorena</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4505,7 +4671,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>Run the Vue screens against the real API and register defects.</td>
 <td>4</td>
 <td>Candy</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4516,7 +4682,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>Run the Vue screens against the real API and register defects.</td>
 <td>4</td>
 <td>Geraldine</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4527,7 +4693,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>Run the Vue screens against the real API and register defects.</td>
 <td>4</td>
 <td>Ruth</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4538,7 +4704,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>Run the Vue screens against the real API and register defects.</td>
 <td>4</td>
 <td>Leonardo</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4549,7 +4715,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>Repository smartstock-backend, protected main and develop, skeleton, README.</td>
 <td>6</td>
 <td>Lorena</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4571,7 +4737,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>docker-compose, Dockerfile and GitHub Actions build and tests.</td>
 <td>5</td>
 <td>Ruth</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4582,7 +4748,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>CrossContextRelations.cs: foreign keys from sale_items, purchase_items, stock_movements, sensors and alerts to products (done together with the 16 tables).</td>
 <td>6</td>
 <td>Lorena</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4593,7 +4759,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>Render (Docker) and Aiven MySQL, environment variables, CORS and health check.</td>
 <td>8</td>
 <td>Ruth</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4604,7 +4770,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>Change VITE_API_BASE_URL, regression of the main flows and release v1.1.0 of the frontend.</td>
 <td>8</td>
 <td>Leonardo</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4615,7 +4781,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>xUnit project with tests for R8, R11, R12, R13, R15, R16, R17, R20 and JSON names.</td>
 <td>6</td>
 <td>Geraldine</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4626,7 +4792,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>iot-simulator.mjs and the .http files of sensors and analytics.</td>
 <td>4</td>
 <td>Ruth</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4637,7 +4803,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>POST /api/sensores/vincular with the conflicts of rule R9.</td>
 <td>5</td>
 <td>Ruth</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4648,7 +4814,7 @@ y se agrupan como "Soporte técnico del sprint".
 <td>GET /api/dashboard aggregating sales, purchases, alerts and stock level.</td>
 <td>6</td>
 <td>Ruth</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 <tr>
 <td>3</td>
@@ -4659,14 +4825,21 @@ y se agrupan como "Soporte técnico del sprint".
 <td>GET /api/reportes with totals and movements of a period.</td>
 <td>5</td>
 <td>Ruth</td>
-<td>To Do</td>
+<td>Done</td>
 </tr>
 </tbody>
 </table>
 
-Nota. Elaboración propia
+</div>
+
+*Nota.* Elaboración propia
+
+<div style="height:16px"></div>
 
 #### 5.2.3.4.Development Evidence for Sprint Review
+
+<div style="height:8px"></div>
+
 
 Durante el Sprint 3 se implementaron los Web Services de SmartStock en
 ASP.NET Core 9 en el repositorio InventiaStock/smartstock-backend,
@@ -4690,11 +4863,11 @@ incluyen el identificador de tarea.
 De los commits listados, 34 pertenecen al repositorio smartstock-backend
 y 3 al repositorio smartstock-landing-page.
 
-**Tabla 49**
+**Tabla 48**
 
 *Commits relacionados con la implementación del Sprint 3*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Repository</th>
@@ -5011,13 +5184,18 @@ y 3 al repositorio smartstock-landing-page.
 </tbody>
 </table>
 
-Nota. Los 34 commits de smartstock-backend coinciden con la actividad
+*Nota.* Los 34 commits de smartstock-backend coinciden con la actividad
 
 del repositorio mostrada en la figura 240 (sin contar merges). Los 3
 commits de smartstock-landing-page pertenecen a otro repositorio.
 Elaboración propia.
 
+<div style="height:16px"></div>
+
 #### 5.2.3.5.Execution Evidence for Sprint Review
+
+<div style="height:8px"></div>
+
 
 En este sprint la Frontend Web Application (v1.1.0) quedó conectada a
 los Web Services reales: las vistas de IoT Device, Alerts & Restocking,
@@ -5035,11 +5213,11 @@ upc-pre-202620-1asi0730-8168-inventiastock-product-navigation-sprint-3.mp4
 Link en Microsoft Stream:
 <a href="https://upcedupe-my.sharepoint.com/%3Av%3A/g/personal/u20241f946_upc_edu_pe/IQBdzCqqjN2bRZw1igPd50NKAcr_uPD4Xa5YEMWKscZGjGA?e=OLh1PM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D" style="color:#2563eb">https://upcedupe-my.sharepoint.com/&#58;v&#58;/g/personal/u20241f946_upc_edu_pe/IQBdzCqqjN2bRZw1igPd50NKAcr_uPD4Xa5YEMWKscZGjGA?e=OLh1PM&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D</a>
 
-**Tabla 50**
+**Tabla 49**
 
 *Evidencia de ejecución por contexto e historia de usuario del Sprint 3*
 
-<table style="font-size:10pt;">
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Contexto</th>
@@ -5114,7 +5292,7 @@ Link en Microsoft Stream:
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 241**
 
@@ -5123,7 +5301,7 @@ Nota. Elaboración propia
 US27, US28)  
 <img src="../assets/chapter-5/figura_241.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 242**
 
@@ -5131,7 +5309,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_242.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 243**
 
@@ -5140,7 +5318,7 @@ Nota. Elaboración propia
 (US06, US07)  
 <img src="../assets/chapter-5/figura_243.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 244**
 
@@ -5148,7 +5326,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_244.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 245**
 
@@ -5157,7 +5335,7 @@ Nota. Elaboración propia
 US32)  
 <img src="../assets/chapter-5/figura_245.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 246**
 
@@ -5165,7 +5343,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_246.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 247**
 
@@ -5175,7 +5353,7 @@ compra, (c) compra recibida y (d)
 historia<img src="../assets/chapter-5/figura_247.png" style="max-height:6.6cm">l por fechas con una compra
 pendiente (US29, US30, US31)  
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 248**
 
@@ -5184,7 +5362,7 @@ Nota. Elaboración propia
 discrepancia del -50 % (R20) en Scalar y en la Web App, 12/11/2026
 <img src="../assets/chapter-5/figura_248.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 249**
 
@@ -5193,9 +5371,14 @@ Nota. Elaboración propia
 US25)  
 <img src="../assets/chapter-5/figura_249.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
+
+<div style="height:16px"></div>
 
 #### 5.2.3.6.Services Documentation Evidence for Sprint Review
+
+<div style="height:8px"></div>
+
 
 En el Sprint 3 el equipo implementó y documentó con OpenAPI las 30
 operaciones de los Web Services de SmartStock, que se visualizan
@@ -5211,11 +5394,13 @@ Accept-Language, sin mostrar el stack trace.
 - Contrato OpenAPI (JSON, 30 endpoints): <a href="https://smartstock-backend-kj6m.onrender.com/openapi/v1.json" style="color:#2563eb">https://smartstock-backend-kj6m.onrender.com/openapi/v1.json</a>
 - Commits de documentación: ver tabla 49 (sección 5.2.3.4)
 
-**Tabla 51**
+**Tabla 50**
 
 *Documentación de los endpoints de los Web Services del Sprint 3*
 
-<table style="font-size:8pt; word-break:break-word; table-layout:fixed; width:100%;">
+<div style="zoom:0.75;">
+
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Endpoint</th>
@@ -5499,13 +5684,15 @@ Accept-Language, sin mostrar el stack trace.
 </tbody>
 </table>
 
-Nota. Elaboración propia
+</div>
 
-**Tabla 52**
+*Nota.* Elaboración propia
+
+**Tabla 51**
 
 *Relación de endpoints*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Contexto</th>
@@ -5618,7 +5805,7 @@ Nota. Elaboración propia
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 250**
 
@@ -5626,7 +5813,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_250.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 251**
 
@@ -5634,7 +5821,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_251.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 252**
 
@@ -5642,7 +5829,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_252.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 253**
 
@@ -5650,7 +5837,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_253.png" style="max-height:6.6cm">  
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 254**
 
@@ -5658,7 +5845,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_254.png" style="max-height:6.6cm">  
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 255**
 
@@ -5666,7 +5853,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_255.png" style="max-height:6.6cm">  
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 256**
 
@@ -5674,7 +5861,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_256.png" style="max-height:6.6cm">  
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 257**
 
@@ -5682,7 +5869,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_257.png" style="max-height:6.6cm">  
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 258**
 
@@ -5690,7 +5877,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_258.png" style="max-height:6.6cm">  
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 259**
 
@@ -5698,7 +5885,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_259.png" style="max-height:6.6cm">  
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 260**
 
@@ -5706,7 +5893,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_260.png" style="max-height:6.6cm">  
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 261**
 
@@ -5714,7 +5901,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_261.png" style="max-height:6.6cm">  
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 262**
 
@@ -5722,7 +5909,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_262.png" style="max-height:6.6cm">  
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 263**
 
@@ -5730,7 +5917,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_263.png" style="max-height:6.6cm">  
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 264**
 
@@ -5738,7 +5925,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_264.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 265**
 
@@ -5746,7 +5933,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_265.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 266**
 
@@ -5754,7 +5941,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_266.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 267**
 
@@ -5762,7 +5949,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_267.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 268**
 
@@ -5770,7 +5957,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_268.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 269**
 
@@ -5778,7 +5965,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_269.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 270**
 
@@ -5786,7 +5973,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_270.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 271**
 
@@ -5794,7 +5981,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_271.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 272**
 
@@ -5802,7 +5989,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_272.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 273**
 
@@ -5810,7 +5997,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_273.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 274**
 
@@ -5818,7 +6005,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_274.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 275**
 
@@ -5826,7 +6013,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_275.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 276**
 
@@ -5834,7 +6021,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_276.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 277**
 
@@ -5842,7 +6029,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_277.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 278**
 
@@ -5850,7 +6037,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_278.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 279**
 
@@ -5858,9 +6045,14 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_279.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
+
+<div style="height:16px"></div>
 
 #### 5.2.3.7.Software Deployment Evidence for Sprint Review
+
+<div style="height:8px"></div>
+
 
 Durante el Sprint 3 el alcance de despliegue incluyó los Web Services,
 la base de datos y la nueva versión de la Frontend Web Application. Los
@@ -5884,11 +6076,11 @@ VITE_API_BASE_URL para que consuma la API desplegada y publicarla en
 GitHub Pages, disponible en
 <a href="https://inventiastock.github.io/smartstock-frontend/" style="color:#2563eb">https://inventiastock.github.io/smartstock-frontend/</a>
 
-**Tabla 53**
+**Tabla 52**
 
 *Evidencia de despliegue del Sprint 3*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Producto</th>
@@ -5921,7 +6113,7 @@ GitHub Pages, disponible en
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 280**
 
@@ -5929,7 +6121,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_280.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 281**
 
@@ -5937,7 +6129,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_281.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 282**
 
@@ -5946,7 +6138,7 @@ Nota. Elaboración propia
 Framework Core  
 <img src="../assets/chapter-5/figura_282.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 283**
 
@@ -5954,7 +6146,7 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_283.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Figura 284**
 
@@ -5962,9 +6154,14 @@ Nota. Elaboración propia
 
 <img src="../assets/chapter-5/figura_284.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
+
+<div style="height:16px"></div>
 
 #### 5.2.3.8.Team Collaboration Insights during Sprint
+
+<div style="height:8px"></div>
+
 
 Durante el Sprint 3, el equipo organizó la implementación según los
 aspectos definidos en la sección 5.2.3.2. Cada integrante trabajó sobre
@@ -5974,11 +6171,11 @@ Conventional Commits.
 
 El flujo de trabajo seguido se resume en la siguiente tabla:
 
-**Tabla 54**
+**Tabla 53**
 
 *Flujo de ramas de GitFlow seguido en el Sprint 3*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Rama</th>
@@ -6019,7 +6216,7 @@ El flujo de trabajo seguido se resume en la siguiente tabla:
 </tbody>
 </table>
 
-Nota. Elaboración propia.
+*Nota.* Elaboración propia.
 
 Los mensajes de commit siguen Conventional Commits (feat, fix, docs,
 refactor, test, chore, ci), en inglés y en minúsculas, con el contexto
@@ -6041,7 +6238,7 @@ corrigió el correo de Git configurado en cada equipo.
 
 <img src="../assets/chapter-5/figura_285.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia.
+*Nota.* Elaboración propia.
 
 **Figura 286**
 
@@ -6051,7 +6248,7 @@ Nota. Elaboración propia.
 
 <img src="../assets/chapter-5/figura_286.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia.
+*Nota.* Elaboración propia.
 
 **Historial de ramas de los repositorios**
 
@@ -6067,50 +6264,99 @@ el envío de mensajes de WhatsApp con Twilio (#16).
 
 <img src="../assets/chapter-5/figura_287.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia.
+*Nota.* Elaboración propia.
+
+<div style="height:16px"></div>
 
 ### 5.2.4. Sprint 4
 
+<div style="height:8px"></div>
+
+
+<div style="height:16px"></div>
+
 #### 5.2.4.1. Sprint Planning 4
+
+<div style="height:8px"></div>
+
+
+<div style="height:16px"></div>
 
 #### 5.2.4.2. Aspect Leaders and Collaborators
 
+<div style="height:8px"></div>
+
+
+<div style="height:16px"></div>
+
 #### 5.2.4.3. Sprint Backlog 4
+
+<div style="height:8px"></div>
+
+
+<div style="height:16px"></div>
 
 #### 5.2.4.4. Development Evidence for Sprint Review
 
+<div style="height:8px"></div>
+
+
+<div style="height:16px"></div>
+
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
-**Figura 293**
+<div style="height:8px"></div>
 
-*Prueba de aceptación del registro de una cuenta (201)*
 
-<img src="../assets/chapter-5/figura2932.png" style="max-height:6.6cm">
-
-*Nota.* Elaboración propia.
+<div style="height:16px"></div>
 
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
+<div style="height:8px"></div>
+
+
+<div style="height:16px"></div>
+
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+<div style="height:8px"></div>
 
 
 **Tabla 61**
 
 *Evidencia de despliegue del Sprint 4*
 
-| **Producto** | **Repositorio** | **URL desplegada** | **Versión** | **Estado** |
-| --- | --- | --- | --- | --- |
-| Web Services (ASP.NET Core) | https://github.com/InventiaStock/smartstock-backend | https://smartstock-backend-kj6m.onrender.com | v1.1.0 | Desplegado (Live en Render, con autenticación) |
-| Web Application | https://github.com/InventiaStock/smartstock-frontend | https://inventiastock.github.io/smartstock-frontend/ | v1.2.0 | Desplegado |
-| Landing Page | https://github.com/InventiaStock/smartstock-landing-page | https://inventiastock.github.io/smartstock-landing-page/ | v1.2.0 | Desplegado |
+<table style="width:100%; word-break:break-word;">
+<tbody>
+<tr><th>Producto</th><th>Repositorio</th><th>URL desplegada</th><th>Versión</th><th>Estado</th></tr>
+<tr><td>Web Services (ASP.NET Core)</td><td><a href="https://github.com/InventiaStock/smartstock-backend" style="color:#2563eb">https://github.com/InventiaStock/smartstock-backend</a></td><td><a href="https://smartstock-backend-kj6m.onrender.com" style="color:#2563eb">https://smartstock-backend-kj6m.onrender.com</a></td><td>v1.1.0</td><td>Desplegado (Live en Render, con autenticación)</td></tr>
+<tr><td>Web Application</td><td><a href="https://github.com/InventiaStock/smartstock-frontend" style="color:#2563eb">https://github.com/InventiaStock/smartstock-frontend</a></td><td><a href="https://inventiastock.github.io/smartstock-frontend/" style="color:#2563eb">https://inventiastock.github.io/smartstock-frontend/</a></td><td>v1.2.0</td><td>Desplegado</td></tr>
+<tr><td>Landing Page</td><td><a href="https://github.com/InventiaStock/smartstock-landing-page" style="color:#2563eb">https://github.com/InventiaStock/smartstock-landing-page</a></td><td><a href="https://inventiastock.github.io/smartstock-landing-page/" style="color:#2563eb">https://inventiastock.github.io/smartstock-landing-page/</a></td><td>v1.2.0</td><td>Desplegado</td></tr>
+</tbody>
+</table>
 
 *Nota.* Elaboración propia.
 
+<div style="height:16px"></div>
+
 #### 5.2.4.8. Team Collaboration Insights during Sprint
+
+<div style="height:8px"></div>
+
+
+<div style="height:16px"></div>
 
 ## 5.3. Validation Interviews
 
+<div style="height:8px"></div>
+
+
+<div style="height:16px"></div>
+
 ### 5.3.1. Diseño de Entrevistas
+
+<div style="height:8px"></div>
+
 
 Las entrevistas de validación evaluarán la comprensión y la facilidad de
 uso del Landing Page y de la Web Application de SmartStock con
@@ -6131,9 +6377,11 @@ aproximadamente 5 a 6 minutos y se edita en un fragmento de 3 a 5
 minutos por entrevista, que se integra en el video único de entrevistas
 de validación.
 
-Elementos de la sesión de validación
+**Tabla 63**
 
-<table>
+*Elementos de la sesión de validación*
+
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Elemento</th>
@@ -6163,7 +6411,7 @@ datos ficticios para evitar registrar información sensible. Se aplicará
 únicamente la guía correspondiente al segmento del participante.
 
 **Estructura de la sesión**
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Fase</th>
@@ -6207,7 +6455,7 @@ Se mostrará primero el Landing Page y se indicará: «Le voy a mostrar
 nuestra página como si estuviera buscando una herramienta para su
 minimarket. Cuénteme qué le llama la atención o qué no entiende.»
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Sección del Landing Page</th>
@@ -6238,7 +6486,7 @@ Se indicará: «Ahora le mostraré la aplicación. Iré presentando una
 pantalla a la vez y le pediré que me diga qué opción elegiría y qué
 espera que pase. Si prefiere manejarla usted, con gusto.»
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>N.°</th>
@@ -6301,7 +6549,7 @@ Se mostrará primero el Landing Page y se indicará: «Le voy a mostrar
 nuestra página como si estuviera buscando una herramienta para su
 bodega. Cuénteme qué le llama la atención o qué no entiende.»
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Sección del Landing Page</th>
@@ -6332,7 +6580,7 @@ Se indicará: «Ahora le mostraré la aplicación. Iré presentando una
 pantalla a la vez y le pediré que me diga qué opción elegiría y qué
 espera que pase. Si prefiere manejarla usted, con gusto.»
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>N.°</th>
@@ -6397,11 +6645,16 @@ de 3 a 5 minutos con el título del entrevistado, su segmento y la fecha.
 Las reacciones, las dificultades y la ayuda brindada serán la base de la
 evaluación según heurísticas (5.3.3).
 
+<div style="height:16px"></div>
+
 ### 5.3.2. Registro de Entrevistas.
+
+<div style="height:8px"></div>
+
 
 Video de entrevistas de validación del Sprint 4:
 
-[Ver video de entrevistas en Microsoft Stream](https://upcedupe-my.sharepoint.com/:v:/g/personal/u20241f205_upc_edu_pe/IQCgg2G2sb-MQozROaTomVT9AXoo4tV9hiD4p7T092DwV8w?e=XVVBI1&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+<a href="https://upcedupe-my.sharepoint.com/%3Av%3A/g/personal/u20241f205_upc_edu_pe/IQCgg2G2sb-MQozROaTomVT9AXoo4tV9hiD4p7T092DwV8w?e=XVVBI1&amp;nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D" style="color:#2563eb">https://upcedupe-my.sharepoint.com/&amp;#58;v&amp;#58;/g/personal/u20241f205_upc_edu_pe/IQCgg2G2sb-MQozROaTomVT9AXoo4tV9hiD4p7T092DwV8w?e=XVVBI1&amp;nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D</a>
 
 Entrevista 01: 00:00 - 07:41
 
@@ -6420,7 +6673,7 @@ Entrevista 06: 39:48 - 47:20
 *Video de entrevistas de validación a propietarios y administradores de minimarkets y bodegas de barrio*
 <img src="../assets/chapter-5/figura_288.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Primer Segmento Objetivo (Propietarios y administradores de**
 
@@ -6431,7 +6684,7 @@ minimarkets)
 *Registro de la entrevista 1 a propietarios y administradores de*
 
 minimarkets
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Screenshot:</th>
@@ -6464,14 +6717,14 @@ minimarkets
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Tabla 65**
 
 *Registro de la entrevista 2 a propietarios y administradores de*
 
 minimarkets
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Screenshot:</th>
@@ -6504,14 +6757,14 @@ minimarkets
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Tabla 66**
 
 *Registro de la entrevista 3 a propietarios y administradores de*
 
 minimarkets
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Screenshot:</th>
@@ -6544,7 +6797,7 @@ minimarkets
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Segundo Segmento Objetivo (Propietarios y administradores de bodegas**
 
@@ -6555,7 +6808,7 @@ de barrio)
 *Registro de la entrevista 1 a propietarios y administradores de bodegas*
 
 de barrio
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Screenshot:</th>
@@ -6588,14 +6841,14 @@ de barrio
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Tabla 68**
 
 *Registro de la entrevista 2 a propietarios y administradores de bodegas*
 
 de barrio
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Screenshot:</th>
@@ -6628,13 +6881,13 @@ de barrio
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Tabla 69**
 
 *Registro de la entrevista 3 a propietarios y administradores de bodegas de barrio*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Screenshot:</th>
@@ -6667,7 +6920,7 @@ Nota. Elaboración propia
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Análisis de entrevistas de validación**
 
@@ -6689,7 +6942,7 @@ Se identificaron dificultades específicas durante la demostración. José manif
 
 *Hallazgos de las entrevistas de validación a propietarios y administradores de minimarkets*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Aspecto evaluado</th>
@@ -6734,7 +6987,7 @@ Se identificaron dificultades específicas durante la demostración. José manif
 </tbody>
 </table>
 
-Nota. Elaboración propia a partir de las respuestas de validación. Las frecuencias registran menciones explícitas; la ausencia de una mención no implica una opinión contraria. La respuesta de José sobre el precio no permitió identificar con claridad una tarifa mensual comparable.
+*Nota.* Elaboración propia a partir de las respuestas de validación. Las frecuencias registran menciones explícitas; la ausencia de una mención no implica una opinión contraria. La respuesta de José sobre el precio no permitió identificar con claridad una tarifa mensual comparable.
 
 En conclusión, los resultados de este segmento muestran una comprensión compartida de la finalidad de SmartStock y una valoración favorable de las alertas de reposición. No obstante, la aceptación general no elimina las dificultades específicas encontradas. Se recomienda explicar los estados de los sensores con lenguaje sencillo, mostrar de forma más clara la secuencia de compras y evaluar la incorporación de códigos de barras. Las referencias de precio presentan diferencias, por lo que no permiten establecer una tarifa única aceptada por el segmento.
 
@@ -6754,7 +7007,7 @@ Lincoln eligió el plan Inicial para aprender a usar la herramienta. Ruth descri
 
 *Hallazgos de las entrevistas de validación a propietarios y administradores de bodegas de barrio*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Aspecto evaluado</th>
@@ -6799,7 +7052,7 @@ Lincoln eligió el plan Inicial para aprender a usar la herramienta. Ruth descri
 </tbody>
 </table>
 
-Nota. Elaboración propia a partir de los registros del segmento. Las frecuencias contabilizan las menciones explícitas documentadas.
+*Nota.* Elaboración propia a partir de los registros del segmento. Las frecuencias contabilizan las menciones explícitas documentadas.
 
 Los tres participantes reconocieron la utilidad de SmartStock para controlar sus existencias y pidieron más información sobre los sensores. Se recomienda explicar con ejemplos cómo instalarlos, cuánto cuestan y qué hacer si dejan de funcionar. También conviene mantener visible el acceso al registro de compras desde las alertas.
 
@@ -6811,7 +7064,12 @@ Las mejoras prioritarias son explicar los estados y el funcionamiento de los dis
 
 Estos hallazgos sirven como insumo para la evaluación de usabilidad y las propuestas de mejora de la interfaz. Las opiniones favorables expresadas durante una demostración guiada no permiten afirmar, por sí solas, que todos los participantes puedan completar las tareas sin ayuda.
 
+<div style="height:16px"></div>
+
 ### 5.3.3. Evaluaciones según heurísticas
+
+<div style="height:8px"></div>
+
 
 **Site o app a evaluar**
 
@@ -6857,11 +7115,11 @@ tareas:
 Los errores serán puntuados tomando en cuenta la siguiente escala de
 severidad:
 
-**Tabla 62**
+**Tabla 72**
 
 *Escala de severidad de los problemas de usabilidad*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>Nivel</th>
@@ -6886,15 +7144,15 @@ severidad:
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Resumen en una tabla**
 
-**Tabla 63**
+**Tabla 73**
 
 *Resumen de los problemas de usabilidad identificados*
 
-<table>
+<table style="width:100%; word-break:break-word;">
 <tbody>
 <tr>
 <th>\#</th>
@@ -6935,7 +7193,7 @@ Nota. Elaboración propia
 </tbody>
 </table>
 
-Nota. Elaboración propia
+*Nota.* Elaboración propia
 
 **Descripción de problemas**
 
@@ -6968,7 +7226,7 @@ y Disponible)
 
 <img src="../assets/chapter-5/figura_289.png" style="max-height:6.6cm">
 
-Nota. Captura de la entrevista a José Martín Montañez (inicio 00:05). Elaboración propia.
+*Nota.* Captura de la entrevista a José Martín Montañez (inicio 00:05). Elaboración propia.
 
 **Recomendación:**
 
@@ -7000,7 +7258,7 @@ de registrar y la de consultar una venta no se diferencian con claridad.
 
 <img src="../assets/chapter-5/figura_290.png" style="max-height:6.6cm">
 
-Nota. Captura de la entrevista a Cristopher Benavides (inicio 07:47). Elaboración propia.
+*Nota.* Captura de la entrevista a Cristopher Benavides (inicio 07:47). Elaboración propia.
 
 **Recomendación:**
 
@@ -7030,7 +7288,7 @@ encontrar para el usuario.
 
 <img src="../assets/chapter-5/figura_291.png" style="max-height:6.6cm">
 
-Nota. Captura de la entrevista a Ruth Osorio (inicio 27:13). Elaboración propia.
+*Nota.* Captura de la entrevista a Ruth Osorio (inicio 27:13). Elaboración propia.
 
 **Recomendación:**
 
@@ -7058,7 +7316,7 @@ participante, pero afecta a una tarea que el negocio repite a diario.
 
 <img src="../assets/chapter-5/figura_292.png" style="max-height:6.6cm">
 
-Nota. Captura de la entrevista a José Martín Montañez (inicio 00:05). Elaboración propia.
+*Nota.* Captura de la entrevista a José Martín Montañez (inicio 00:05). Elaboración propia.
 
 **Recomendación:**
 
@@ -7087,7 +7345,7 @@ atajo hacia la compra no fue evidente durante la demostración.
 
 <img src="../assets/chapter-5/figura_293.png" style="max-height:6.6cm">
 
-Nota. Captura de la entrevista a Lincoln Bruno (inicio 20:41). Elaboración propia.
+*Nota.* Captura de la entrevista a Lincoln Bruno (inicio 20:41). Elaboración propia.
 
 **Recomendación:**
 
@@ -7104,7 +7362,12 @@ tipo. La Landing Page y la aplicación incorporan atributos ARIA como
 parte de la mejora continua M11, y se recomienda validarlos con un
 lector de pantalla en el siguiente sprint.
 
+<div style="height:16px"></div>
+
 ## 5.4. Video About-the-Product
+
+<div style="height:8px"></div>
+
 
 En esta sección se presenta el video About-the-Product de SmartStock, dirigido a los visitantes de la Landing Page y a los usuarios de la aplicación: propietarios y administradores de minimarkets y bodegas de barrio. El video resume la propuesta de valor del sistema, que permite controlar el inventario comparando el stock registrado con el stock físico medido por sensores IoT, y muestra escenas de interacción con la Web App, como el panel, el registro de compras y ventas, la comparación de inventario y las alertas de stock bajo. Además, el video incorpora un testimonio real obtenido durante el proceso de validación, que permite conocer la opinión de un usuario sobre la solución propuesta. 
 
@@ -7114,7 +7377,7 @@ En esta sección se presenta el video About-the-Product de SmartStock, dirigido 
 
 <img src="../assets/chapter-5/aboutheproduct.png" style="max-height:6.6cm">
 
-Nota. Elaboración propia.
+*Nota.* Elaboración propia.
 
 **Nombre del archivo:**
 
@@ -7125,8 +7388,10 @@ upc-pre-202620-1asi0730-8168-inventiastock-about-the-product-sprint-4.mp4
 
 **Video About-the-Product (Microsoft Stream):**
 
-<a href="https://upcedupe-my.sharepoint.com/%3Av%3A/g/personal/u20241f205_upc_edu_pe/IQDnslfOPwu5TLKxb4RbAQ89AWxWh0CxOasoS4o1gxRZkc4?e=DhrVFH">https://upcedupe-my.sharepoint.com/&#58;v&#58;/g/personal/u20241f205_upc_edu_pe/IQDnslfOPwu5TLKxb4RbAQ89AWxWh0CxOasoS4o1gxRZkc4?e=DhrVFH</a>
+<a href="https://upcedupe-my.sharepoint.com/%3Av%3A/g/personal/u20241f205_upc_edu_pe/IQDnslfOPwu5TLKxb4RbAQ89AWxWh0CxOasoS4o1gxRZkc4?e=DhrVFH" style="color:#2563eb">https://upcedupe-my.sharepoint.com/&#58;v&#58;/g/personal/u20241f205_upc_edu_pe/IQDnslfOPwu5TLKxb4RbAQ89AWxWh0CxOasoS4o1gxRZkc4?e=DhrVFH</a>
 
 **Video About-the-Product (YouTube):**
 
-https://youtu.be/29-uqeuxnIY
+<a href="https://youtu.be/29-uqeuxnIY" style="color:#2563eb">https://youtu.be/29-uqeuxnIY</a>
+
+</div>

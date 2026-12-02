@@ -1,6 +1,18 @@
+<div style="zoom:0.6;">
+
+<div style="height:16px"></div>
+
 # Conclusiones
 
+<div style="height:8px"></div>
+
+
+<div style="height:16px"></div>
+
 **Sprint 1 – Landing Page y documentación del proyecto**
+
+<div style="height:8px"></div>
+
 
 - **Sobre el análisis del problema y la investigación del usuario:** Se concluye que el análisis realizado sobre propietarios y administradores de minimarkets y bodegas de barrio permitió identificar problemas recurrentes relacionados con el control manual del inventario, las diferencias entre el stock registrado y las existencias físicas, la detección tardía de productos con bajo stock y el tiempo invertido en verificaciones manuales. Esta etapa permitió comprender las necesidades de ambos segmentos y orientar la propuesta de SmartStock hacia una gestión de inventario más automatizada mediante tecnologías web e IoT.
 
@@ -12,7 +24,12 @@
 
 - **Sobre la gestión y colaboración del equipo:** El uso de Trello, GitHub, GitFlow y Conventional Commits permitió organizar las tareas del Sprint, mantener un control de los cambios realizados y registrar la participación de los integrantes del equipo. La utilización de ramas feature, develop y main permitió mantener un flujo de trabajo estructurado y evidenciar los aportes realizados durante el desarrollo del Landing Page.
 
+<div style="height:16px"></div>
+
 **Sprint 2 – Frontend Web Application**
+
+<div style="height:8px"></div>
+
 
 - **Sobre la implementación del frontend y el cumplimiento del objetivo del sprint:** Se concluye que el equipo logró entregar la primera versión navegable y desplegada de la Frontend Web Application de SmartStock, desarrollada en Vue 3 en el repositorio InventiaStock/smartstock-frontend. Las 23 User Stories del Product Backlog que no corresponden al Landing Page (84 Story Points) se implementaron en seis bounded contexts: IAM, IoT Device, Alerts & Restocking, Product Catalog, Inventory Monitoring y Analytics & Reporting. De este modo, un usuario puede registrarse, iniciar sesión, registrar productos, proveedores, compras y ventas, y consultar su stock, sus alertas, el dashboard y los reportes.
 
@@ -24,7 +41,12 @@
 
 - **Sobre la gestión y colaboración del equipo:** La aplicación de GitFlow y Conventional Commits se consolidó durante el Sprint 2: cada tarea se trabajó en una rama corta `feature/<contexto>-<tarea>` creada desde develop, integrada mediante pull request revisado por otro integrante y con merge commit, sin commits directos en main ni en develop. La asignación de un integrante líder por contexto, junto con el uso de Trello, el Sprint Backlog y las vistas Contributors, Pulse y Network graph de GitHub, permitió distribuir la carga de trabajo y evidenciar el aporte de cada miembro. Como aspecto a mejorar, el uso de un correo de git mal configurado impidió que algunos commits se atribuyeran a su autor, situación que ya fue corregida.
 
+<div style="height:16px"></div>
+
 **Sprint 3 – Web Services**
+
+<div style="height:8px"></div>
+
 
 - **Sobre la arquitectura del backend:** Se concluye que el backend de SmartStock, desarrollado en ASP.NET Core 9 como monolito modular con 6 bounded contexts, permitió organizar de forma clara las responsabilidades del sistema (catálogo, stock, compras, ventas, sensores IoT, alertas y reportes), y facilitó su mantenimiento y evolución en los siguientes sprints.
 
@@ -38,11 +60,27 @@
 
 - **Sobre el trabajo en equipo y el control de versiones:** El uso de GitFlow, Conventional Commits, pull requests e integración continua permitió mantener un historial ordenado y trazable del desarrollo.
 
+<div style="height:16px"></div>
+
 **Sprint 4 – Autenticación e integración final**
 
-El backend incorporó el registro, el inicio de sesión y la recuperación de contraseña. Antes de publicar la Web Application, en las pruebas del frontend local contra la API publicada en Render se verificaron el registro, el acceso al panel, la recepción del correo en Mailtrap, el cambio de contraseña y el ingreso con la nueva clave. Después, la Web Application se publicó como versión 1.2.0. La integración de estos flujos reduce la dependencia del acceso de demostración en la aplicación web.
+<div style="height:8px"></div>
+
+
+- **Sobre la autenticación de usuarios:** El backend incorporó el registro, el inicio de sesión y la recuperación de contraseña, que permiten identificar al usuario y su negocio en las solicitudes a la API.
+
+- **Sobre la verificación de los flujos:** Antes de publicar la Web Application, en las pruebas del frontend local contra la API publicada en Render se verificaron el registro, el acceso al panel, la recepción del correo en Mailtrap, el cambio de contraseña y el ingreso con la nueva clave.
+
+- **Sobre el despliegue de la Web Application:** Después de esas pruebas, la Web Application se publicó como versión 1.2.0.
+
+- **Sobre la integración final:** La integración de estos flujos reduce la dependencia del acceso de demostración en la aplicación web.
+
+<div style="height:16px"></div>
 
 **Contraste con Lean UX**
+
+<div style="height:8px"></div>
+
 
 Problema y supuestos. Los seis registros de validación muestran que los participantes asociaron SmartStock con el control del inventario. En las bodegas, los tres participantes solicitaron más información sobre los sensores. Los resultados respaldan la pertinencia del problema de inventario y la necesidad de explicar la instalación, el funcionamiento y la respuesta ante fallos de los dispositivos.
 
@@ -50,7 +88,12 @@ Hipótesis y criterios de éxito. Los tres participantes de minimarkets declarar
 
 Implicaciones para el producto. En la evaluación de usabilidad destacaron la interpretación de los estados de los sensores y la dificultad para distinguir el registro de ventas de la opción Comprobante. Las siguientes pruebas deben observar si los usuarios interpretan una alerta, encuentran la acción correcta y registran una compra o una venta sin asistencia.
 
+<div style="height:16px"></div>
+
 **Recomendaciones**
+
+<div style="height:8px"></div>
+
 
 - **Sobre la continuidad de la integración frontend y backend:** Se recomienda continuar verificando la integración entre la aplicación web y los RESTful Web Services, asegurando que las operaciones de consulta, registro, edición y actualización funcionen correctamente. También es importante comprobar el manejo de errores, las respuestas HTTP y la consistencia de los datos intercambiados entre ambos componentes.
 
@@ -71,4 +114,10 @@ Implicaciones para el producto. En la evaluación de usabilidad destacaron la in
 - **Sobre la escalabilidad y mantenimiento del proyecto:** Finalmente, se recomienda mantener la arquitectura modular y las convenciones de desarrollo utilizadas durante los sprints, documentando las modificaciones realizadas y manteniendo actualizados los servicios web. Esto permitirá incorporar nuevas funcionalidades, mejorar los módulos existentes y facilitar el mantenimiento de SmartStock sin afectar los componentes previamente implementados.
 
 
+<div style="height:16px"></div>
+
 ## Video About-the-Team
+
+<div style="height:8px"></div>
+
+</div>

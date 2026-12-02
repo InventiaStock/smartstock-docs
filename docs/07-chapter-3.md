@@ -1260,7 +1260,7 @@ presenta a continuación la captura del tablero utilizado en Trello y el
 enlace de acceso correspondiente.
 
 **Enlace del Product Backlog en Trello:**
-PENDIENTE POR CORREGIR
+<a href="https://trello.com/b/YTTFR1Pe/enlace-del-product-backlog-en-trello" style="color:#2563eb">https://trello.com/b/YTTFR1Pe/enlace-del-product-backlog-en-trello</a>
 
 **Figura 16**
 
