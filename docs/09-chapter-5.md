@@ -6081,9 +6081,30 @@ Nota. Elaboración propia.
 
 #### 5.2.4.5. Execution Evidence for Sprint Review
 
+**Figura 293**
+
+*Prueba de aceptación del registro de una cuenta (201)*
+
+<img src="../assets/chapter-5/figura2932.png" style="max-height:6.6cm">
+
+*Nota.* Elaboración propia.
+
 #### 5.2.4.6. Services Documentation Evidence for Sprint Review
 
 #### 5.2.4.7. Software Deployment Evidence for Sprint Review
+
+
+**Tabla 61**
+
+*Evidencia de despliegue del Sprint 4*
+
+| **Producto** | **Repositorio** | **URL desplegada** | **Versión** | **Estado** |
+| --- | --- | --- | --- | --- |
+| Web Services (ASP.NET Core) | https://github.com/InventiaStock/smartstock-backend | https://smartstock-backend-kj6m.onrender.com | v1.1.0 | Desplegado (Live en Render, con autenticación) |
+| Web Application | https://github.com/InventiaStock/smartstock-frontend | https://inventiastock.github.io/smartstock-frontend/ | v1.2.0 | Desplegado |
+| Landing Page | https://github.com/InventiaStock/smartstock-landing-page | https://inventiastock.github.io/smartstock-landing-page/ | v1.2.0 | Desplegado |
+
+*Nota.* Elaboración propia.
 
 #### 5.2.4.8. Team Collaboration Insights during Sprint
 
@@ -7085,35 +7106,27 @@ lector de pantalla en el siguiente sprint.
 
 ## 5.4. Video About-the-Product
 
-En esta sección se presenta el video About-the-Product de SmartStock,
-dirigido a los visitantes de la Landing Page y a los usuarios de la
-aplicación: propietarios y administradores de minimarkets y bodegas de
-barrio. El video resume la propuesta de valor del sistema, que permite
-controlar el inventario comparando el stock registrado con el stock
-físico medido por sensores IoT, y muestra escenas de interacción con la
-Web App, como el panel, el registro de compras y ventas, la comparación
-de inventario y las alertas de stock bajo. Además, incluye la opinión de
-usuarios de ambos segmentos que participaron en las entrevistas de
-validación.
+En esta sección se presenta el video About-the-Product de SmartStock, dirigido a los visitantes de la Landing Page y a los usuarios de la aplicación: propietarios y administradores de minimarkets y bodegas de barrio. El video resume la propuesta de valor del sistema, que permite controlar el inventario comparando el stock registrado con el stock físico medido por sensores IoT, y muestra escenas de interacción con la Web App, como el panel, el registro de compras y ventas, la comparación de inventario y las alertas de stock bajo. Además, el video incorpora un testimonio real obtenido durante el proceso de validación, que permite conocer la opinión de un usuario sobre la solución propuesta. 
 
-**Figura 294**
+**Figura 322**
 
-*Captura del video About-the-Product de SmartStock (2:56)*
+*Captura del video About-the-Product de SmartStock (3:45)*
 
-<img src="../assets/chapter-5/figura_294.png" style="max-height:6.6cm">
+<img src="../assets/chapter-5/aboutheproduct.png" style="max-height:6.6cm">
 
 Nota. Elaboración propia.
 
 **Nombre del archivo:**
 
-upc-pre-202620-1asi0730-8168-inventiastock-about-the-product-sprint-3.mp4
+upc-pre-202620-1asi0730-8168-inventiastock-about-the-product-sprint-4.mp4
 
-**Duración:** 2:56
+**Duración:** 3:45
+
 
 **Video About-the-Product (Microsoft Stream):**
 
-<a href="https://upcedupe-my.sharepoint.com/%3Av%3A/g/personal/u20241f205_upc_edu_pe/IQDt74urtMRpQq5e6TGbpgsGAXq2FqEG-uEW2QSq1XAW85Y?e=U39l7V&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D" style="color:#2563eb">https://upcedupe-my.sharepoint.com/&#58;v&#58;/g/personal/u20241f205_upc_edu_pe/IQDt74urtMRpQq5e6TGbpgsGAXq2FqEG-uEW2QSq1XAW85Y?e=U39l7V&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D</a>
+<a href="https://upcedupe-my.sharepoint.com/%3Av%3A/g/personal/u20241f205_upc_edu_pe/IQDnslfOPwu5TLKxb4RbAQ89AWxWh0CxOasoS4o1gxRZkc4?e=DhrVFH">https://upcedupe-my.sharepoint.com/&#58;v&#58;/g/personal/u20241f205_upc_edu_pe/IQDnslfOPwu5TLKxb4RbAQ89AWxWh0CxOasoS4o1gxRZkc4?e=DhrVFH</a>
 
 **Video About-the-Product (YouTube):**
 
-<a href="https://youtu.be/SkEUuXnyouY" style="color:#2563eb">https://youtu.be/SkEUuXnyouY</a>
+https://youtu.be/29-uqeuxnIY
