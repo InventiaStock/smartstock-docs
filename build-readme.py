@@ -1,7 +1,9 @@
 #!/usr/bin/env python3
-# Genera README.md: une docs/, indice sin azul/subrayado, saltos solo en secciones mayores.
+# Genera README.md: une docs/, indice sin azul/subrayado (letra reducida, niveles por numeracion), saltos solo en secciones mayores.
 # Uso (en la raiz del repo):  python build-readme.py
 import re, os
+import utils.transport
+import utils.session
 DOCS='docs'
 seq=['00-cover.md','01-logs.md','02-collaboration-insights.md','04-outcome.md',
      '05-chapter-1.md','06-chapter-2.md','07-chapter-3.md','08-chapter-4.md',
@@ -24,13 +26,23 @@ docs={fn:open(os.path.join(DOCS,fn),encoding='utf-8').read().strip().replace('..
 body='\n\n'.join(docs.values())
 
 seen={}; toc=['## Tabla de contenidos\n']
+TOP=re.compile(r'^(Capítulo\b|Student Outcome|Conclusiones|Video About-the-Team|Bibliografía|Anexos)',re.I)
+def level_of(txt,orig):
+    # Capítulos y secciones sueltas siempre en el nivel 1; las numeradas según su número (1.1 -> 2, 5.2.4.1 -> 4)
+    if TOP.match(txt): return 1
+    m=re.match(r'^(\d+(?:\.\d+)*)\.?',txt)
+    if m: return min(len(m.group(1).split('.')),4)
+    return orig
 for line in body.split('\n'):
     m=re.match(r'^(#{1,4})\s+(.+)', line)
     if not m: continue
     txt=m.group(2).strip()
     if re.match(r'tabla de contenido', txt, re.I): continue
-    toc.append('  '*(len(m.group(1))-1)+f'- <a href="#{anchor(txt,seen)}" style="{ST}">{txt}</a>')
-toc_md='\n'.join(toc)
+    anc=anchor(txt,seen)
+    clean=re.sub(r'\*+','',txt).strip()
+    lv=level_of(clean,len(m.group(1)))
+    toc.append('  '*(lv-1)+f'- <a href="#{anc}" style="{ST}">{clean}</a>')
+toc_md='<div style="zoom:0.6;">\n\n'+'\n'.join(toc)+'\n\n</div>'
 
 out=STYLE
 for fn in seq:

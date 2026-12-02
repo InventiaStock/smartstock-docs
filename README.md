@@ -314,40 +314,58 @@ A continuación, se detallan las actividades realizadas en cada entrega,
 la participación de los integrantes del equipo y las evidencias
 correspondientes.
 
+<div style="page-break-inside:avoid;">
+
 **AV1:**
 
 Durante la primera entrega (AV1), se registran las actividades iniciales de colaboración del equipo, evidenciando la organización, coordinación y participación de los integrantes en el desarrollo del proyecto.
 
-<img src="assets/cover/collab_img_001.png" style="max-height:16cm">
+<img src="assets/cover/collab_img_001.png" style="max-height:11cm">
 
-<img src="assets/cover/collab_img_002.png" style="max-height:16cm">
+<img src="assets/cover/collab_img_002.png" style="max-height:11cm">
+
+</div>
+
+<div style="page-break-inside:avoid;">
 
 **TB1**
 
 En esta etapa (TB1), se presentan las evidencias del trabajo colaborativo realizado por los integrantes, reflejando la continuidad de las actividades y la coordinación para cumplir con los objetivos
 establecidos.
 
-<img src="assets/cover/collab_img_003.png" style="max-height:13cm">
+<img src="assets/cover/collab_img_003.png" style="max-height:11cm">
+
+</div>
+
+<div style="page-break-inside:avoid;">
 
 **AV2**
 
 Durante la segunda entrega (AV2), se evidencia la continuidad del trabajo en equipo, la participación de los integrantes y el avance de las actividades correspondientes al desarrollo del proyecto SmartStock.
 
-<img src="assets/cover/collab_img_004.png" style="max-height:16cm">
+<img src="assets/cover/collab_img_004.png" style="max-height:11cm">
 
-<img src="assets/cover/collab_img_005.png" style="max-height:16cm">
+<img src="assets/cover/collab_img_005.png" style="max-height:8cm">
+
+</div>
+
+<div style="page-break-inside:avoid;">
 
 **TB2**
 
 Durante la entrega final (TB2), el trabajo colaborativo del equipo se centra en la autenticación de SmartStock (Sprint 4), las entrevistas de validación, los videos del proyecto y la versión final del informe. A continuación, se presentan las evidencias de colaboración registradas en los repositorios del equipo.
 
-<img src="assets/cover/collab_img_006.png" style="max-height:16cm">
+<img src="assets/cover/collab_img_006.png" style="max-height:11cm">
 
-<img src="assets/cover/collab_img_007.png" style="max-height:9cm">
+<img src="assets/cover/collab_img_007.png" style="max-height:7cm">
+
+</div>
 
 </div>
 
 <div style="page-break-before:always"></div>
+
+<div style="zoom:0.6;">
 
 ## Tabla de contenidos
 
@@ -364,7 +382,7 @@ Durante la entrega final (TB2), el trabajo colaborativo del equipo se centra en 
       - <a href="#1223-lean-ux-hypothesis-statements" style="color:#111;text-decoration:none">1.2.2.3. Lean UX Hypothesis Statements</a>
       - <a href="#1224-lean-ux-canvas" style="color:#111;text-decoration:none">1.2.2.4. Lean UX Canvas</a>
   - <a href="#13-segmentos-objetivo" style="color:#111;text-decoration:none">1.3. Segmentos objetivo</a>
-- <a href="#capítulo-ii-requirements-elicitation-analysis" style="color:#111;text-decoration:none">**Capítulo II: Requirements Elicitation & Analysis**</a>
+- <a href="#capítulo-ii-requirements-elicitation-analysis" style="color:#111;text-decoration:none">Capítulo II: Requirements Elicitation & Analysis</a>
   - <a href="#21-competidores" style="color:#111;text-decoration:none">2.1. Competidores</a>
     - <a href="#211-análisis-competitivo" style="color:#111;text-decoration:none">2.1.1. Análisis competitivo</a>
     - <a href="#212-estrategias-y-tácticas-frente-a-competidores" style="color:#111;text-decoration:none">2.1.2. Estrategias y tácticas frente a competidores</a>
@@ -379,7 +397,7 @@ Durante la entrega final (TB2), el trabajo colaborativo del equipo se centra en 
     - <a href="#234-empathy-mapping" style="color:#111;text-decoration:none">2.3.4. Empathy Mapping</a>
   - <a href="#24-big-picture-event-storming" style="color:#111;text-decoration:none">2.4. Big Picture Event Storming</a>
   - <a href="#25-ubiquitous-language" style="color:#111;text-decoration:none">2.5. Ubiquitous Language</a>
-  - <a href="#capítulo-iii-requirements-specification" style="color:#111;text-decoration:none">Capítulo III: Requirements Specification</a>
+- <a href="#capítulo-iii-requirements-specification" style="color:#111;text-decoration:none">Capítulo III: Requirements Specification</a>
   - <a href="#31-user-stories" style="color:#111;text-decoration:none">3.1. User Stories</a>
   - <a href="#32-impact-mapping" style="color:#111;text-decoration:none">3.2. Impact Mapping</a>
   - <a href="#33-product-backlog" style="color:#111;text-decoration:none">3.3. Product Backlog</a>
@@ -460,11 +478,13 @@ Durante la entrega final (TB2), el trabajo colaborativo del equipo se centra en 
     - <a href="#533-evaluaciones-según-heurísticas" style="color:#111;text-decoration:none">5.3.3. Evaluaciones según heurísticas</a>
   - <a href="#54-video-about-the-product" style="color:#111;text-decoration:none">5.4. Video About-the-Product</a>
 - <a href="#conclusiones" style="color:#111;text-decoration:none">Conclusiones</a>
-  - <a href="#video-about-the-team" style="color:#111;text-decoration:none">Video About-the-Team</a>
+- <a href="#video-about-the-team" style="color:#111;text-decoration:none">Video About-the-Team</a>
 - <a href="#bibliografía" style="color:#111;text-decoration:none">Bibliografía</a>
 - <a href="#anexos" style="color:#111;text-decoration:none">Anexos</a>
   - <a href="#anexo-a-videos-de-exposiciones" style="color:#111;text-decoration:none">Anexo A. Videos de Exposiciones</a>
   - <a href="#anexo-b-enlaces-de-los-artefactos-elaborados" style="color:#111;text-decoration:none">Anexo B. Enlaces de los artefactos elaborados</a>
+
+</div>
 
 <div style="page-break-before:always"></div>
 
