@@ -1,4 +1,4 @@
-﻿<div style="zoom:0.6;">
+<div style="zoom:0.6;">
 
 **Project Report Collaboration Insights**
 
@@ -35,6 +35,8 @@ Durante la segunda entrega (AV2), se evidencia la continuidad del trabajo en equ
 
 Durante la entrega final (TB2), el trabajo colaborativo del equipo se centra en la autenticación de SmartStock (Sprint 4), las entrevistas de validación, los videos del proyecto y la versión final del informe. A continuación, se presentan las evidencias de colaboración registradas en los repositorios del equipo.
 
-<!-- TB2: agregar aquí las capturas finales de Collaboration Insights -->
+<img src="../assets/cover/collab_img_006.png" style="max-height:16cm">
+
+<img src="../assets/cover/collab_img_007.png" style="max-height:9cm">
 
 </div>
