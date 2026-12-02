@@ -5,6 +5,7 @@
 - <a href="../README.md#capítulo-i-introducción" style="color:inherit;text-decoration:none">Capítulo I: Introducción</a>
   - <a href="../README.md#11-startup-profile" style="color:inherit;text-decoration:none">1.1. Startup Profile</a>
     - <a href="../README.md#111-descripción-de-la-startup" style="color:inherit;text-decoration:none">1.1.1. Descripción de la Startup</a>
+    - <a href="../README.md#112-perfiles-de-integrantes-del-equipo" style="color:inherit;text-decoration:none">1.1.2. Perfiles de integrantes del equipo</a>
   - <a href="../README.md#12-solution-profile" style="color:inherit;text-decoration:none">1.2. Solution Profile</a>
     - <a href="../README.md#121-antecedentes-y-problemática" style="color:inherit;text-decoration:none">1.2.1 Antecedentes y problemática</a>
     - <a href="../README.md#122-lean-ux-process" style="color:inherit;text-decoration:none">1.2.2 Lean UX Process</a>

@@ -2,6 +2,8 @@
 # Genera README.md: une docs/, indice sin azul/subrayado, saltos solo en secciones mayores.
 # Uso (en la raiz del repo):  python build-readme.py
 import re, os
+import utils.transport
+import utils.session
 DOCS='docs'
 seq=['00-cover.md','01-logs.md','02-collaboration-insights.md','04-outcome.md',
      '05-chapter-1.md','06-chapter-2.md','07-chapter-3.md','08-chapter-4.md',
