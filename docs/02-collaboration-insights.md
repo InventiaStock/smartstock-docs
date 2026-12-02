@@ -16,9 +16,9 @@ Durante la primera entrega (AV1), se registran las actividades iniciales de cola
 
 <img src="../assets/cover/collab_img_002.png" style="max-height:16cm">
 
-**TB**
+**TB1**
 
-En esta etapa (TB), se presentan las evidencias del trabajo colaborativo realizado por los integrantes, reflejando la continuidad de las actividades y la coordinación para cumplir con los objetivos
+En esta etapa (TB1), se presentan las evidencias del trabajo colaborativo realizado por los integrantes, reflejando la continuidad de las actividades y la coordinación para cumplir con los objetivos
 establecidos.
 
 <img src="../assets/cover/collab_img_003.png" style="max-height:13cm">
@@ -35,6 +35,8 @@ Durante la segunda entrega (AV2), se evidencia la continuidad del trabajo en equ
 
 Durante la entrega final (TB2), el trabajo colaborativo del equipo se centra en la autenticación de SmartStock (Sprint 4), las entrevistas de validación, los videos del proyecto y la versión final del informe. A continuación, se presentan las evidencias de colaboración registradas en los repositorios del equipo.
 
-<!-- TB2: agregar aquí las capturas finales de Collaboration Insights -->
+<img src="../assets/cover/collab_img_006.png" style="max-height:16cm">
+
+<img src="../assets/cover/collab_img_007.png" style="max-height:9cm">
 
 </div>
